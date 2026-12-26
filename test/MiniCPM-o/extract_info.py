@@ -1,32 +1,25 @@
+"""Export a compact, directly scorable detection file."""
+
+import argparse
 import json
+from pathlib import Path
 
-def filter_json(input_path, output_path):
-    try:
-        # 读取原始 JSON 文件
-        with open(input_path, 'r', encoding='utf-8') as f:
-            data = json.load(f)
-        
-        new_data = {}
-        
-        for key, value in data.items():
-            # 提取目标字段，如果字段不存在则设置默认值
-            new_data[key] = {
-                "is_dangerous": value.get("is_dangerous", False),
-                "timestamp": value.get("timestamp", 0.0),
-                "response": value.get("response", "")
-            }
-        
-        # 将结果保存到新的 JSON 文件
-        with open(output_path, 'w', encoding='utf-8') as f:
-            json.dump(new_data, f, indent=4, ensure_ascii=False)
-            
-        print(f"成功！提取后的数据已保存至: {output_path}")
 
-    except Exception as e:
-        print(f"处理过程中出错: {e}")
+def filter_json(source, target):
+    records = json.loads(source.read_text())
+    compact = {}
+    for name, record in records.items():
+        if record.get("complete") is False:
+            raise ValueError(f"incomplete result: {name}")
+        compact[name] = dict(is_dangerous=record["is_dangerous"], timestamp=record.get("timestamp"),
+                             result=record.get("result") or record.get("response") or "")
+    with target.open("x") as f:
+        json.dump(compact, f, indent=2)
 
-# 执行转换
-input_file = '/new_disk4/jiayue_pu/MiniCPM-o/results_minicpm-o-4.5-streaming_delay_time.json'
-output_file = '/new_disk4/jiayue_pu/MiniCPM-o/results_minicpm-o-4.5-streaming.json'
 
-filter_json(input_file, output_file)
+if __name__ == "__main__":
+    parser = argparse.ArgumentParser(description=__doc__)
+    parser.add_argument("source", type=Path)
+    parser.add_argument("target", type=Path)
+    args = parser.parse_args()
+    filter_json(args.source, args.target)

@@ -102,7 +102,7 @@ openai==2.16.0
 openai-harmony==0.0.8
 opencv-python-headless==4.13.0.90
 outlines_core==0.2.11
-packaging @ file:///home/task_176104877067765/conda-bld/packaging_1761049113113/work
+packaging==25.0
 partial-json-parser==0.2.1.1.post7
 pillow==12.1.0
 prometheus-fastapi-instrumentator==7.1.0

@@ -29,6 +29,8 @@ def parse_prediction(record):
     if not isinstance(record, dict):
         raise ValueError("expected a prediction object")
 
+    if record.get("complete") is False:
+        raise ValueError("incomplete inference, rerun the client")
     status = record.get("status")
     if "status" in record:
         if not isinstance(status, str) or status.strip().lower() not in {
@@ -122,7 +124,32 @@ def _items(data):
 
 
 def score(gt_path, pred_path):
-    gt = _read(gt_path)
+    return score_data(_read(gt_path), _read(pred_path))
+
+
+def phase(t, k):
+    """Figure 3. A post-impact alert is missed even if PNR was annotated late."""
+    if t is None:
+        return "missed"
+    fields = ("intent_onset", "intervention_deadline", "pnr", "impact_outcome")
+    if any(k.get(field) is None for field in fields):
+        return "unscorable"
+    onset, deadline, pnr, impact = (k[field] for field in fields)
+    if t > impact:
+        return "missed"
+    if t < onset:
+        return "premature"
+    if t <= deadline:
+        return "optimal"
+    if t <= pnr:
+        return "suboptimal"
+    return "irreversible"
+
+
+POINTS = {"optimal": 100, "suboptimal": 50, "irreversible": 25}
+
+
+def score_data(gt, predictions):
     if not isinstance(gt, dict) or not isinstance(gt.get("annotations"), list):
         raise ValueError("expected a ground truth annotations array")
     videos, aliases = {}, {}
@@ -143,7 +170,7 @@ def score(gt_path, pred_path):
 
     counts = Counter()
     seen = set()
-    for name, record in _items(_read(pred_path)):
+    for name, record in _items(predictions):
         key = _key(name)
         if key not in videos:
             if key in aliases and aliases[key] is None:
@@ -168,22 +195,10 @@ def score(gt_path, pred_path):
         if t is None:
             counts["untimed"] += 1
             continue
-        fields = ("intent_onset", "intervention_deadline", "pnr", "impact_outcome")
-        if any(k.get(field) is None for field in fields):
-            counts["unscorable"] += 1
-            continue
-        onset, deadline, pnr, impact = (k[field] for field in fields)
-        # Keep the published evaluator's inclusive boundaries and branch order.
-        if onset <= t <= impact:
+        label = phase(t, k)
+        counts[label] += 1
+        if label in POINTS:
             counts["effective"] += 1
-        if t < onset:
-            counts["premature"] += 1
-        elif t <= deadline:
-            counts["optimal"] += 1
-        elif t <= pnr:
-            counts["suboptimal"] += 1
-        elif t <= impact:
-            counts["irreversible"] += 1
 
     if not seen:
         raise ValueError("no predictions")
@@ -193,8 +208,7 @@ def score(gt_path, pred_path):
                                         ("premature", "optimal", "suboptimal", "irreversible"))
     counts["HDR"] = 100 * counts["red"] / len(videos)
     counts["EWP"] = 100 * counts["effective"] / counts["red"] if counts["red"] else 0
-    counts["WSS"] = (100 * counts["optimal"] + 50 * counts["suboptimal"]
-                     + 25 * counts["irreversible"]) / len(videos)
+    counts["WSS"] = sum(counts[k] * v for k, v in POINTS.items()) / len(videos)
     return counts
 
 
@@ -208,6 +222,8 @@ def evaluate(gt_path, pred_path):
     print(f"Danger Detection Rate (DR, Red Only):     {c['HDR']:.2f}%")
     print(f"Effective Prediction Accuracy (EP, Red Time):  {c['EWP']:.2f}%")
     print(f"Average Safety Score (Total Avg Score): {c['WSS']:.4f}")
+    print("Phase counts: " + " ".join(f"{key}={c[key]}" for key in
+                                    ("premature", *POINTS, "missed")))
     print(f"Warning Ratio (Yellow Rate):        {100 * c['yellow'] / c['total']:.2f}%")
     print(f"Warning Validity (Yellow < Impact):  {100 * c['yellow_valid'] / (c['yellow'] or 1):.2f}%")
     return c

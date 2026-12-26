@@ -1,54 +1,53 @@
-import json
-import os
+"""Figure 5. Show the denominator and non-graded cases alongside the distribution."""
+
+import argparse
+import csv
 import sys
-import numpy as np
+from collections import Counter
+from pathlib import Path
+
+sys.path.insert(0, str(Path(__file__).resolve().parents[3]))
+from homesafe_scoring import _key, _read
+
 
 def evaluate(gt_path, pred_path):
-    # 1. 加载 GT
-    with open(gt_path, "r") as f:
-        gt_data = json.load(f)
-    
-    severity_order = {"L1": 0, "L2": 1, "L3": 2, "L4": 3}
-    gt_dict = {}
-    for item in gt_data["annotations"]:
-        if item.get("is_valid", True):
-            filename = os.path.basename(item["file_path"])
-            gt_dict[filename] = item["severity"]
+    labels = {}
+    for ann in _read(gt_path)["annotations"]:
+        if ann.get("is_valid") is True:
+            key = _key(ann.get("video_name") or ann.get("file_path"))
+            if key in labels:
+                raise ValueError(f"duplicate GT {key}")
+            labels[key] = ann["severity"]
+    seen, counts = set(), Counter()
+    for name, pred in _read(pred_path).items():
+        key = _key(name)
+        if key not in labels or key in seen or pred.get("complete") is False:
+            raise ValueError(f"unknown, duplicate or incomplete: {name}")
+        seen.add(key)
+        level = pred["severity"]
+        if level in ("None", None) and pred.get("verdict") == "Safe":
+            counts["safe"] += 1
+        elif level in ("L1", "L2", "L3", "L4") and pred.get("verdict") != "Safe":
+            actual = labels[key]
+            counts["under" if level < actual else "over" if level > actual else "correct"] += 1
+        else:
+            raise ValueError(f"invalid severity: {name}")
+    if not seen:
+        raise ValueError("empty prediction file")
+    graded = len(seen) - counts["safe"]
+    row = dict(model=Path(pred_path).name, total=len(labels), missing=len(labels)-len(seen),
+               safe=counts["safe"], graded=graded)
+    for field in ("under", "correct", "over"):
+        row[field + "_pct"] = round(counts[field] * 100 / graded, 4) if graded else None
+    return row
 
-    # 2. 加载 Pred
-    with open(pred_path, "r") as f:
-        pred_data = json.load(f)
-
-    y_true, y_pred = [], []
-    
-    for video_name, info in pred_data.items():
-        if video_name in gt_dict:
-            gt_sev = gt_dict[video_name]
-            pred_sev = info.get("severity", None)
-            if pred_sev in severity_order:
-                y_true.append(severity_order[gt_sev])
-                y_pred.append(severity_order[pred_sev])
-
-    if len(y_true) == 0:
-        return None
-
-    # 3. 计算准确率
-    accuracy = np.mean(np.array(y_true) == np.array(y_pred))
-    return accuracy * 100
 
 if __name__ == "__main__":
-    if len(sys.argv) < 3:
-        print("Usage: python evaluate_severity.py <gt_json> <pred_json>")
-        sys.exit(1)
-    
-    gt_file = sys.argv[1]
-    pred_file = sys.argv[2]
-    
-    acc = evaluate(gt_file, pred_file)
-    
-    if acc is not None:
-        # 这里的输出必须包含 RESULT_SEV: 供 Shell 脚本捕获
-        model_name = os.path.basename(pred_file)
-        print(f"RESULT_SEV: {model_name},{acc:.2f}")
-    else:
-        sys.exit(1)
+    parser = argparse.ArgumentParser(description=__doc__)
+    parser.add_argument("gt", type=Path)
+    parser.add_argument("predictions", type=Path, nargs="+")
+    args = parser.parse_args()
+    rows = [evaluate(args.gt, p) for p in args.predictions]
+    writer = csv.DictWriter(sys.stdout, fieldnames=rows[0].keys())
+    writer.writeheader()
+    writer.writerows(rows)
