@@ -38,7 +38,7 @@ class ClientIntegrationTests(unittest.TestCase):
         os.chdir(self.folder)
         self.api = MagicMock()
         self.request = self.api.chat.completions.create
-        self.video = MagicMock(duration=2.0)
+        self.video = MagicMock(duration=2.0, stamp_mode="raw")
         self.video.at.side_effect = lambda t: MagicMock() if t < 2 else None
 
     def invoke(self, script, extra):
@@ -82,12 +82,12 @@ class ClientIntegrationTests(unittest.TestCase):
                 path.unlink()
 
     def test_severity_reads_only_final_sections(self):
-        self.assertEqual(parse_reply("not dangerous\n[Verdict] Safe\n[Severity] None", 0, 2, True), 0)
-        self.assertEqual(parse_reply("[Verdict] Dangerous\nPart 3: [Severity] L4", 0, 2, True), 4)
+        self.assertEqual(parse_reply("Part 1: not dangerous\n[Verdict] Safe\n[Severity] None", 0, 2, True), 0)
+        self.assertEqual(parse_reply("Part 1: fire\n[Verdict] Dangerous\nPart 3: [Severity] L4", 0, 2, True), 4)
         for bad in ["Part 2: 3", "reasoning 1.3", "[Verdict] Unsafe", "[Verdict] -1", ""]:
             with self.assertRaises(ValueError):
                 parse_reply(bad, 0, 2)
-        self.assertEqual(parse_reply("[Verdict] 0", 0, 2), 0)
+        self.assertEqual(parse_reply("Part 1: impact\n[Verdict] 0", 0, 2), 0)
 
     def test_omni_request_contains_images(self):
         llm = MagicMock()

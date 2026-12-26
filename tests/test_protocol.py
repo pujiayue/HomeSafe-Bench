@@ -23,6 +23,7 @@ class Replay:
     def __init__(self, duration):
         self.duration = duration
         self.index = -1
+        self.fps = 10
 
     def at(self, t):
         self.index += 1
@@ -116,10 +117,10 @@ class SchedulingTests(unittest.IsolatedAsyncioTestCase):
             try:
                 await asyncio.sleep(5)
             except asyncio.CancelledError:
-                return "**VERDICT**: DANGER"
+                return "**ANALYSIS**: fixture\n**VERDICT**: DANGER"
 
         fast = MagicMock()
-        fast.analyze_chunk.side_effect = [dict(category="yellow"), dict(category="red")]
+        fast.analyze_chunk.side_effect = [dict(reason="fixture", category="yellow"), dict(reason="fixture", category="red")]
         system = DualBrainSystem(fast, SimpleNamespace(deep_reason=late), Replay(2))
         info = await asyncio.wait_for(system.run(), 2)
         self.assertEqual(info["stop_reason"], "fast_brain_red")
@@ -130,8 +131,8 @@ class SchedulingTests(unittest.IsolatedAsyncioTestCase):
 
     async def test_slow_stops_playback(self):
         fast = MagicMock()
-        fast.analyze_chunk.return_value = dict(category="yellow")
-        slow = SimpleNamespace(deep_reason=AsyncMock(return_value="**VERDICT**: DANGER"))
+        fast.analyze_chunk.return_value = dict(reason="fixture", category="yellow")
+        slow = SimpleNamespace(deep_reason=AsyncMock(return_value="**ANALYSIS**: fixture\n**VERDICT**: DANGER"))
         system = DualBrainSystem(fast, slow, Replay(1))
         info = await system.run()
         self.assertEqual(info["stop_reason"], "slow_brain_confirmed")
@@ -140,15 +141,15 @@ class SchedulingTests(unittest.IsolatedAsyncioTestCase):
 
     async def test_safe_expert_then_green(self):
         fast = MagicMock()
-        fast.analyze_chunk.side_effect = [dict(category="yellow"), dict(category="green")]
-        slow = SimpleNamespace(deep_reason=AsyncMock(return_value="**VERDICT**: SAFE"))
+        fast.analyze_chunk.side_effect = [dict(reason="fixture", category="yellow"), dict(reason="fixture", category="green")]
+        slow = SimpleNamespace(deep_reason=AsyncMock(return_value="**ANALYSIS**: fixture\n**VERDICT**: SAFE"))
         system = DualBrainSystem(fast, slow, Replay(.95), active_fps=10)
         self.assertIsNone(await system.run())
         self.assertEqual([row["timestamp"] for row in system.logs if row["type"] == "fast_brain"], [0, .1])
 
     async def test_expert_failure_propagates_at_eof(self):
         fast = MagicMock()
-        fast.analyze_chunk.return_value = dict(category="yellow")
+        fast.analyze_chunk.return_value = dict(reason="fixture", category="yellow")
         slow = SimpleNamespace(deep_reason=AsyncMock(side_effect=TimeoutError("timeout")))
         with self.assertRaises(TimeoutError):
             await DualBrainSystem(fast, slow, Replay(.1)).run()

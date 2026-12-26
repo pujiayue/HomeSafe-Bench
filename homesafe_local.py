@@ -54,6 +54,11 @@ def main(version):
         parser.add_argument("--tp", type=int, default=1)
     else:
         parser.add_argument("--device", default="cuda")
+    parser.add_argument("--retry-format-errors", action="store_true")
+    parser.add_argument("--model-revision", help="identity tag for local weights")
     args = parser.parse_args()
     infer = omni_backend(args) if version == "omni" else minicpm_backend(args, version)
-    run_dataset(args.video_dir, args.output_json, infer, args.model_path, already_stamped=args.already_stamped)
+    run_dataset(args.video_dir, args.output_json, infer, args.model_path, already_stamped=args.already_stamped,
+                backend=dict(kind=version, device=getattr(args, "device", None),
+                             tp=getattr(args, "tp", None), revision=args.model_revision),
+                retry_format_errors=args.retry_format_errors)

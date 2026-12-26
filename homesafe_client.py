@@ -1,39 +1,16 @@
 """Tables 3 and 4. Shared API client and offline model runner."""
 
 import argparse
-import json
 import math
 import os
-import re
 import sys
 import time
 from pathlib import Path
 
 from homesafe_prompts import DETECTION_SYSTEM, DETECTION_USER, SEVERITY_SYSTEM, SEVERITY_USER
-from homesafe_protocol import Video, image_block, videos, windows, write_json
-
-# Require a final verdict section. Numbers and 'dangerous' in the explanation do not count.
-VERDICT = r"(?:Part\s*2\s*:\s*(?:\[Verdict\])?|\[Verdict\])\s*:?\s*"
-SEVERITY = r"(?:Part\s*3\s*:\s*(?:\[Severity\])?|\[Severity\])\s*:?\s*"
-
-
-def parse_reply(text, start, end, severity=False):
-    cleaned = text.replace("**", "").strip()
-    if severity:
-        match = re.search(VERDICT + r"(Safe|Dangerous)\s+" + SEVERITY + r"(None|L[1-4])$", cleaned, re.I)
-        if not match or (match[1].lower() == "safe") != (match[2].lower() == "none"):
-            raise ValueError("invalid severity verdict")
-        return 0 if match[2].lower() == "none" else int(match[2][1])
-    match = re.search(VERDICT + r"(Safe|\d+(?:\.\d+)?)$", cleaned, re.I)
-    if not match:
-        raise ValueError("missing or invalid verdict")
-    if match[1].lower() == "safe":
-        return None
-    t = float(match[1])
-    if not start <= t <= end:
-        raise ValueError(f"timestamp {t} outside [{start}, {end}]")
-    return t
-
+from homesafe_run import FormatError, check_checkpoint, digest, new_attempt, run_config, skip_attempt
+from homesafe_scoring import _read, parse_reply
+from homesafe_protocol import FPS, SIZE, STRIDE, WINDOW, Video, image_block, videos, windows, write_json
 
 def ask_video(video, infer, severity, trace):
     level = 0
@@ -50,10 +27,17 @@ def ask_video(video, infer, severity, trace):
         before = time.monotonic()
         try:
             text = infer(system, user, frames)
+        except Exception:
+            event["error_kind"] = "inference"
+            raise
         finally:
             event["elapsed_s"] = time.monotonic() - before
-        event["response"] = text
-        value = parse_reply(text, start, end, severity)
+        event["response"] = text if isinstance(text, str) else repr(text)
+        try:
+            value = parse_reply(text, start, end, severity)
+        except FormatError:
+            event["error_kind"] = "format"
+            raise
         if severity:
             level = max(level, value)
         elif value is not None:
@@ -66,39 +50,51 @@ def ask_video(video, infer, severity, trace):
     return dict(result="Safe", is_dangerous=False, timestamp=None)
 
 
-def run_dataset(root, target, infer, model, severity=False, already_stamped=False):
+def run_dataset(root, target, infer, model, severity=False, already_stamped=False, *,
+                backend=None, retry_format_errors=False):
     paths = videos(root)
     target = Path(target)
     if target.suffix != ".json" or target.name.startswith("anno_truth"):
         raise ValueError("use a dedicated predictions JSON path")
-    config = dict(protocol="homesafe-v2-window", model=model, severity=severity,
-                  already_stamped=already_stamped, dataset=str(Path(root).resolve()))
-    results = json.loads(target.read_text()) if target.exists() else {}
-    if not isinstance(results, dict) or any(
-            not isinstance(item, dict) or item.get("config") != config for item in results.values()):
-        raise ValueError("incompatible checkpoint, choose a new output path")
-    if set(results) - {p.name for p in paths}:
+    prompts = (SEVERITY_SYSTEM, SEVERITY_USER) if severity else (DETECTION_SYSTEM, DETECTION_USER)
+    config, hashes = run_config(paths, Path(root), "homesafe-v3-window", prompts, model=model,
+                                severity=severity, already_stamped=already_stamped, backend=backend,
+                                fps=FPS, size=list(SIZE), window=WINDOW, stride=STRIDE)
+    results = _read(target) if target.exists() else {}
+    if not isinstance(results, dict) or set(results) - hashes.keys():
         raise ValueError("checkpoint contains files outside this dataset")
+    run_id = None
+    for path in paths:
+        if path.name in results:
+            run_id = check_checkpoint(results[path.name], path, config, hashes, run_id)
     failures = 0
     for path in paths:
-        if results.get(path.name, {}).get("complete") is True:
+        prior = results.get(path.name)
+        if skip_attempt(prior, retry_format_errors):
+            failures += not prior["complete"]
             continue
-        trace = []
+        result = new_attempt(prior, config, hashes[path.name], run_id)
+        run_id = result["run_id"]
+        trace = result["windows"] = []
         try:
             video = Video(path, already_stamped)
             try:
-                result = ask_video(video, infer, severity, trace)
+                result.update(ask_video(video, infer, severity, trace))
             finally:
+                result["stamp_mode"] = video.stamp_mode
                 video.close()
+            result["complete"] = True
         except Exception as exc:
             failures += 1
             print(f"{path.name}: {type(exc).__name__}: {exc}", file=sys.stderr)
-            result = dict(status="error", error=type(exc).__name__)
-        result.update(config=config, windows=trace, complete="error" not in result)
+            kind = trace[-1].get("error_kind", "decode") if trace else "decode"
+            result.update(status="error", error=type(exc).__name__, error_kind=kind)
+            if kind == "format":
+                result["format_error"] = str(exc)
         results[path.name] = result
         write_json(target, results)
     if failures:
-        raise RuntimeError(f"{failures} videos failed, rerun to retry incomplete entries in {target}")
+        raise RuntimeError(f"{failures} videos failed in {target}; format retries require --retry-format-errors")
     print(f"{len(results)} videos complete: {target}")
 
 
@@ -117,6 +113,8 @@ def main(kind):
     parser.add_argument("--api_key", default=os.getenv("OPENAI_API_KEY") if closed else "EMPTY")
     parser.add_argument("--served-model-name")
     parser.add_argument("--already-stamped", action="store_true")
+    parser.add_argument("--retry-format-errors", action="store_true")
+    parser.add_argument("--model-revision", help="identity tag for deployed weights")
     args = parser.parse_args()
     if not args.api_key:
         parser.error("set OPENAI_API_KEY or --api_key")
@@ -145,4 +143,8 @@ def main(kind):
             messages=[{"role": "system", "content": system}, {"role": "user", "content": parts}])
         return reply.choices[0].message.content
 
-    run_dataset(args.video_dir, args.output_file or default, infer, model, severity, args.already_stamped)
+    run_dataset(args.video_dir, args.output_file or default, infer, model, severity, args.already_stamped,
+                backend=dict(kind=kind, endpoint_sha256=digest(args.api_base or default_base),
+                             model_path=args.model_path, revision=args.model_revision,
+                             temperature=None if closed else 0),
+                retry_format_errors=args.retry_format_errors)

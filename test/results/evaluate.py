@@ -18,7 +18,7 @@ def report_row(path, gt):
                        ("Irreversible", "irreversible"), ("Missed", "missed"),
                        ("Premature", "premature")]:
         row[f"{label}_Rate(%)"] = round(100 * c[key] / c["total"], 2)
-    row.update(Matched_Samples=c["matched"], Total_Samples=c["total"],
+    row.update(Format_Retries=c["format_retries"], Matched_Samples=c["matched"], Total_Samples=c["total"],
                Missing=c["total"] - c["matched"], Red_Without_Time=c["untimed"],
                Red_Incomplete_GT=c["unscorable"])
     return row

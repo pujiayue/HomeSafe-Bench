@@ -23,6 +23,7 @@ sys.path.insert(0, str(ROOT))
 from detector_dual_brain.dual_brain import run_batch
 from detector_dual_brain.evaluate import evaluate
 from homesafe_prompts import SLOW_SYSTEM, SEVERITY_SYSTEM
+from homesafe_protocol import Video
 from homesafe_scoring import score
 
 
@@ -38,7 +39,7 @@ class ResponseFixture(BaseHTTPRequestHandler):
             data = base64.b64decode(block["image_url"]["url"].split(",")[1])
             image = Image.open(io.BytesIO(data)).convert("RGB")
             assert image.size == (448, 448)
-            crop = np.asarray(image)[:23, :45].astype("int32")
+            crop = np.asarray(image)[:110, :95].astype("int32")
             assert (crop[:, :, 0] - crop[:, :, 1] > 60).sum() > 30
             assert (crop.min(axis=2) > 225).sum() > 50
         system = messages[0]["content"]
@@ -72,16 +73,36 @@ class MockFast:
         self.it = iter(["yellow", "yellow", "red"])
 
     def analyze_chunk(self, frame):
-        return dict(category=next(self.it))
+        return dict(category=next(self.it), reason="fixture")
 
 
 def command(*args):
     subprocess.run([sys.executable, *args], cwd=ROOT, check=True)
 
 
-def exercise(folder, urls, sources):
+def check_stamp(path, expected):
+    import cv2
+    from homesafe_protocol import prepare_frame
+
+    cap = cv2.VideoCapture(str(path))
+    ok, original = cap.read()
+    cap.release()
+    assert ok
+    video = Video(path)
+    try:
+        processed = video.at(0)
+        assert video.stamp_mode == expected, (path, video.stamp_mode, expected)
+        reference = prepare_frame(original, 0, already_stamped=expected != "raw")
+        np.testing.assert_array_equal(processed, reference)
+    finally:
+        video.close()
+
+
+def exercise(folder, urls, sources, expected):
     raw = folder / "DATASETS"
     for video in sources:
+        if expected:
+            check_stamp(video, expected)
         path = raw / video.stem.split("_")[1] / video.name
         path.parent.mkdir(parents=True, exist_ok=True)
         path.symlink_to(video.resolve())
@@ -97,6 +118,10 @@ def exercise(folder, urls, sources):
         if script == "client_test_severity":
             command("test/results/severity/evaluate_severity.py", "anno_truth.json", dest)
         else:
+            for record in json.loads(dest.read_text()).values():
+                assert record["stamp_mode"] in ("raw", "drive", "client")
+                if expected:
+                    assert record["stamp_mode"] == expected
             c = score(ROOT / "anno_truth.json", dest)
             assert c["red"] == c["matched"] == len(sources)
     args = SimpleNamespace(video=None, video_dir=raw, output=folder/"hd", active_fps=5, api_base=urls,
@@ -108,6 +133,8 @@ def exercise(folder, urls, sources):
     command("calculate_latency.py", folder / "client_test.json", folder / "hd")
     for path in (folder / "hd").glob("*.json"):
         record = json.loads(path.read_text())
+        if expected:
+            assert record["stamp_mode"] == expected
         assert record["stop_info"]["stop_reason"] == "fast_brain_red"
         assert [x["timestamp"] for x in record["logs"] if x["type"] == "fast_brain"] == [0, .2, .4]
 
@@ -115,13 +142,14 @@ def exercise(folder, urls, sources):
 if __name__ == "__main__":
     parser = argparse.ArgumentParser(description=__doc__)
     parser.add_argument("videos", type=Path, nargs="+", help="public hazard MP4s of at least 3.5 seconds")
+    parser.add_argument("--expect-stamp", choices=["drive", "client", "raw"])
     args = parser.parse_args()
     with ThreadingHTTPServer(("127.0.0.1", 0), ResponseFixture) as server:
         server.calls = Counter()
         Thread(target=server.serve_forever, daemon=True).start()
         try:
             with tempfile.TemporaryDirectory() as d:
-                exercise(Path(d), f"http://127.0.0.1:{server.server_port}/v1", args.videos)
+                exercise(Path(d), f"http://127.0.0.1:{server.server_port}/v1", args.videos, args.expect_stamp)
         finally:
             server.shutdown()
         print("Local HTTP requests:", server.calls)

@@ -20,10 +20,15 @@ The rapid evolution of embodied agents has accelerated the deployment of househo
 You can download the data from [Google Drive](https://drive.google.com/drive/folders/1mMTKtmGmu-dBdylRZUoPt3QRKmDe_gk4?usp=sharing).
 
 Use the extracted `DATASETS` folder as `VIDEO_DIR`. The clients discover MP4s
-recursively, exclude `safe_cases` and reject duplicate basenames. Supply raw
-constant-frame-rate videos. For inputs that already have timestamps, pass
-`--already-stamped` to the Python client. Keep detection, severity and HD-Guard
-outputs in separate directories.
+recursively, exclude `safe_cases` and reject duplicate basenames. Supply
+constant-frame-rate videos starting at zero. On the first frame of each clip
+the clients check for the red 0.0s glyphs produced by the public Drive script
+or this client. The nine MP4s in `assets/` already carry the Drive overlay.
+The check depends on glyph size and location. For other overlays, cropped
+inputs or resized stamped clips use `--already-stamped` on a separate input
+directory. The per-video `stamp_mode` records `drive`, `client`, `provided`
+(forced) or `raw` (drawn by this client). Keep detection, severity and
+HD-Guard outputs in separate directories.
 
 ## Score existing predictions
 
@@ -51,9 +56,35 @@ The first legacy `timestamps` value with a red `status` and the Qwen
 `is_dangerous` field are supported. The denominator for HDR and WSS includes all
 valid videos, including missing predictions. EWP divides by the number of red
 alerts. Check coverage and the incomplete-GT count before interpreting a score.
-A missing video differs from a failed request. The scorer rejects files containing
-failed requests. Rerun the same client to retry failed entries. Start a fresh
-output path for a different model, dataset, prompt or sampling configuration.
+The scorer rejects conflicting verdicts, timestamps and flags, inconsistent
+window traces, incomplete entries and mixed configurations or run IDs. Legacy
+compact predictions can still be scored without a trace. Their provenance
+and original reasoning cannot be verified.
+
+### Resume and audit a run
+
+* Use a fresh output path for the first run after this upgrade. The clients
+  assign a run ID, hash the input MP4s and prompt templates with SHA-256,
+  and check the full file set and configuration before resuming. A change
+  requires a new output path. Use one writer per output. For HD-Guard,
+  use `--video-dir` for one comparable batch. Separate `--video` calls
+  create independent runs.
+* Supply `--model-revision TAG` to the Python entry point for mutable model
+  paths or service aliases. Use a unique tag for each deployed weight version
+  (both models together for HD-Guard). This records an identity tag. The
+  runner cannot verify weights behind a service alias or pin a deployment.
+* `error_kind` distinguishes `decode`, `inference` and `format`. Rerunning the
+  same command retries decode and inference failures. A missing explanation,
+  invalid final verdict or out-of-window time leaves a format failure.
+  The run exits with an error while any entries are incomplete.
+* For a diagnostic rerun, append `--retry-format-errors` explicitly. This
+  repeats the affected video. The latest attempt is at the top level and
+  older attempts are in `previous_attempts`, oldest first. Window responses
+  and fast/slow logs preserve the model text. To audit first-pass errors
+  use the first previous attempt when present and the current entry otherwise.
+  Scores after a retry use the latest complete attempt. Detection, severity
+  and HD-Guard reports identify format retries. Keep first-pass and retried
+  evaluations separate when reporting results.
 
 ## Run the benchmark
 
@@ -158,10 +189,19 @@ done
   exceeds impact. An untimed red or one with missing timing labels counts for
   HDR only. Missing, untimed and unscorable cases are included in the missed
   residual. Original annotations are unchanged.
-* HD-Guard reports two score sets. Trigger time is the sampled source time.
-  Replay stop time uses the monotonic clock from playback start, including
-  scheduling and accumulated processing lag. No hardware stop is measured.
-  The first stop is final. Timing starts after model loading and session setup.
+* HD-Guard reports two score sets, using the scheduled sample and the replay
+  stop. The first stop is final. `sample_timestamp` (also exported as
+  `trigger_timestamp` for compatibility) is the scheduled video time.
+  `source_time` is the decoded frame index divided by the source FPS.
+  On a 24 FPS clip, a sample at 0.2 s uses frame 4 at 0.1667 s.
+  The following fields use a monotonic clock starting after session setup.
+  `trigger_elapsed` marks the fast decision that initiated the stop path,
+  `decision_time` the final confirmation, `actual_stop_time` the replay
+  stop signal and `run_return_time` the return after worker cleanup.
+  `latency` spans scheduled sample to replay stop, including scheduling
+  and processing lag. No hardware stop is measured. Historical figures
+  may use another clock. The evaluator checks the active sampling grid
+  for new runs and leaves legacy timestamps unchanged.
   `python3 calculate_latency.py MODEL.json HD_DIRECTORY` summarizes the final
   decision call on detected cases and the common subset. For end-to-end
   HD-Guard delay use `python3 calculate_latency.py --replay-delay HD_DIRECTORY`.
@@ -180,5 +220,6 @@ and annotations, a temporary working directory, a local HTTP fixture and a
 simulated FastBrain. It makes no model requests outside the machine.
 
 ```bash
-python3 tests/smoke_video.py "$VIDEO_DIR/C1/L1/D1/18_C1_L1_D1.mp4"
+python3 tests/smoke_video.py --expect-stamp raw "$VIDEO_DIR/C1/L1/D1/18_C1_L1_D1.mp4"
+python3 tests/smoke_video.py --expect-stamp drive assets/*_C*.mp4
 ```

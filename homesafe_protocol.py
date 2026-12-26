@@ -66,6 +66,28 @@ def prepare_frame(frame, t, already_stamped=False):
     return Image.fromarray(cv2.cvtColor(frame, cv2.COLOR_BGR2RGB))
 
 
+def detect_stamp(frame):
+    """Match the first 0.0s glyphs of the public Drive script and this client."""
+    import cv2
+    import numpy as np
+
+    for style, x, y, scale, thickness in [
+            ("drive", 50, 150, 2.0, 6),
+            ("client", 4, cv2.getTextSize("0.0s", cv2.FONT_HERSHEY_SIMPLEX, .6, 2)[0][1] + 3, .6, 2)]:
+        roi = frame[:y + 10, :x + int(180 * scale)]
+        if roi.shape[0] <= y:
+            continue
+        mask = np.zeros(roi.shape[:2], dtype=np.uint8)
+        cv2.putText(mask, "0.0s", (x, y), cv2.FONT_HERSHEY_SIMPLEX, scale, 255, thickness, cv2.LINE_AA)
+        b, g, r = cv2.split(roi.astype(np.int16))
+        red = r - np.maximum(b, g) > 65
+        ink = mask > 125
+        border = (cv2.dilate(mask, np.ones((5, 5), np.uint8)) > 0) & (mask == 0)
+        if ink.any() and border.any() and red[ink].mean() > .70 and red[border].mean() < .25:
+            return style
+    return "raw"
+
+
 class Video:
     """Decode monotonically. Map each target time to the latest available source frame."""
 
@@ -81,6 +103,7 @@ class Video:
         self.duration = self.total_frames / self.fps
         self.already_stamped = already_stamped
         self.index = -1
+        self.stamp_mode = "provided" if already_stamped else None
 
     def at(self, t):
         index = math.floor(t * self.fps + 1e-8)
@@ -95,6 +118,9 @@ class Video:
         ok, frame = self.cap.retrieve()
         if not ok:
             raise ValueError(f"cannot retrieve frame {index}")
+        if getattr(self, "stamp_mode", "provided") is None:
+            self.stamp_mode = detect_stamp(frame)
+            self.already_stamped = self.stamp_mode != "raw"
         return prepare_frame(frame, t, self.already_stamped)
 
     def close(self):

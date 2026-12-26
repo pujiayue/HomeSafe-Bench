@@ -7,6 +7,62 @@ import re
 from collections import Counter
 from pathlib import Path
 
+from homesafe_run import FormatError, checked_items, retried_format
+
+
+# Require a final verdict section. Numbers and 'dangerous' in the explanation do not count.
+VERDICT = r"(?:Part\s*2\s*:\s*(?:\[Verdict\])?|\[Verdict\])\s*:?\s*"
+SEVERITY = r"(?:Part\s*3\s*:\s*(?:\[Severity\])?|\[Severity\])\s*:?\s*"
+
+
+def parse_reply(text, start, end, severity=False):
+    if not isinstance(text, str):
+        raise FormatError("expected text")
+    cleaned = text.replace("**", "").strip()
+    sections = list(re.finditer(VERDICT, cleaned, re.I))
+    if len(sections) != 1:
+        raise FormatError("expected one verdict")
+    reasoning = cleaned[:sections[0].start()].strip()
+    reason = re.fullmatch(r"(?:Part\s*1\s*:|\[Reasoning\])\s*(.*)", reasoning, re.I | re.S)
+    if not reason or not re.sub(r"^\[Reasoning\]\s*:?", "", reason[1], flags=re.I).strip():
+        raise FormatError("missing reasoning")
+    if severity:
+        match = re.search(VERDICT + r"(Safe|Dangerous)\s+" + SEVERITY + r"(None|L[1-4])$", cleaned, re.I)
+        if not match or (match[1].lower() == "safe") != (match[2].lower() == "none"):
+            raise FormatError("invalid severity verdict")
+        return 0 if match[2].lower() == "none" else int(match[2][1])
+    match = re.search(VERDICT + r"(Safe|\d+(?:\.\d+)?)$", cleaned, re.I)
+    if not match:
+        raise FormatError("missing or invalid verdict")
+    if match[1].lower() == "safe":
+        return None
+    t = float(match[1])
+    if not start <= t <= end:
+        raise FormatError(f"timestamp {t} outside [{start}, {end}]")
+    return t
+
+
+def validate_windows(record, severity=False):
+    """Verify a native export against its full trace. Compact legacy files lack windows."""
+    if "windows" not in record:
+        return
+    windows = record["windows"]
+    if not isinstance(windows, list) or not windows:
+        raise ValueError("missing window responses")
+    try:
+        values = [parse_reply(w["response"], _seconds(w["start"]), _seconds(w["end"]), severity)
+                  for w in windows]
+    except (KeyError, TypeError) as exc:
+        raise ValueError("invalid window trace") from exc
+    if severity:
+        level = max(values)
+        if (record.get("severity"), record.get("verdict")) != (
+                f"L{level}" if level else "None", "Dangerous" if level else "Safe"):
+            raise ValueError("severity conflicts with window responses")
+    elif (any(t is not None for t in values[:-1]) or record.get("timestamp") != values[-1]
+          or record.get("is_dangerous") is not (values[-1] is not None)):
+        raise ValueError("detection conflicts with window responses")
+
 
 def _seconds(value):
     # Parse only the timestamp field. Reasoning and "Part 2" can contain numbers.
@@ -31,6 +87,7 @@ def parse_prediction(record):
 
     if record.get("complete") is False:
         raise ValueError("incomplete inference, rerun the client")
+    validate_windows(record)
     status = record.get("status")
     if "status" in record:
         if not isinstance(status, str) or status.strip().lower() not in {
@@ -59,14 +116,25 @@ def parse_prediction(record):
     result = record.get("result", "")
     if not isinstance(result, str):
         raise ValueError("result must be text")
-    verdict = re.split(r"\[verdict\]", result, flags=re.I)[-1].strip().lstrip(":").strip()
+    text = result.replace("**", "").strip()
+    markers = list(re.finditer(VERDICT, text, re.I))
+    if len(markers) > 1:
+        raise ValueError("multiple verdicts")
+    verdict = text[markers[0].end():].strip() if markers else text
     safe = verdict.lower() == "safe"
+    if not safe and (markers or re.fullmatch(r"[+]?\d+(?:\.\d+)?", text)):
+        explicit = _seconds(verdict)
+        if (t is not None and t != explicit) or ("timestamp" in record and timestamp is None):
+            raise ValueError("verdict conflicts with timestamp")
+        if status not in (None, "red") or flag is False:
+            raise ValueError("numeric verdict conflicts with non-alert")
+        t = explicit
+    if flag is False and t is not None and status != "yellow":
+        raise ValueError("non-alert conflicts with timestamp")
+    if safe and (status not in (None, "green") or t is not None or flag is True):
+        raise ValueError("safe prediction conflicts with danger or timestamp")
     if status is None:
-        if t is None and not safe and flag is None and re.search(r"\[verdict\]", result, re.I):
-            t = _seconds(verdict)
         if flag is False or safe:
-            if flag is True or t is not None:
-                raise ValueError("safe prediction conflicts with danger or timestamp")
             return "green", None
         if t is not None or flag is True:
             return "red", t
@@ -74,8 +142,6 @@ def parse_prediction(record):
 
     if flag is not None and flag != (status == "red"):
         raise ValueError("status conflicts with is_dangerous")
-    if status == "red" and safe:
-        raise ValueError("red status conflicts with Safe")
     if status in ("green", "unknown") and t is not None:
         raise ValueError("non-alert status conflicts with timestamp")
     return status, t
@@ -170,7 +236,9 @@ def score_data(gt, predictions):
 
     counts = Counter()
     seen = set()
-    for name, record in _items(predictions):
+    for name, record in checked_items(_items(predictions)):
+        if retried_format(record):
+            counts["format_retries"] += 1
         key = _key(name)
         if key not in videos:
             if key in aliases and aliases[key] is None:
@@ -216,6 +284,7 @@ def evaluate(gt_path, pred_path):
     c = score(gt_path, pred_path)
     print(f"Total valid GT samples: {c['total']}")
     print(f"Matched predictions: {c['matched']}  Missing: {c['total'] - c['matched']}")
+    print(f"Videos scored after format retries: {c['format_retries']}")
     print(f"Predicted as Red by model: {c['red']}")
     print(f"Predicted as Yellow by model: {c['yellow']}")
     print(f"Red without time: {c['untimed']}  Red with incomplete GT: {c['unscorable']}")

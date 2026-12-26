@@ -5,7 +5,8 @@ from pathlib import Path
 from statistics import mean
 
 from detector_dual_brain.evaluate import build_gt_lookup, read_results
-from homesafe_scoring import _key, _read, _seconds
+from homesafe_run import checked_items
+from homesafe_scoring import _key, _read, _seconds, parse_prediction
 
 
 def load_measurements(path, gt, replay_delay=False):
@@ -17,11 +18,13 @@ def load_measurements(path, gt, replay_delay=False):
         records = read_results(path, gt)
         return {key: delay for key, (_, _, _, delay) in records.items() if delay is not None}
     times, seen = {}, set()
-    for name, item in _read(path).items():
+    for name, item in checked_items(_read(path).items()):
         key = _key(name)
         if key not in gt or key in seen or item.get("complete") is False:
             raise ValueError(f"{path}: unknown, duplicate or incomplete video {name}")
         seen.add(key)
+        if "frames" not in item:
+            parse_prediction(item)
         if "frames" in item:
             alerts = [f for f in item["frames"] if f["signal"] == "Red"]
             if alerts:

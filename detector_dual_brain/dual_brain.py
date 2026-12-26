@@ -12,7 +12,9 @@ from pathlib import Path
 
 sys.path.insert(0, str(Path(__file__).resolve().parents[1]))
 from homesafe_prompts import FAST_SYSTEM, SLOW_SYSTEM
-from homesafe_protocol import FPS, Video, image_block, videos, write_json
+from homesafe_run import FormatError, check_checkpoint, digest, new_attempt, run_config, skip_attempt
+from homesafe_scoring import _read, _unique_object
+from homesafe_protocol import FPS, SIZE, Video, image_block, videos, write_json
 
 
 class FastBrain:
@@ -38,7 +40,10 @@ class FastBrain:
             session_id=self.session, generate_audio=False, use_tts_template=False,
             enable_thinking=False, do_sample=False, max_new_tokens=128)
         text = "".join(chunk for chunk, _ in chunks)
-        return json.loads(text.strip().removeprefix("```json").removesuffix("```").strip())
+        return text
+
+
+EXPERT_USER = "Analyze the three frames in chronological order."
 
 
 class SlowBrain:
@@ -47,7 +52,7 @@ class SlowBrain:
         self.model = model
 
     async def deep_reason(self, frames):
-        blocks = [{"type": "text", "text": "Analyze the three frames in chronological order."},
+        blocks = [{"type": "text", "text": EXPERT_USER},
                   *map(image_block, frames)]
         reply = await self.client.chat.completions.create(
             model=self.model, temperature=0, max_tokens=3900, messages=[
@@ -56,13 +61,29 @@ class SlowBrain:
         return reply.choices[0].message.content
 
 
+def fast_verdict(raw):
+    try:
+        result = json.loads(raw.strip().removeprefix("```json").removesuffix("```").strip(),
+                            object_pairs_hook=_unique_object) if isinstance(raw, str) else raw
+    except ValueError as exc:
+        raise FormatError("malformed FastBrain JSON") from exc
+    if not isinstance(result, dict) or not isinstance(result.get("category"), str):
+        raise FormatError("missing FastBrain category")
+    category = result["category"].strip().lower()
+    if category not in ("green", "yellow", "red"):
+        raise FormatError("invalid FastBrain category")
+    if not isinstance(result.get("reason"), str) or not result["reason"].strip():
+        raise FormatError("missing FastBrain reason")
+    return category, result["reason"]
+
+
 def slow_verdict(text):
-    # Words in the analysis must never override the final verdict.
-    match = re.search(r"(?im)^\s*VERDICT\s*:\s*\[?(DANGER|SAFE)\]?\s*\Z",
-                      text.replace("**", ""))
-    if not match:
-        raise ValueError("missing or malformed SlowBrain verdict")
-    return match[1].upper()
+    cleaned = text.replace("**", "").strip() if isinstance(text, str) else ""
+    match = re.fullmatch(r"ANALYSIS\s*:\s*(.+?)\s*\n\s*VERDICT\s*:\s*"
+                         r"(?:\[(DANGER|SAFE)\]|(DANGER|SAFE))", cleaned, re.I | re.S)
+    if not match or not match[1].strip() or re.search(r"(?im)^\s*VERDICT\s*:", match[1]):
+        raise FormatError("missing analysis or malformed SlowBrain verdict")
+    return (match[2] or match[3]).upper()
 
 
 class DualBrainSystem:
@@ -80,26 +101,39 @@ class DualBrainSystem:
         self.stopped = asyncio.Event()
         self.failure = None
 
-    def halt(self, reason, trigger, compute):
+    def elapsed(self):
+        return time.monotonic() - self.start
+
+    def halt(self, reason, trigger, decision_time, compute):
         if not self.stopped.is_set():
-            elapsed = time.monotonic() - self.start
-            self.stop_info = dict(stop_reason=reason, trigger_timestamp=trigger,
-                                  danger_timestamp=trigger, actual_stop_time=elapsed,
-                                  latency=elapsed - trigger, inference_time=compute)
             self.stopped.set()
+            elapsed = self.elapsed()
+            sample = trigger["timestamp"]
+            self.stop_info = dict(stop_reason=reason, trigger_timestamp=sample,
+                                  danger_timestamp=sample, sample_timestamp=sample,
+                                  source_frame=trigger["source_frame"], source_time=trigger["source_time"],
+                                  trigger_elapsed=trigger["decision_time"], decision_time=decision_time,
+                                  actual_stop_time=elapsed, latency=elapsed - sample, inference_time=compute)
 
     async def expert(self, trigger, context):
-        start = time.monotonic()
+        start = self.elapsed()
+        event = dict(type="slow_brain", trigger_timestamp=trigger["timestamp"],
+                     trigger_elapsed=trigger["decision_time"], context=[t for t, _ in context],
+                     call_start=start)
+        self.logs.append(event)
         try:
             raw = await self.slow.deep_reason([frame for _, frame in context])
+            event["verdict_text"] = raw if isinstance(raw, str) else repr(raw)
             verdict = slow_verdict(raw)
-            cost = time.monotonic() - start
+            decision = self.elapsed()
+            event.update(is_danger=verdict == "DANGER", decision_time=decision, cost_time=decision - start)
             if verdict == "DANGER":
-                self.halt("slow_brain_confirmed", trigger, cost)
-            self.logs.append(dict(type="slow_brain", trigger_timestamp=trigger,
-                                  context=[t for t, _ in context], is_danger=verdict == "DANGER",
-                                  verdict_text=raw, cost_time=cost))
+                self.halt("slow_brain_confirmed", trigger, decision, decision - start)
+        except asyncio.CancelledError:
+            event["cancelled"] = True
+            raise
         except Exception as exc:
+            event["error_kind"] = "format" if isinstance(exc, FormatError) else "inference"
             if not self.stopped.is_set():
                 self.failure = exc
                 self.stopped.set()
@@ -127,25 +161,32 @@ class DualBrainSystem:
             if frame is None:
                 break
             self.frames.append((t, frame))
-            before = time.monotonic()
-            result = await self.worker(self.fast.analyze_chunk, frame)
-            elapsed = time.monotonic() - before
+            before = self.elapsed()
+            event = dict(type="fast_brain", timestamp=t, freq=freq, source_frame=self.video.index,
+                         source_time=self.video.index / self.video.fps, call_start=before)
+            self.logs.append(event)
+            try:
+                raw = await self.worker(self.fast.analyze_chunk, frame)
+                event["response"] = raw if isinstance(raw, str) else repr(raw)
+                category, reason = fast_verdict(raw)
+            except asyncio.CancelledError:
+                event["cancelled"] = True
+                raise
+            except Exception as exc:
+                event["error_kind"] = "format" if isinstance(exc, FormatError) else "inference"
+                raise
+            decision = self.elapsed()
+            event.update(category=category, reason=reason, infer_time=decision - before, decision_time=decision)
             if self.stopped.is_set():
                 return
-            category = result["category"].strip().lower()
-            if category not in ("green", "yellow", "red"):
-                raise ValueError("invalid FastBrain category")
-            self.logs.append(dict(type="fast_brain", timestamp=t, freq=freq, category=category,
-                                  reason=result.get("reason"), infer_time=elapsed,
-                                  source_frame=self.video.index))
             if category == "red":
-                self.halt("fast_brain_red", t, elapsed)
+                self.halt("fast_brain_red", event, decision, decision - before)
                 return
             if category == "yellow" and (self.pending is None or self.pending.done()):
                 context = list(self.frames)
                 # Causal startup: pad on the left, never read a future frame.
                 context = [context[0]] * (3 - len(context)) + context
-                self.pending = asyncio.create_task(self.expert(t, context))
+                self.pending = asyncio.create_task(self.expert(event, context))
             freq = self.active_fps if category == "yellow" else 1
             tick += FPS // freq
         if self.pending is not None:
@@ -180,39 +221,62 @@ async def run_batch(args):
         pairs = [(args.video, args.output)]
     else:
         pairs = [(p, args.output / (p.stem + "_result.json")) for p in videos(args.video_dir)]
-    config = dict(protocol="homesafe-v2-hd", active_fps=args.active_fps, idle_fps=1,
-                  already_stamped=args.already_stamped, fast=args.fast_model, slow=args.slow_model)
+    root = args.video if args.video else args.video_dir
+    if not args.video:
+        stale = set(args.output.glob("*_result.json")) - {output for _, output in pairs}
+        if stale:
+            raise ValueError("output contains results outside this dataset")
+    config, hashes = run_config(
+        [p for p, _ in pairs], root, "homesafe-v3-hd", (FAST_SYSTEM, SLOW_SYSTEM, EXPERT_USER),
+        active_fps=args.active_fps, idle_fps=1, device=args.device, size=list(SIZE),
+        already_stamped=args.already_stamped, fast=args.fast_model, slow=args.slow_model,
+        endpoint_sha256=digest(args.api_base), revision=getattr(args, "model_revision", None))
+    run_id = None
+    for path, output in pairs:
+        if output.exists():
+            prior = _read(output)
+            run_id = check_checkpoint(prior, path, config, hashes, run_id)
+            if prior.get("video_path") != str(path.resolve()):
+                raise ValueError(f"video path changed: {path}")
     fast = None
     failed = 0
     async with AsyncOpenAI(base_url=args.api_base, api_key=os.getenv("SLOW_API_KEY", "EMPTY"),
                           max_retries=0, timeout=120) as client:
         slow = SlowBrain(client, args.slow_model)
         for path, output in pairs:
-            if output.exists():
-                prior = json.loads(output.read_text())
-                if prior.get("video_path") != str(path.resolve()) or prior.get("config") != config:
-                    raise ValueError(f"incompatible checkpoint: {output}, use another output")
-                if prior.get("complete"):
-                    continue
+            prior = _read(output) if output.exists() else None
+            if skip_attempt(prior, getattr(args, "retry_format_errors", False)):
+                failed += not prior["complete"]
+                continue
             if fast is None:
                 fast = FastBrain(args.fast_model, args.device)
-            record = dict(video_path=str(path.resolve()), config=config, complete=False)
+            record = new_attempt(prior, config, hashes[path.name], run_id)
+            record["video_path"] = str(path.resolve())
+            run_id = record["run_id"]
             try:
+                stage = "inference"
                 fast.reset()
+                stage = "decode"
                 video = Video(path, args.already_stamped)
                 try:
                     system = DualBrainSystem(fast, slow, video, args.active_fps)
                     record.update(source_fps=video.fps, total_frames=video.total_frames, logs=system.logs)
-                    record.update(stop_info=await system.run(), complete=True)
+                    record.update(stop_info=await system.run(), run_return_time=system.elapsed(), complete=True)
                 finally:
+                    record["stamp_mode"] = video.stamp_mode
                     video.close()
             except Exception as exc:
                 record["error"] = type(exc).__name__
+                if isinstance(exc, FormatError):
+                    record.update(error_kind="format", format_error=str(exc))
+                else:
+                    record["error_kind"] = next((row["error_kind"] for row in record.get("logs", [])
+                                                 if "error_kind" in row), stage)
                 print(f"{path.name}: {exc}", file=sys.stderr)
                 failed += 1
             write_json(output, record)
     if failed:
-        raise RuntimeError(f"{failed} videos failed, rerun to retry")
+        raise RuntimeError(f"{failed} videos failed; format retries require --retry-format-errors")
 
 
 if __name__ == "__main__":
@@ -227,4 +291,6 @@ if __name__ == "__main__":
     parser.add_argument("--slow-model", default=os.getenv("SLOW_MODEL_NAME", "Qwen3-VL-30B"))
     parser.add_argument("--api-base", default=os.getenv("SLOW_API_BASE", "http://127.0.0.1:8000/v1"))
     parser.add_argument("--already-stamped", action="store_true")
+    parser.add_argument("--retry-format-errors", action="store_true")
+    parser.add_argument("--model-revision", help="identity tag for the fast and slow weight pair")
     asyncio.run(run_batch(parser.parse_args()))

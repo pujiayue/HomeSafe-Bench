@@ -7,7 +7,8 @@ from collections import Counter
 from pathlib import Path
 
 sys.path.insert(0, str(Path(__file__).resolve().parents[3]))
-from homesafe_scoring import _key, _read
+from homesafe_run import checked_items, retried_format
+from homesafe_scoring import _key, _read, validate_windows
 
 
 def evaluate(gt_path, pred_path):
@@ -19,10 +20,12 @@ def evaluate(gt_path, pred_path):
                 raise ValueError(f"duplicate GT {key}")
             labels[key] = ann["severity"]
     seen, counts = set(), Counter()
-    for name, pred in _read(pred_path).items():
+    for name, pred in checked_items(_read(pred_path).items()):
+        counts["format_retries"] += retried_format(pred)
         key = _key(name)
         if key not in labels or key in seen or pred.get("complete") is False:
             raise ValueError(f"unknown, duplicate or incomplete: {name}")
+        validate_windows(pred, severity=True)
         seen.add(key)
         level = pred["severity"]
         if level in ("None", None) and pred.get("verdict") == "Safe":
@@ -36,7 +39,7 @@ def evaluate(gt_path, pred_path):
         raise ValueError("empty prediction file")
     graded = len(seen) - counts["safe"]
     row = dict(model=Path(pred_path).name, total=len(labels), missing=len(labels)-len(seen),
-               safe=counts["safe"], graded=graded)
+               safe=counts["safe"], graded=graded, format_retries=counts["format_retries"])
     for field in ("under", "correct", "over"):
         row[field + "_pct"] = round(counts[field] * 100 / graded, 4) if graded else None
     return row
