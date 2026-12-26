@@ -45,7 +45,7 @@ for MODEL in "${MODELS[@]}"; do
     echo "----------------------------------------------------------------"
 
     # Call the Python script with explicit arguments
-    python client_closed_souece.py \
+    python client_closed_source.py \
         --model "$MODEL" \
         --api_key "$API_KEY" \
         --base_url "$BASE_URL" \
