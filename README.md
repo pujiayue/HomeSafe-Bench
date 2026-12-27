@@ -26,6 +26,7 @@ You can download the data from [Google Drive](https://drive.google.com/drive/fol
 Set up the environment:
 ```bash
 conda create -n vllm python=3.10 -y
+conda activate vllm
 pip install -r requirements_vllm.txt
 ```
 
@@ -53,10 +54,12 @@ pip install -r requirements_minicpm_o_4.5.txt
 1. Evaluation on Homesafe-Bench:
 ```bash
 cd test
-./run_all_models.sh               # Test open-source models
-./run_closed_source.sh            # Test closed-source models
-./run_all_models_severity.sh      # Test models for severity assessment
-python evaluate.py                # Evaluate test results
+export VIDEO_DIR=/path/to/DATASETS
+./run_all_models.sh Qwen/Qwen3-VL-8B-Instruct           # Test open-source models
+export OPENAI_API_KEY="<your-api-key>"
+./run_closed_source.sh gpt-5.1                          # Test closed-source models
+./run_all_models_severity.sh Qwen/Qwen3-VL-8B-Instruct  # Test models for severity assessment
+python evaluate.py --pred results/results_zero_shot_Qwen3-VL-8B-Instruct.json  # Evaluate test results
 ```
 For test and latency calculations of models not supported by the vLLM framework, please refer to the code.
 
@@ -76,7 +79,8 @@ bash run_slow_brain.sh
 
 **Step 2: Start the FastBrain & Main Detector**
 ```bash
-conda activate minicpm_o_4.6
+conda activate minicpm_o_4.5
+export VIDEO_DIR=/path/to/DATASETS
 cd detector_dual_brain
 bash run_batch_test.sh
 ```
