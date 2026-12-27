@@ -177,7 +177,10 @@ done
   must first be converted to constant frame rate with the same timeline.
   The first valid danger verdict ends detection. Severity uses the highest
   graded window and reports under/correct/over percentages among graded cases,
-  with safe and missing counts separately.
+  with safe and missing counts separately. Compact severity records require
+  both fields. Use `"verdict": "Dangerous"` with `"severity"` from `"L1"` to
+  `"L4"`, or `"verdict": "Safe"` with `"severity": "None"` (legacy JSON
+  `null` is also accepted). Invalid pairs stop evaluation before CSV output.
 * Section 4, Equations 1–4 and Table 5 use a 1 Hz idle rate and a 5 Hz active
   rate on the same 0.1 s clock. A red decision stops playback. Yellow starts
   one asynchronous expert call if none is running. Table 5 specifies the
