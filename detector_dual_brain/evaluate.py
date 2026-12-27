@@ -9,8 +9,8 @@ from statistics import mean
 
 HERE = Path(__file__).resolve().parent
 sys.path.insert(0, str(HERE.parent))
-from homesafe_run import checked_items, retried_format
-from homesafe_scoring import POINTS, _key, _read, _seconds, phase, score_data
+from evaluate import checked_items, retried_format
+from evaluate import POINTS, _key, _read, _seconds, phase, score_data
 
 
 def build_gt_lookup(gt):

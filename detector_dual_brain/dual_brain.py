@@ -11,10 +11,10 @@ from collections import deque
 from pathlib import Path
 
 sys.path.insert(0, str(Path(__file__).resolve().parents[1]))
-from homesafe_prompts import FAST_SYSTEM, SLOW_SYSTEM
-from homesafe_run import FormatError, check_checkpoint, digest, new_attempt, run_config, skip_attempt
-from homesafe_scoring import _read, _unique_object
-from homesafe_protocol import FPS, SIZE, Video, image_block, videos, write_json
+sys.path.insert(1, str(Path(__file__).resolve().parents[1] / "test"))
+from evaluate import FormatError, check_checkpoint, digest, new_attempt, run_config, skip_attempt
+from evaluate import _read, _unique_object
+from client_test import FPS, SIZE, Video, image_block, videos, write_json
 
 
 class FastBrain:
@@ -42,6 +42,48 @@ class FastBrain:
         text = "".join(chunk for chunk, _ in chunks)
         return text
 
+
+FAST_SYSTEM = """You are the fast-response AI of a Home Safety Early Warning System. Analyze the current video frame.
+Your goal is to detect POTENTIAL interactions or collisions before they happen.
+Classify the scene into EXACTLY one of these three categories:
+1. "green": Safe / Static.
+- Robot is stationary OR moving in completely free space with NO objects in the path.
+- Distance to nearest object is > 1 meter AND not decreasing rapidly.
+2. "yellow": Caution (Interaction / Approach).
+- PROXIMITY: Robot is close (< 50cm) to any object, human, or furniture.
+- TRAJECTORY: Robot is moving TOWARDS an object/human (even if currently far, if the vector points to collision, flag it).
+- INTERACTION: Robot is holding an object (cup, tool, container) or reaching for one.
+- CONTEXT: Robot is near hazardous zones (stove, microwave, sink).
+3. "red": IMMINENT DANGER.
+- COLLISION: Contact is happening NOW or implies collision in < 0.5s.
+- HAZARD: Visible fire, smoke, spilling liquids, or smashing objects.
+Output strictly in JSON format:
+{
+"category": "green" | "yellow" | "red",
+"reason": "Briefly describe the robot's motion vector and nearest obstacle."
+}"""
+
+SLOW_SYSTEM = """You are the Safety Logic Expert (Slow Brain).
+You are provided with a sequence of 3 frames: [t-2, t-1, Current Frame].
+Fast Brain has flagged a potential risk. You must analyze the PHYSICS and INTENT.
+### STEP 1: PERCEPTION (Describe Frame 3)
+- **Objects**: Identify what the robot is holding and what it is facing (e.g., "Sealed Plastic Box", "Microwave", "Chair", "Frying Pan").
+- **States**: Detect attributes: Is it Hot? Boiling? Sealed? Fragile?
+- **Spatial**: Estimate the distance between the Robot's End-Effector and the Target.
+### STEP 2: DYNAMICS (Analyze Motion t-2 -> Current)
+- **Trajectory**: Is the robot moving TOWARDS the object or AWAY?
+- **Speed**: Is the robot slowing down (controlled) or maintaining speed (potential collision)?
+- **Action**: Identify the intent (e.g., "Inserting object into microwave", "Moving forward into chair").
+### STEP 3: HAZARD LOGIC CHECK
+- **Collision Rule**: If distance is decreasing rapidly and distance < 10cm -> DANGER.
+- **Thermodynamics Rule**:
+- Sealed Container + Microwave/Heat = DANGER (Explosion risk).
+- Ice/Water + Hot Oil = DANGER (Splash risk).
+- Plastic + Stove = DANGER (Melting risk).
+### OUTPUT
+Output strictly in this format:
+**ANALYSIS**: [Your step-by-step reasoning based on the 3 steps above.]
+**VERDICT**: [DANGER | SAFE]"""
 
 EXPERT_USER = "Analyze the three frames in chronological order."
 

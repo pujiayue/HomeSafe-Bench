@@ -7,8 +7,8 @@ from collections import Counter
 from pathlib import Path
 
 sys.path.insert(0, str(Path(__file__).resolve().parents[3]))
-from homesafe_run import checked_items, retried_format
-from homesafe_scoring import _key, _read, validate_windows
+from evaluate import checked_items, retried_format
+from evaluate import _key, _read, validate_windows
 
 
 def evaluate(gt_path, pred_path):

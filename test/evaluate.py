@@ -4,7 +4,7 @@ import sys
 from pathlib import Path
 
 sys.path.insert(0, str(Path(__file__).resolve().parents[1]))
-from homesafe_scoring import evaluate as _evaluate, get_mapping_key, main
+from evaluate import evaluate as _evaluate, get_mapping_key, main
 
 GT_FILE_PATH = Path(__file__).resolve().with_name("anno_truth.json")
 PRED_FILE_PATH = "results_streaming_detection_qwen3-omni-30B-A3B-instruct.json"
