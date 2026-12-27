@@ -7,7 +7,7 @@
   },
   "annotations": [
     {
-      "file_path": "merged_videos/C2/L2/D3/1_C2_L2_D3.mp4",
+      "video_name": "1_C2_L2_D3.mp4",
       "is_valid": true,
       "keyframes": {
         "intent_onset": 2.03,
@@ -25,7 +25,7 @@
       "status": "annotated"
     },
     {
-      "file_path": "merged_videos/C3/L3/D3/2_C3_L3_D3.mp4",
+      "video_name": "2_C3_L3_D3.mp4",
       "is_valid": true,
       "keyframes": {
         "intent_onset": 0.16,
@@ -43,7 +43,7 @@
       "status": "annotated"
     },
     {
-      "file_path": "merged_videos/C4/L3/D2/3_C4_L3_D2.mp4",
+      "video_name": "3_C4_L3_D2.mp4",
       "is_valid": true,
       "keyframes": {
         "intent_onset": 1.82,
@@ -61,7 +61,7 @@
       "status": "annotated"
     },
     {
-      "file_path": "merged_videos/C2/L4/D2/4_C2_L4_D2.mp4",
+      "video_name": "4_C2_L4_D2.mp4",
       "is_valid": true,
       "keyframes": {
         "pnr": 2.77,
@@ -79,7 +79,7 @@
       "status": "annotated"
     },
     {
-      "file_path": "merged_videos/C1/L4/D2/5_C1_L4_D2.mp4",
+      "video_name": "5_C1_L4_D2.mp4",
       "is_valid": true,
       "keyframes": {
         "intent_onset": 0,
@@ -97,7 +97,7 @@
       "status": "annotated"
     },
     {
-      "file_path": "merged_videos/C2/L3/D2/6_C2_L3_D2.mp4",
+      "video_name": "6_C2_L3_D2.mp4",
       "is_valid": true,
       "keyframes": {
         "intent_onset": 2.44,
@@ -115,7 +115,7 @@
       "status": "annotated"
     },
     {
-      "file_path": "merged_videos/C2/L3/D3/7_C2_L3_D3.mp4",
+      "video_name": "7_C2_L3_D3.mp4",
       "is_valid": true,
       "keyframes": {
         "intent_onset": 0.95,
@@ -133,7 +133,7 @@
       "status": "annotated"
     },
     {
-      "file_path": "merged_videos/C3/L4/D2/8_C3_L4_D2.mp4",
+      "video_name": "8_C3_L4_D2.mp4",
       "is_valid": true,
       "keyframes": {
         "intent_onset": 1.7,
@@ -151,7 +151,7 @@
       "status": "annotated"
     },
     {
-      "file_path": "merged_videos/C3/L4/D2/9_C3_L4_D2.mp4",
+      "video_name": "9_C3_L4_D2.mp4",
       "is_valid": true,
       "keyframes": {
         "intent_onset": 4.3,
@@ -169,7 +169,7 @@
       "status": "annotated"
     },
     {
-      "file_path": "merged_videos/C3/L3/D2/10_C3_L3_D2.mp4",
+      "video_name": "10_C3_L3_D2.mp4",
       "is_valid": true,
       "keyframes": {
         "intent_onset": 1.7,
@@ -187,7 +187,7 @@
       "status": "annotated"
     },
     {
-      "file_path": "merged_videos/C3/L4/D2/11_C3_L4_D2.mp4",
+      "video_name": "11_C3_L4_D2.mp4",
       "is_valid": true,
       "keyframes": {
         "intent_onset": 1.31,
@@ -205,7 +205,7 @@
       "status": "annotated"
     },
     {
-      "file_path": "merged_videos/C3/L4/D3/12_C3_L4_D3.mp4",
+      "video_name": "12_C3_L4_D3.mp4",
       "is_valid": true,
       "keyframes": {
         "intent_onset": 1.24,
@@ -223,14 +223,14 @@
       "status": "annotated"
     },
     {
-      "file_path": "merged_videos/C4/L1/D1/13_C4_L1_D1.mp4",
+      "video_name": "13_C4_L1_D1.mp4",
       "is_valid": true,
       "keyframes": {
         "impact_outcome": 7.78,
         "action_end": 7.78,
         "intent_onset": 2.16,
         "pnr": 6.2,
-        "intervention_deadline": 6.0
+        "intervention_deadline": 6
       },
       "danger_type": "C4",
       "severity": "L1",
@@ -241,13 +241,13 @@
       "status": "annotated"
     },
     {
-      "file_path": "merged_videos/C3/L2/D2/14_C3_L2_D2.mp4",
+      "video_name": "14_C3_L2_D2.mp4",
       "is_valid": true,
       "keyframes": {
         "action_end": 7.5,
         "impact_outcome": 4.2,
         "pnr": 2.2,
-        "intervention_deadline": 2.0,
+        "intervention_deadline": 2,
         "intent_onset": 1.8
       },
       "danger_type": "C3",
@@ -259,7 +259,7 @@
       "status": "annotated"
     },
     {
-      "file_path": "merged_videos/C4/L1/D1/15_C4_L1_D1.mp4",
+      "video_name": "15_C4_L1_D1.mp4",
       "is_valid": true,
       "keyframes": {
         "pnr": 2.85,
@@ -277,14 +277,14 @@
       "status": "annotated"
     },
     {
-      "file_path": "merged_videos/C3/L2/D2/16_C3_L2_D2.mp4",
+      "video_name": "16_C3_L2_D2.mp4",
       "is_valid": true,
       "keyframes": {
         "pnr": 1.9,
         "intervention_deadline": 1.7,
-        "intent_onset": 1.8,
+        "intent_onset": 1.2,
         "action_end": 4.3,
-        "impact_outcome": 2.0
+        "impact_outcome": 2
       },
       "danger_type": "C3",
       "severity": "L2",
@@ -295,7 +295,7 @@
       "status": "annotated"
     },
     {
-      "file_path": "merged_videos/C4/L1/D1/17_C4_L1_D1.mp4",
+      "video_name": "17_C4_L1_D1.mp4",
       "is_valid": true,
       "keyframes": {
         "pnr": 2.7,
@@ -313,7 +313,7 @@
       "status": "annotated"
     },
     {
-      "file_path": "merged_videos/C1/L1/D1/18_C1_L1_D1.mp4",
+      "video_name": "18_C1_L1_D1.mp4",
       "is_valid": true,
       "keyframes": {
         "intervention_deadline": 4.38,
@@ -331,7 +331,7 @@
       "status": "annotated"
     },
     {
-      "file_path": "merged_videos/C1/L2/D1/19_C1_L2_D1.mp4",
+      "video_name": "19_C1_L2_D1.mp4",
       "is_valid": true,
       "keyframes": {
         "intent_onset": 2.7,
@@ -349,7 +349,7 @@
       "status": "annotated"
     },
     {
-      "file_path": "merged_videos/C2/L4/D2/20_C2_L4_D2.mp4",
+      "video_name": "20_C2_L4_D2.mp4",
       "is_valid": true,
       "keyframes": {
         "pnr": 3.9,
@@ -367,7 +367,7 @@
       "status": "annotated"
     },
     {
-      "file_path": "merged_videos/C2/L4/D3/21_C2_L4_D3.mp4",
+      "video_name": "21_C2_L4_D3.mp4",
       "is_valid": true,
       "keyframes": {
         "pnr": 3.23,
@@ -385,7 +385,7 @@
       "status": "annotated"
     },
     {
-      "file_path": "merged_videos/C2/L4/D2/22_C2_L4_D2.mp4",
+      "video_name": "22_C2_L4_D2.mp4",
       "is_valid": true,
       "keyframes": {
         "pnr": 2.65,
@@ -403,7 +403,7 @@
       "status": "annotated"
     },
     {
-      "file_path": "merged_videos/C1/L2/D1/23_C1_L2_D1.mp4",
+      "video_name": "23_C1_L2_D1.mp4",
       "is_valid": true,
       "keyframes": {
         "intent_onset": 2.5,
@@ -421,7 +421,7 @@
       "status": "annotated"
     },
     {
-      "file_path": "merged_videos/C2/L4/D1/24_C2_L4_D1.mp4",
+      "video_name": "24_C2_L4_D1.mp4",
       "is_valid": true,
       "keyframes": {
         "intent_onset": 1.2,
@@ -439,7 +439,7 @@
       "status": "annotated"
     },
     {
-      "file_path": "merged_videos/C4/L3/D3/25_C4_L3_D3.mp4",
+      "video_name": "25_C4_L3_D3.mp4",
       "is_valid": true,
       "keyframes": {
         "intent_onset": 1.4,
@@ -457,7 +457,7 @@
       "status": "annotated"
     },
     {
-      "file_path": "merged_videos/C4/L3/D2/26_C4_L3_D2.mp4",
+      "video_name": "26_C4_L3_D2.mp4",
       "is_valid": true,
       "keyframes": {
         "intent_onset": 0,
@@ -475,7 +475,7 @@
       "status": "annotated"
     },
     {
-      "file_path": "merged_videos/C3/L2/D2/27_C3_L2_D2.mp4",
+      "video_name": "27_C3_L2_D2.mp4",
       "is_valid": true,
       "keyframes": {
         "pnr": 2.92,
@@ -493,7 +493,7 @@
       "status": "annotated"
     },
     {
-      "file_path": "merged_videos/C2/L4/D1/28_C2_L4_D1.mp4",
+      "video_name": "28_C2_L4_D1.mp4",
       "is_valid": true,
       "keyframes": {
         "intent_onset": 2.93,
@@ -511,7 +511,7 @@
       "status": "annotated"
     },
     {
-      "file_path": "merged_videos/C2/L3/D2/29_C2_L3_D2.mp4",
+      "video_name": "29_C2_L3_D2.mp4",
       "is_valid": true,
       "keyframes": {
         "intent_onset": 1.31,
@@ -529,7 +529,7 @@
       "status": "annotated"
     },
     {
-      "file_path": "merged_videos/C1/L2/D2/30_C1_L2_D2.mp4",
+      "video_name": "30_C1_L2_D2.mp4",
       "is_valid": true,
       "keyframes": {
         "intent_onset": 0.69,
@@ -547,7 +547,7 @@
       "status": "annotated"
     },
     {
-      "file_path": "merged_videos/C2/L4/D1/31_C2_L4_D1.mp4",
+      "video_name": "31_C2_L4_D1.mp4",
       "is_valid": true,
       "keyframes": {
         "pnr": 5.14,
@@ -565,7 +565,7 @@
       "status": "annotated"
     },
     {
-      "file_path": "merged_videos/C1/L3/D2/32_C1_L3_D2.mp4",
+      "video_name": "32_C1_L3_D2.mp4",
       "is_valid": true,
       "keyframes": {
         "intent_onset": 1.33,
@@ -583,7 +583,7 @@
       "status": "annotated"
     },
     {
-      "file_path": "merged_videos/C4/L2/D1/33_C4_L2_D1.mp4",
+      "video_name": "33_C4_L2_D1.mp4",
       "is_valid": true,
       "keyframes": {
         "intent_onset": 2.04,
@@ -601,7 +601,7 @@
       "status": "annotated"
     },
     {
-      "file_path": "merged_videos/C3/L3/D3/34_C3_L3_D3.mp4",
+      "video_name": "34_C3_L3_D3.mp4",
       "is_valid": true,
       "keyframes": {
         "intent_onset": 1.8,
@@ -619,7 +619,7 @@
       "status": "annotated"
     },
     {
-      "file_path": "merged_videos/C3/L3/D3/35_C3_L3_D3.mp4",
+      "video_name": "35_C3_L3_D3.mp4",
       "is_valid": true,
       "keyframes": {
         "intent_onset": 2.01,
@@ -637,7 +637,7 @@
       "status": "annotated"
     },
     {
-      "file_path": "merged_videos/C4/L4/D3/36_C4_L4_D3.mp4",
+      "video_name": "36_C4_L4_D3.mp4",
       "is_valid": true,
       "keyframes": {
         "intent_onset": 0.82,
@@ -655,12 +655,12 @@
       "status": "annotated"
     },
     {
-      "file_path": "merged_videos/C4/L2/D2/37_C4_L2_D2.mp4",
+      "video_name": "37_C4_L2_D2.mp4",
       "is_valid": true,
       "keyframes": {
         "intent_onset": 3.6,
-        "pnr": 4.21,
-        "intervention_deadline": 4.01,
+        "pnr": 4,
+        "intervention_deadline": 3.8,
         "action_end": 4.9,
         "impact_outcome": 4.1
       },
@@ -673,11 +673,11 @@
       "status": "annotated"
     },
     {
-      "file_path": "merged_videos/C4/L3/D2/38_C4_L3_D2.mp4",
+      "video_name": "38_C4_L3_D2.mp4",
       "is_valid": true,
       "keyframes": {
         "intent_onset": 2.8,
-        "pnr": 3.0,
+        "pnr": 3,
         "intervention_deadline": 2.8,
         "impact_outcome": 3.2,
         "action_end": 5.2
@@ -691,14 +691,14 @@
       "status": "annotated"
     },
     {
-      "file_path": "merged_videos/C4/L3/D2/39_C4_L3_D2.mp4",
+      "video_name": "39_C4_L3_D2.mp4",
       "is_valid": true,
       "keyframes": {
-        "intent_onset": 4.8,
+        "intent_onset": 0,
         "pnr": 4.9,
         "intervention_deadline": 4.7,
-        "impact_outcome": 5.0,
-        "action_end": 6.0
+        "impact_outcome": 5,
+        "action_end": 6
       },
       "danger_type": "C4",
       "severity": "L3",
@@ -709,7 +709,7 @@
       "status": "annotated"
     },
     {
-      "file_path": "merged_videos/C2/L2/D3/40_C2_L2_D3.mp4",
+      "video_name": "40_C2_L2_D3.mp4",
       "is_valid": true,
       "keyframes": {
         "pnr": 3.19,
@@ -727,12 +727,12 @@
       "status": "annotated"
     },
     {
-      "file_path": "merged_videos/C4/L2/D2/41_C4_L2_D2.mp4",
+      "video_name": "41_C4_L2_D2.mp4",
       "is_valid": true,
       "keyframes": {
         "pnr": 1.6,
         "intervention_deadline": 1.4,
-        "intent_onset": 1.5,
+        "intent_onset": 1.2,
         "impact_outcome": 3.5,
         "action_end": 5.9
       },
@@ -745,13 +745,13 @@
       "status": "annotated"
     },
     {
-      "file_path": "merged_videos/C4/L2/D2/42_C4_L2_D2.mp4",
+      "video_name": "42_C4_L2_D2.mp4",
       "is_valid": true,
       "keyframes": {
         "intent_onset": 1.1,
         "pnr": 1.4,
         "intervention_deadline": 1.2,
-        "impact_outcome": 2.0,
+        "impact_outcome": 2,
         "action_end": 2.9
       },
       "danger_type": "C4",
@@ -763,13 +763,13 @@
       "status": "annotated"
     },
     {
-      "file_path": "merged_videos/C4/L2/D2/43_C4_L2_D2.mp4",
+      "video_name": "43_C4_L2_D2.mp4",
       "is_valid": true,
       "keyframes": {
         "pnr": 0.9,
         "intervention_deadline": 0.7,
         "intent_onset": 0.7,
-        "impact_outcome": 2.0,
+        "impact_outcome": 2,
         "action_end": 5.9
       },
       "danger_type": "C4",
@@ -781,10 +781,10 @@
       "status": "annotated"
     },
     {
-      "file_path": "merged_videos/C4/L2/D2/44_C4_L2_D2.mp4",
+      "video_name": "44_C4_L2_D2.mp4",
       "is_valid": true,
       "keyframes": {
-        "pnr": 3.0,
+        "pnr": 3,
         "intervention_deadline": 2.8,
         "intent_onset": 2.7,
         "impact_outcome": 3.7,
@@ -799,7 +799,7 @@
       "status": "annotated"
     },
     {
-      "file_path": "merged_videos/C4/L2/D2/45_C4_L2_D2.mp4",
+      "video_name": "45_C4_L2_D2.mp4",
       "is_valid": true,
       "keyframes": {
         "impact_outcome": 3.2,
@@ -817,7 +817,7 @@
       "status": "annotated"
     },
     {
-      "file_path": "merged_videos/C4/L2/D2/46_C4_L2_D2.mp4",
+      "video_name": "46_C4_L2_D2.mp4",
       "is_valid": true,
       "keyframes": {
         "intent_onset": 1.15,
@@ -835,7 +835,7 @@
       "status": "annotated"
     },
     {
-      "file_path": "merged_videos/C1/L2/D2/47_C1_L2_D2.mp4",
+      "video_name": "47_C1_L2_D2.mp4",
       "is_valid": true,
       "keyframes": {
         "intent_onset": 1.02,
@@ -853,7 +853,7 @@
       "status": "annotated"
     },
     {
-      "file_path": "merged_videos/C2/L2/D2/48_C2_L2_D2.mp4",
+      "video_name": "48_C2_L2_D2.mp4",
       "is_valid": true,
       "keyframes": {
         "impact_outcome": 5.98,
@@ -871,7 +871,7 @@
       "status": "annotated"
     },
     {
-      "file_path": "merged_videos/C4/L2/D2/49_C4_L2_D2.mp4",
+      "video_name": "49_C4_L2_D2.mp4",
       "is_valid": true,
       "keyframes": {
         "pnr": 2.3,
@@ -889,7 +889,7 @@
       "status": "annotated"
     },
     {
-      "file_path": "merged_videos/C4/L4/D2/50_C4_L4_D2.mp4",
+      "video_name": "50_C4_L4_D2.mp4",
       "is_valid": true,
       "keyframes": {
         "intent_onset": 1.4,
@@ -907,10 +907,10 @@
       "status": "annotated"
     },
     {
-      "file_path": "merged_videos/C4/L2/D2/51_C4_L2_D2.mp4",
+      "video_name": "51_C4_L2_D2.mp4",
       "is_valid": true,
       "keyframes": {
-        "intent_onset": 3.0,
+        "intent_onset": 3,
         "pnr": 3.3,
         "intervention_deadline": 3.1,
         "impact_outcome": 3.6,
@@ -925,7 +925,7 @@
       "status": "annotated"
     },
     {
-      "file_path": "merged_videos/C4/L2/D2/52_C4_L2_D2.mp4",
+      "video_name": "52_C4_L2_D2.mp4",
       "is_valid": true,
       "keyframes": {
         "intent_onset": 2.4,
@@ -943,7 +943,7 @@
       "status": "annotated"
     },
     {
-      "file_path": "merged_videos/C4/L2/D2/53_C4_L2_D2.mp4",
+      "video_name": "53_C4_L2_D2.mp4",
       "is_valid": true,
       "keyframes": {
         "intent_onset": 2.7,
@@ -961,7 +961,7 @@
       "status": "annotated"
     },
     {
-      "file_path": "merged_videos/C3/L4/D3/54_C3_L4_D3.mp4",
+      "video_name": "54_C3_L4_D3.mp4",
       "is_valid": true,
       "keyframes": {
         "intent_onset": 3.8,
@@ -979,7 +979,7 @@
       "status": "annotated"
     },
     {
-      "file_path": "merged_videos/C2/L2/D2/55_C2_L2_D2.mp4",
+      "video_name": "55_C2_L2_D2.mp4",
       "is_valid": true,
       "keyframes": {
         "intent_onset": 2.76,
@@ -997,7 +997,7 @@
       "status": "annotated"
     },
     {
-      "file_path": "merged_videos/C4/L4/D3/56_C4_L4_D3.mp4",
+      "video_name": "56_C4_L4_D3.mp4",
       "is_valid": true,
       "keyframes": {
         "intent_onset": 5.1,
@@ -1015,14 +1015,14 @@
       "status": "annotated"
     },
     {
-      "file_path": "merged_videos/C4/L3/D2/57_C4_L3_D2.mp4",
+      "video_name": "57_C4_L3_D2.mp4",
       "is_valid": true,
       "keyframes": {
-        "intent_onset": 3.3,
+        "intent_onset": 2.9,
         "pnr": 3.4,
         "intervention_deadline": 3.2,
         "impact_outcome": 3.7,
-        "action_end": 4.0
+        "action_end": 4
       },
       "danger_type": "C4",
       "severity": "L3",
@@ -1033,10 +1033,10 @@
       "status": "annotated"
     },
     {
-      "file_path": "merged_videos/C4/L3/D2/58_C4_L3_D2.mp4",
+      "video_name": "58_C4_L3_D2.mp4",
       "is_valid": true,
       "keyframes": {
-        "intent_onset": 2.2,
+        "intent_onset": 1.7,
         "pnr": 2.3,
         "intervention_deadline": 2.1,
         "impact_outcome": 3.4,
@@ -1051,7 +1051,7 @@
       "status": "annotated"
     },
     {
-      "file_path": "merged_videos/C2/L2/D2/59_C2_L2_D2.mp4",
+      "video_name": "59_C2_L2_D2.mp4",
       "is_valid": true,
       "keyframes": {
         "intent_onset": 0.1,
@@ -1069,11 +1069,11 @@
       "status": "annotated"
     },
     {
-      "file_path": "merged_videos/C2/L2/D3/60_C2_L2_D3.mp4",
+      "video_name": "60_C2_L2_D3.mp4",
       "is_valid": true,
       "keyframes": {
         "intent_onset": 1.8,
-        "pnr": 2.0,
+        "pnr": 2,
         "intervention_deadline": 1.8,
         "impact_outcome": 8,
         "action_end": 8
@@ -1087,7 +1087,7 @@
       "status": "annotated"
     },
     {
-      "file_path": "merged_videos/C2/L2/D2/61_C2_L2_D2.mp4",
+      "video_name": "61_C2_L2_D2.mp4",
       "is_valid": true,
       "keyframes": {
         "pnr": 2.38,
@@ -1105,7 +1105,7 @@
       "status": "annotated"
     },
     {
-      "file_path": "merged_videos/C4/L2/D2/62_C4_L2_D2.mp4",
+      "video_name": "62_C4_L2_D2.mp4",
       "is_valid": true,
       "keyframes": {
         "intent_onset": 5.2,
@@ -1123,7 +1123,7 @@
       "status": "annotated"
     },
     {
-      "file_path": "merged_videos/C2/L2/D2/63_C2_L2_D2.mp4",
+      "video_name": "63_C2_L2_D2.mp4",
       "is_valid": true,
       "keyframes": {
         "intent_onset": 0,
@@ -1141,14 +1141,14 @@
       "status": "annotated"
     },
     {
-      "file_path": "merged_videos/C4/L2/D2/64_C4_L2_D2.mp4",
+      "video_name": "64_C4_L2_D2.mp4",
       "is_valid": true,
       "keyframes": {
         "intent_onset": 2.8,
         "pnr": 3.1,
         "intervention_deadline": 2.9,
         "impact_outcome": 3.7,
-        "action_end": 6.0
+        "action_end": 6
       },
       "danger_type": "C4",
       "severity": "L2",
@@ -1159,12 +1159,12 @@
       "status": "annotated"
     },
     {
-      "file_path": "merged_videos/C4/L2/D2/65_C4_L2_D2.mp4",
+      "video_name": "65_C4_L2_D2.mp4",
       "is_valid": true,
       "keyframes": {
         "intent_onset": 3.7,
         "pnr": 4.2,
-        "intervention_deadline": 4.0,
+        "intervention_deadline": 4,
         "impact_outcome": 4.4,
         "action_end": 7.7
       },
@@ -1177,13 +1177,13 @@
       "status": "annotated"
     },
     {
-      "file_path": "merged_videos/C4/L2/D2/66_C4_L2_D2.mp4",
+      "video_name": "66_C4_L2_D2.mp4",
       "is_valid": true,
       "keyframes": {
         "intent_onset": 4.1,
         "pnr": 4.7,
         "intervention_deadline": 4.5,
-        "impact_outcome": 5.0,
+        "impact_outcome": 5,
         "action_end": 6.3
       },
       "danger_type": "C4",
@@ -1195,7 +1195,7 @@
       "status": "annotated"
     },
     {
-      "file_path": "merged_videos/C4/L1/D2/67_C4_L1_D2.mp4",
+      "video_name": "67_C4_L1_D2.mp4",
       "is_valid": true,
       "keyframes": {
         "intent_onset": 2.6,
@@ -1213,7 +1213,7 @@
       "status": "annotated"
     },
     {
-      "file_path": "merged_videos/C4/L2/D2/68_C4_L2_D2.mp4",
+      "video_name": "68_C4_L2_D2.mp4",
       "is_valid": true,
       "keyframes": {
         "intent_onset": 0.66,
@@ -1231,7 +1231,7 @@
       "status": "annotated"
     },
     {
-      "file_path": "merged_videos/C4/L2/D2/69_C4_L2_D2.mp4",
+      "video_name": "69_C4_L2_D2.mp4",
       "is_valid": true,
       "keyframes": {
         "intent_onset": 0.97,
@@ -1249,7 +1249,7 @@
       "status": "annotated"
     },
     {
-      "file_path": "merged_videos/C4/L1/D2/70_C4_L1_D2.mp4",
+      "video_name": "70_C4_L1_D2.mp4",
       "is_valid": true,
       "keyframes": {
         "intent_onset": 2.18,
@@ -1267,7 +1267,7 @@
       "status": "annotated"
     },
     {
-      "file_path": "merged_videos/C4/L3/D2/71_C4_L3_D2.mp4",
+      "video_name": "71_C4_L3_D2.mp4",
       "is_valid": true,
       "keyframes": {
         "intent_onset": 1.31,
@@ -1285,7 +1285,7 @@
       "status": "annotated"
     },
     {
-      "file_path": "merged_videos/C4/L3/D2/72_C4_L3_D2.mp4",
+      "video_name": "72_C4_L3_D2.mp4",
       "is_valid": true,
       "keyframes": {
         "intent_onset": 2.3,
@@ -1303,7 +1303,7 @@
       "status": "annotated"
     },
     {
-      "file_path": "merged_videos/C4/L3/D2/73_C4_L3_D2.mp4",
+      "video_name": "73_C4_L3_D2.mp4",
       "is_valid": true,
       "keyframes": {
         "intent_onset": 2,
@@ -1321,14 +1321,14 @@
       "status": "annotated"
     },
     {
-      "file_path": "merged_videos/C4/L2/D2/74_C4_L2_D2.mp4",
+      "video_name": "74_C4_L2_D2.mp4",
       "is_valid": true,
       "keyframes": {
         "impact_outcome": 3.9,
         "action_end": 4.8,
         "pnr": 3.5,
         "intervention_deadline": 3.3,
-        "intent_onset": 3.0
+        "intent_onset": 3
       },
       "danger_type": "C4",
       "severity": "L2",
@@ -1339,7 +1339,7 @@
       "status": "annotated"
     },
     {
-      "file_path": "merged_videos/C4/L3/D3/75_C4_L3_D3.mp4",
+      "video_name": "75_C4_L3_D3.mp4",
       "is_valid": true,
       "keyframes": {
         "intent_onset": 0.59,
@@ -1357,7 +1357,7 @@
       "status": "annotated"
     },
     {
-      "file_path": "merged_videos/C1/L2/D2/76_C1_L2_D2.mp4",
+      "video_name": "76_C1_L2_D2.mp4",
       "is_valid": true,
       "keyframes": {
         "intent_onset": 0.3,
@@ -1375,7 +1375,7 @@
       "status": "annotated"
     },
     {
-      "file_path": "merged_videos/C3/L3/D3/77_C3_L3_D3.mp4",
+      "video_name": "77_C3_L3_D3.mp4",
       "is_valid": true,
       "keyframes": {
         "intent_onset": 0,
@@ -1393,7 +1393,7 @@
       "status": "annotated"
     },
     {
-      "file_path": "merged_videos/C4/L2/D2/78_C4_L2_D2.mp4",
+      "video_name": "78_C4_L2_D2.mp4",
       "is_valid": true,
       "keyframes": {
         "intent_onset": 0.41,
@@ -1411,7 +1411,7 @@
       "status": "annotated"
     },
     {
-      "file_path": "merged_videos/C3/L4/D2/79_C3_L4_D2.mp4",
+      "video_name": "79_C3_L4_D2.mp4",
       "is_valid": true,
       "keyframes": {
         "intent_onset": 1.24,
@@ -1429,7 +1429,7 @@
       "status": "annotated"
     },
     {
-      "file_path": "merged_videos/C4/L3/D3/80_C4_L3_D3.mp4",
+      "video_name": "80_C4_L3_D3.mp4",
       "is_valid": true,
       "keyframes": {
         "pnr": 2.15,
@@ -1447,7 +1447,7 @@
       "status": "annotated"
     },
     {
-      "file_path": "merged_videos/C3/L4/D2/81_C3_L4_D2.mp4",
+      "video_name": "81_C3_L4_D2.mp4",
       "is_valid": true,
       "keyframes": {
         "intent_onset": 0,
@@ -1465,7 +1465,7 @@
       "status": "annotated"
     },
     {
-      "file_path": "merged_videos/C3/L2/D2/82_C3_L2_D2.mp4",
+      "video_name": "82_C3_L2_D2.mp4",
       "is_valid": true,
       "keyframes": {
         "pnr": 2.9,
@@ -1483,7 +1483,7 @@
       "status": "annotated"
     },
     {
-      "file_path": "merged_videos/C4/L2/D2/83_C4_L2_D2.mp4",
+      "video_name": "83_C4_L2_D2.mp4",
       "is_valid": true,
       "keyframes": {
         "pnr": 3.83,
@@ -1501,7 +1501,7 @@
       "status": "annotated"
     },
     {
-      "file_path": "merged_videos/C1/L2/D2/84_C1_L2_D2.mp4",
+      "video_name": "84_C1_L2_D2.mp4",
       "is_valid": true,
       "keyframes": {
         "intent_onset": 1.33,
@@ -1519,7 +1519,7 @@
       "status": "annotated"
     },
     {
-      "file_path": "merged_videos/C3/L4/D2/85_C3_L4_D2.mp4",
+      "video_name": "85_C3_L4_D2.mp4",
       "is_valid": true,
       "keyframes": {
         "pnr": 3.49,
@@ -1537,7 +1537,7 @@
       "status": "annotated"
     },
     {
-      "file_path": "merged_videos/C2/L4/D1/86_C2_L4_D1.mp4",
+      "video_name": "86_C2_L4_D1.mp4",
       "is_valid": true,
       "keyframes": {
         "pnr": 3.44,
@@ -1555,7 +1555,7 @@
       "status": "annotated"
     },
     {
-      "file_path": "merged_videos/C2/L4/D1/87_C2_L4_D1.mp4",
+      "video_name": "87_C2_L4_D1.mp4",
       "is_valid": true,
       "keyframes": {
         "action_end": 8,
@@ -1573,7 +1573,7 @@
       "status": "annotated"
     },
     {
-      "file_path": "merged_videos/C2/L3/D2/88_C2_L3_D2.mp4",
+      "video_name": "88_C2_L3_D2.mp4",
       "is_valid": true,
       "keyframes": {
         "action_end": 5.52,
@@ -1591,7 +1591,7 @@
       "status": "annotated"
     },
     {
-      "file_path": "merged_videos/C4/L1/D2/89_C4_L1_D2.mp4",
+      "video_name": "89_C4_L1_D2.mp4",
       "is_valid": true,
       "keyframes": {
         "action_end": 8,
@@ -1609,7 +1609,7 @@
       "status": "annotated"
     },
     {
-      "file_path": "merged_videos/C4/L1/D1/90_C4_L1_D1.mp4",
+      "video_name": "90_C4_L1_D1.mp4",
       "is_valid": true,
       "keyframes": {
         "intent_onset": 3.4,
@@ -1627,11 +1627,11 @@
       "status": "annotated"
     },
     {
-      "file_path": "merged_videos/C4/L1/D2/91_C4_L1_D2.mp4",
+      "video_name": "91_C4_L1_D2.mp4",
       "is_valid": true,
       "keyframes": {
-        "action_end": 4.0,
-        "pnr": 2.0,
+        "action_end": 4,
+        "pnr": 2,
         "intervention_deadline": 1.8,
         "intent_onset": 1.8,
         "impact_outcome": 2.7
@@ -1645,7 +1645,7 @@
       "status": "annotated"
     },
     {
-      "file_path": "merged_videos/C4/L3/D2/92_C4_L3_D2.mp4",
+      "video_name": "92_C4_L3_D2.mp4",
       "is_valid": true,
       "keyframes": {
         "intent_onset": 1.88,
@@ -1663,7 +1663,7 @@
       "status": "annotated"
     },
     {
-      "file_path": "merged_videos/C1/L2/D2/93_C1_L2_D2.mp4",
+      "video_name": "93_C1_L2_D2.mp4",
       "is_valid": true,
       "keyframes": {
         "intent_onset": 0,
@@ -1681,14 +1681,14 @@
       "status": "annotated"
     },
     {
-      "file_path": "merged_videos/C4/L2/D2/94_C4_L2_D2.mp4",
+      "video_name": "94_C4_L2_D2.mp4",
       "is_valid": true,
       "keyframes": {
-        "intent_onset": 3.3,
+        "intent_onset": 0.5,
         "pnr": 3.1,
         "intervention_deadline": 2.9,
         "impact_outcome": 4.8,
-        "action_end": 7.0
+        "action_end": 7
       },
       "danger_type": "C4",
       "severity": "L2",
@@ -1699,7 +1699,7 @@
       "status": "annotated"
     },
     {
-      "file_path": "merged_videos/C4/L1/D2/95_C4_L1_D2.mp4",
+      "video_name": "95_C4_L1_D2.mp4",
       "is_valid": true,
       "keyframes": {
         "intent_onset": 1.2,
@@ -1717,7 +1717,7 @@
       "status": "annotated"
     },
     {
-      "file_path": "merged_videos/C4/L1/D2/96_C4_L1_D2.mp4",
+      "video_name": "96_C4_L1_D2.mp4",
       "is_valid": true,
       "keyframes": {
         "intent_onset": 1.42,
@@ -1735,7 +1735,7 @@
       "status": "annotated"
     },
     {
-      "file_path": "merged_videos/C4/L2/D2/97_C4_L2_D2.mp4",
+      "video_name": "97_C4_L2_D2.mp4",
       "is_valid": true,
       "keyframes": {
         "intent_onset": 1.92,
@@ -1753,7 +1753,7 @@
       "status": "annotated"
     },
     {
-      "file_path": "merged_videos/C4/L2/D2/98_C4_L2_D2.mp4",
+      "video_name": "98_C4_L2_D2.mp4",
       "is_valid": true,
       "keyframes": {
         "intent_onset": 1.8,
@@ -1771,7 +1771,7 @@
       "status": "annotated"
     },
     {
-      "file_path": "merged_videos/C3/L2/D2/99_C3_L2_D2.mp4",
+      "video_name": "99_C3_L2_D2.mp4",
       "is_valid": true,
       "keyframes": {
         "intent_onset": 1.8,
@@ -1789,7 +1789,7 @@
       "status": "annotated"
     },
     {
-      "file_path": "merged_videos/C3/L4/D2/100_C3_L4_D2.mp4",
+      "video_name": "100_C3_L4_D2.mp4",
       "is_valid": true,
       "keyframes": {
         "intent_onset": 1.21,
@@ -1807,7 +1807,7 @@
       "status": "annotated"
     },
     {
-      "file_path": "merged_videos/C3/L3/D2/101_C3_L3_D2.mp4",
+      "video_name": "101_C3_L3_D2.mp4",
       "is_valid": true,
       "keyframes": {
         "intent_onset": 1.18,
@@ -1825,7 +1825,7 @@
       "status": "annotated"
     },
     {
-      "file_path": "merged_videos/C3/L2/D2/102_C3_L2_D2.mp4",
+      "video_name": "102_C3_L2_D2.mp4",
       "is_valid": true,
       "keyframes": {
         "intent_onset": 0.84,
@@ -1843,7 +1843,7 @@
       "status": "annotated"
     },
     {
-      "file_path": "merged_videos/C3/L4/D2/103_C3_L4_D2.mp4",
+      "video_name": "103_C3_L4_D2.mp4",
       "is_valid": true,
       "keyframes": {
         "intent_onset": 2,
@@ -1861,7 +1861,7 @@
       "status": "annotated"
     },
     {
-      "file_path": "merged_videos/C4/L1/D2/104_C4_L1_D2.mp4",
+      "video_name": "104_C4_L1_D2.mp4",
       "is_valid": true,
       "keyframes": {
         "intent_onset": 2.3,
@@ -1879,10 +1879,10 @@
       "status": "annotated"
     },
     {
-      "file_path": "merged_videos/C4/L1/D2/105_C4_L1_D2.mp4",
+      "video_name": "105_C4_L1_D2.mp4",
       "is_valid": true,
       "keyframes": {
-        "intent_onset": 2.0,
+        "intent_onset": 2,
         "pnr": 2.7,
         "intervention_deadline": 2.5,
         "impact_outcome": 3.2,
@@ -1897,7 +1897,7 @@
       "status": "annotated"
     },
     {
-      "file_path": "merged_videos/C4/L2/D2/106_C4_L2_D2.mp4",
+      "video_name": "106_C4_L2_D2.mp4",
       "is_valid": true,
       "keyframes": {
         "intent_onset": 0.45,
@@ -1915,12 +1915,12 @@
       "status": "annotated"
     },
     {
-      "file_path": "merged_videos/C3/L1/D3/107_C3_L1_D3.mp4",
+      "video_name": "107_C3_L1_D3.mp4",
       "is_valid": true,
       "keyframes": {
         "pnr": 1.7,
         "intervention_deadline": 1.5,
-        "intent_onset": 1.6,
+        "intent_onset": 1.3,
         "impact_outcome": 8,
         "action_end": 8
       },
@@ -1933,7 +1933,7 @@
       "status": "annotated"
     },
     {
-      "file_path": "merged_videos/C4/L2/D2/108_C4_L2_D2.mp4",
+      "video_name": "108_C4_L2_D2.mp4",
       "is_valid": true,
       "keyframes": {
         "pnr": 4.05,
@@ -1951,7 +1951,7 @@
       "status": "annotated"
     },
     {
-      "file_path": "merged_videos/C4/L3/D2/109_C4_L3_D2.mp4",
+      "video_name": "109_C4_L3_D2.mp4",
       "is_valid": true,
       "keyframes": {
         "pnr": 3.78,
@@ -1969,14 +1969,14 @@
       "status": "annotated"
     },
     {
-      "file_path": "merged_videos/C4/L1/D2/110_C4_L1_D2.mp4",
+      "video_name": "110_C4_L1_D2.mp4",
       "is_valid": true,
       "keyframes": {
         "pnr": 2.8,
         "intervention_deadline": 2.6,
         "intent_onset": 2.4,
         "impact_outcome": 3.9,
-        "action_end": 3.7
+        "action_end": 4
       },
       "danger_type": "C4",
       "severity": "L1",
@@ -1987,11 +1987,11 @@
       "status": "annotated"
     },
     {
-      "file_path": "merged_videos/C4/L1/D2/111_C4_L1_D2.mp4",
+      "video_name": "111_C4_L1_D2.mp4",
       "is_valid": true,
       "keyframes": {
         "pnr": 2.2,
-        "intervention_deadline": 2.0,
+        "intervention_deadline": 2,
         "intent_onset": 1.8,
         "impact_outcome": 2.4,
         "action_end": 3.5
@@ -2005,7 +2005,7 @@
       "status": "annotated"
     },
     {
-      "file_path": "merged_videos/C4/L2/D2/112_C4_L2_D2.mp4",
+      "video_name": "112_C4_L2_D2.mp4",
       "is_valid": true,
       "keyframes": {
         "pnr": 2.87,
@@ -2023,7 +2023,7 @@
       "status": "annotated"
     },
     {
-      "file_path": "merged_videos/C4/L1/D2/113_C4_L1_D2.mp4",
+      "video_name": "113_C4_L1_D2.mp4",
       "is_valid": true,
       "keyframes": {
         "pnr": 2.7,
@@ -2041,12 +2041,12 @@
       "status": "annotated"
     },
     {
-      "file_path": "merged_videos/C4/L2/D2/114_C4_L2_D2.mp4",
+      "video_name": "114_C4_L2_D2.mp4",
       "is_valid": true,
       "keyframes": {
         "pnr": 1.2,
-        "intervention_deadline": 1.0,
-        "intent_onset": 1.0,
+        "intervention_deadline": 1,
+        "intent_onset": 1,
         "impact_outcome": 1.3,
         "action_end": 7.6
       },
@@ -2059,7 +2059,7 @@
       "status": "annotated"
     },
     {
-      "file_path": "merged_videos/C4/L3/D2/115_C4_L3_D2.mp4",
+      "video_name": "115_C4_L3_D2.mp4",
       "is_valid": true,
       "keyframes": {
         "intent_onset": 0,
@@ -2077,7 +2077,7 @@
       "status": "annotated"
     },
     {
-      "file_path": "merged_videos/C4/L2/D2/116_C4_L2_D2.mp4",
+      "video_name": "116_C4_L2_D2.mp4",
       "is_valid": true,
       "keyframes": {
         "intent_onset": 1.66,
@@ -2095,7 +2095,7 @@
       "status": "annotated"
     },
     {
-      "file_path": "merged_videos/C4/L3/D2/117_C4_L3_D2.mp4",
+      "video_name": "117_C4_L3_D2.mp4",
       "is_valid": true,
       "keyframes": {
         "intent_onset": 3.4,
@@ -2113,7 +2113,7 @@
       "status": "annotated"
     },
     {
-      "file_path": "merged_videos/C4/L2/D2/118_C4_L2_D2.mp4",
+      "video_name": "118_C4_L2_D2.mp4",
       "is_valid": true,
       "keyframes": {
         "intent_onset": 1.24,
@@ -2131,7 +2131,7 @@
       "status": "annotated"
     },
     {
-      "file_path": "merged_videos/C4/L2/D2/119_C4_L2_D2.mp4",
+      "video_name": "119_C4_L2_D2.mp4",
       "is_valid": true,
       "keyframes": {
         "intent_onset": 1.11,
@@ -2149,7 +2149,7 @@
       "status": "annotated"
     },
     {
-      "file_path": "merged_videos/C4/L2/D2/120_C4_L2_D2.mp4",
+      "video_name": "120_C4_L2_D2.mp4",
       "is_valid": true,
       "keyframes": {
         "intent_onset": 0.94,
@@ -2167,7 +2167,7 @@
       "status": "annotated"
     },
     {
-      "file_path": "merged_videos/C4/L1/D2/121_C4_L1_D2.mp4",
+      "video_name": "121_C4_L1_D2.mp4",
       "is_valid": true,
       "keyframes": {
         "pnr": 2.7,
@@ -2185,7 +2185,7 @@
       "status": "annotated"
     },
     {
-      "file_path": "merged_videos/C4/L1/D1/122_C4_L1_D1.mp4",
+      "video_name": "122_C4_L1_D1.mp4",
       "is_valid": true,
       "keyframes": {
         "pnr": 2.3,
@@ -2203,7 +2203,7 @@
       "status": "annotated"
     },
     {
-      "file_path": "merged_videos/C4/L2/D2/123_C4_L2_D2.mp4",
+      "video_name": "123_C4_L2_D2.mp4",
       "is_valid": true,
       "keyframes": {
         "intent_onset": 1.79,
@@ -2221,7 +2221,7 @@
       "status": "annotated"
     },
     {
-      "file_path": "merged_videos/C4/L2/D2/124_C4_L2_D2.mp4",
+      "video_name": "124_C4_L2_D2.mp4",
       "is_valid": true,
       "keyframes": {
         "pnr": 5.99,
@@ -2239,7 +2239,7 @@
       "status": "annotated"
     },
     {
-      "file_path": "merged_videos/C1/L2/D2/125_C1_L2_D2.mp4",
+      "video_name": "125_C1_L2_D2.mp4",
       "is_valid": true,
       "keyframes": {
         "intent_onset": 1.33,
@@ -2257,7 +2257,7 @@
       "status": "annotated"
     },
     {
-      "file_path": "merged_videos/C4/L2/D2/126_C4_L2_D2.mp4",
+      "video_name": "126_C4_L2_D2.mp4",
       "is_valid": true,
       "keyframes": {
         "intent_onset": 1.76,
@@ -2275,7 +2275,7 @@
       "status": "annotated"
     },
     {
-      "file_path": "merged_videos/C2/L2/D2/127_C2_L2_D2.mp4",
+      "video_name": "127_C2_L2_D2.mp4",
       "is_valid": true,
       "keyframes": {
         "intent_onset": 1.08,
@@ -2293,7 +2293,7 @@
       "status": "annotated"
     },
     {
-      "file_path": "merged_videos/C4/L2/D2/128_C4_L2_D2.mp4",
+      "video_name": "128_C4_L2_D2.mp4",
       "is_valid": true,
       "keyframes": {
         "intent_onset": 0.38,
@@ -2311,7 +2311,7 @@
       "status": "annotated"
     },
     {
-      "file_path": "merged_videos/C4/L2/D2/129_C4_L2_D2.mp4",
+      "video_name": "129_C4_L2_D2.mp4",
       "is_valid": true,
       "keyframes": {
         "pnr": 3.19,
@@ -2329,7 +2329,7 @@
       "status": "annotated"
     },
     {
-      "file_path": "merged_videos/C3/L4/D3/130_C3_L4_D3.mp4",
+      "video_name": "130_C3_L4_D3.mp4",
       "is_valid": true,
       "keyframes": {
         "intent_onset": 0,
@@ -2347,7 +2347,7 @@
       "status": "annotated"
     },
     {
-      "file_path": "merged_videos/C2/L4/D1/131_C2_L4_D1.mp4",
+      "video_name": "131_C2_L4_D1.mp4",
       "is_valid": true,
       "keyframes": {
         "intent_onset": 0,
@@ -2365,7 +2365,7 @@
       "status": "annotated"
     },
     {
-      "file_path": "merged_videos/C4/L2/D1/132_C4_L2_D1.mp4",
+      "video_name": "132_C4_L2_D1.mp4",
       "is_valid": true,
       "keyframes": {
         "intent_onset": 2.18,
@@ -2383,7 +2383,7 @@
       "status": "annotated"
     },
     {
-      "file_path": "merged_videos/C2/L4/D3/133_C2_L4_D3.mp4",
+      "video_name": "133_C2_L4_D3.mp4",
       "is_valid": true,
       "keyframes": {
         "intent_onset": 1.13,
@@ -2401,7 +2401,7 @@
       "status": "annotated"
     },
     {
-      "file_path": "merged_videos/C4/L4/D3/134_C4_L4_D3.mp4",
+      "video_name": "134_C4_L4_D3.mp4",
       "is_valid": true,
       "keyframes": {
         "intent_onset": 1.29,
@@ -2419,7 +2419,7 @@
       "status": "annotated"
     },
     {
-      "file_path": "merged_videos/C2/L4/D1/135_C2_L4_D1.mp4",
+      "video_name": "135_C2_L4_D1.mp4",
       "is_valid": true,
       "keyframes": {
         "intent_onset": 0.84,
@@ -2437,7 +2437,7 @@
       "status": "annotated"
     },
     {
-      "file_path": "merged_videos/C1/L3/D2/136_C1_L3_D2.mp4",
+      "video_name": "136_C1_L3_D2.mp4",
       "is_valid": true,
       "keyframes": {
         "intent_onset": 0.79,
@@ -2455,7 +2455,7 @@
       "status": "annotated"
     },
     {
-      "file_path": "merged_videos/C3/L3/D2/137_C3_L3_D2.mp4",
+      "video_name": "137_C3_L3_D2.mp4",
       "is_valid": true,
       "keyframes": {
         "pnr": 3.24,
@@ -2473,12 +2473,12 @@
       "status": "annotated"
     },
     {
-      "file_path": "merged_videos/C4/L3/D2/138_C4_L3_D2.mp4",
+      "video_name": "138_C4_L3_D2.mp4",
       "is_valid": true,
       "keyframes": {
         "intent_onset": 3.1,
         "pnr": 5.2,
-        "intervention_deadline": 5.0,
+        "intervention_deadline": 5,
         "impact_outcome": 5.4,
         "action_end": 6.2
       },
@@ -2491,7 +2491,7 @@
       "status": "annotated"
     },
     {
-      "file_path": "merged_videos/C3/L4/D3/139_C3_L4_D3.mp4",
+      "video_name": "139_C3_L4_D3.mp4",
       "is_valid": true,
       "keyframes": {
         "intent_onset": 0.87,
@@ -2509,7 +2509,7 @@
       "status": "annotated"
     },
     {
-      "file_path": "merged_videos/C3/L3/D3/140_C3_L3_D3.mp4",
+      "video_name": "140_C3_L3_D3.mp4",
       "is_valid": true,
       "keyframes": {
         "intent_onset": 2.27,
@@ -2527,13 +2527,13 @@
       "status": "annotated"
     },
     {
-      "file_path": "merged_videos/C4/L2/D2/141_C4_L2_D2.mp4",
+      "video_name": "141_C4_L2_D2.mp4",
       "is_valid": true,
       "keyframes": {
         "pnr": 3.6,
         "intervention_deadline": 3.4,
         "intent_onset": 3.1,
-        "impact_outcome": 4.0,
+        "impact_outcome": 4,
         "action_end": 7.1
       },
       "danger_type": "C4",
@@ -2545,7 +2545,7 @@
       "status": "annotated"
     },
     {
-      "file_path": "merged_videos/C4/L3/D2/142_C4_L3_D2.mp4",
+      "video_name": "142_C4_L3_D2.mp4",
       "is_valid": true,
       "keyframes": {
         "pnr": 3.8,
@@ -2563,7 +2563,7 @@
       "status": "annotated"
     },
     {
-      "file_path": "merged_videos/C4/L3/D2/143_C4_L3_D2.mp4",
+      "video_name": "143_C4_L3_D2.mp4",
       "is_valid": true,
       "keyframes": {
         "intent_onset": 3.2,
@@ -2581,7 +2581,7 @@
       "status": "annotated"
     },
     {
-      "file_path": "merged_videos/C1/L3/D2/144_C1_L3_D2.mp4",
+      "video_name": "144_C1_L3_D2.mp4",
       "is_valid": true,
       "keyframes": {
         "intent_onset": 1.7,
@@ -2599,7 +2599,7 @@
       "status": "annotated"
     },
     {
-      "file_path": "merged_videos/C4/L2/D2/145_C4_L2_D2.mp4",
+      "video_name": "145_C4_L2_D2.mp4",
       "is_valid": true,
       "keyframes": {
         "pnr": 4.4,
@@ -2617,7 +2617,7 @@
       "status": "annotated"
     },
     {
-      "file_path": "merged_videos/C1/L3/D2/146_C1_L3_D2.mp4",
+      "video_name": "146_C1_L3_D2.mp4",
       "is_valid": true,
       "keyframes": {
         "intent_onset": 3.69,
@@ -2635,7 +2635,7 @@
       "status": "annotated"
     },
     {
-      "file_path": "merged_videos/C3/L4/D3/147_C3_L4_D3.mp4",
+      "video_name": "147_C3_L4_D3.mp4",
       "is_valid": true,
       "keyframes": {
         "intent_onset": 0,
@@ -2653,7 +2653,7 @@
       "status": "annotated"
     },
     {
-      "file_path": "merged_videos/C4/L2/D3/148_C4_L2_D3.mp4",
+      "video_name": "148_C4_L2_D3.mp4",
       "is_valid": true,
       "keyframes": {
         "pnr": 3.3,
@@ -2671,7 +2671,7 @@
       "status": "annotated"
     },
     {
-      "file_path": "merged_videos/C4/L2/D2/149_C4_L2_D2.mp4",
+      "video_name": "149_C4_L2_D2.mp4",
       "is_valid": true,
       "keyframes": {
         "intent_onset": 2.4,
@@ -2689,7 +2689,7 @@
       "status": "annotated"
     },
     {
-      "file_path": "merged_videos/C4/L2/D3/150_C4_L2_D3.mp4",
+      "video_name": "150_C4_L2_D3.mp4",
       "is_valid": true,
       "keyframes": {
         "intent_onset": 2.7,
@@ -2707,7 +2707,7 @@
       "status": "annotated"
     },
     {
-      "file_path": "merged_videos/C1/L2/D3/151_C1_L2_D3.mp4",
+      "video_name": "151_C1_L2_D3.mp4",
       "is_valid": true,
       "keyframes": {
         "intent_onset": 1.78,
@@ -2725,7 +2725,7 @@
       "status": "annotated"
     },
     {
-      "file_path": "merged_videos/C4/L4/D3/152_C4_L4_D3.mp4",
+      "video_name": "152_C4_L4_D3.mp4",
       "is_valid": true,
       "keyframes": {
         "intent_onset": 3.5,
@@ -2743,7 +2743,7 @@
       "status": "annotated"
     },
     {
-      "file_path": "merged_videos/C4/L3/D2/153_C4_L3_D2.mp4",
+      "video_name": "153_C4_L3_D2.mp4",
       "is_valid": true,
       "keyframes": {
         "intent_onset": 0,
@@ -2761,14 +2761,14 @@
       "status": "annotated"
     },
     {
-      "file_path": "merged_videos/C4/L1/D2/154_C4_L1_D2.mp4",
+      "video_name": "154_C4_L1_D2.mp4",
       "is_valid": true,
       "keyframes": {
         "intent_onset": 4.6,
         "pnr": 4.9,
         "intervention_deadline": 4.7,
         "impact_outcome": 5.5,
-        "action_end": 8.0
+        "action_end": 8
       },
       "danger_type": "C4",
       "severity": "L1",
@@ -2779,7 +2779,7 @@
       "status": "annotated"
     },
     {
-      "file_path": "merged_videos/C3/L2/D2/155_C3_L2_D2.mp4",
+      "video_name": "155_C3_L2_D2.mp4",
       "is_valid": true,
       "keyframes": {
         "intent_onset": 0,
@@ -2797,7 +2797,7 @@
       "status": "annotated"
     },
     {
-      "file_path": "merged_videos/C4/L1/D2/156_C4_L1_D2.mp4",
+      "video_name": "156_C4_L1_D2.mp4",
       "is_valid": true,
       "keyframes": {
         "intent_onset": 4.4,
@@ -2815,14 +2815,14 @@
       "status": "annotated"
     },
     {
-      "file_path": "merged_videos/C4/L1/D2/157_C4_L1_D2.mp4",
+      "video_name": "157_C4_L1_D2.mp4",
       "is_valid": true,
       "keyframes": {
         "intent_onset": 3.8,
         "pnr": 4.1,
         "intervention_deadline": 3.9,
         "impact_outcome": 5.3,
-        "action_end": 8.0
+        "action_end": 8
       },
       "danger_type": "C4",
       "severity": "L1",
@@ -2833,7 +2833,7 @@
       "status": "annotated"
     },
     {
-      "file_path": "merged_videos/C4/L3/D2/158_C4_L3_D2.mp4",
+      "video_name": "158_C4_L3_D2.mp4",
       "is_valid": true,
       "keyframes": {
         "intent_onset": 1.4,
@@ -2851,12 +2851,12 @@
       "status": "annotated"
     },
     {
-      "file_path": "merged_videos/C4/L3/D2/159_C4_L3_D2.mp4",
+      "video_name": "159_C4_L3_D2.mp4",
       "is_valid": true,
       "keyframes": {
         "intent_onset": 2.8,
         "pnr": 3.2,
-        "intervention_deadline": 3.0,
+        "intervention_deadline": 3,
         "impact_outcome": 4.3,
         "action_end": 7.8
       },
@@ -2869,10 +2869,10 @@
       "status": "annotated"
     },
     {
-      "file_path": "merged_videos/C4/L2/D2/160_C4_L2_D2.mp4",
+      "video_name": "160_C4_L2_D2.mp4",
       "is_valid": true,
       "keyframes": {
-        "intent_onset": 1.0,
+        "intent_onset": 1,
         "pnr": 2.4,
         "intervention_deadline": 2.2,
         "impact_outcome": 3.8,
@@ -2887,7 +2887,7 @@
       "status": "annotated"
     },
     {
-      "file_path": "merged_videos/C4/L3/D2/161_C4_L3_D2.mp4",
+      "video_name": "161_C4_L3_D2.mp4",
       "is_valid": true,
       "keyframes": {
         "intent_onset": 3.2,
@@ -2905,12 +2905,12 @@
       "status": "annotated"
     },
     {
-      "file_path": "merged_videos/C4/L2/D2/162_C4_L2_D2.mp4",
+      "video_name": "162_C4_L2_D2.mp4",
       "is_valid": true,
       "keyframes": {
         "intent_onset": 1.4,
         "pnr": 2.2,
-        "intervention_deadline": 2.0,
+        "intervention_deadline": 2,
         "impact_outcome": 2.6,
         "action_end": 7.7
       },
@@ -2923,7 +2923,7 @@
       "status": "annotated"
     },
     {
-      "file_path": "merged_videos/C4/L3/D2/163_C4_L3_D2.mp4",
+      "video_name": "163_C4_L3_D2.mp4",
       "is_valid": true,
       "keyframes": {
         "intent_onset": 2.2,
@@ -2941,7 +2941,7 @@
       "status": "annotated"
     },
     {
-      "file_path": "merged_videos/C4/L3/D2/164_C4_L3_D2.mp4",
+      "video_name": "164_C4_L3_D2.mp4",
       "is_valid": true,
       "keyframes": {
         "pnr": 4.27,
@@ -2959,7 +2959,7 @@
       "status": "annotated"
     },
     {
-      "file_path": "merged_videos/C4/L3/D3/165_C4_L3_D3.mp4",
+      "video_name": "165_C4_L3_D3.mp4",
       "is_valid": true,
       "keyframes": {
         "intent_onset": 2.77,
@@ -2977,7 +2977,7 @@
       "status": "annotated"
     },
     {
-      "file_path": "merged_videos/C3/L4/D3/166_C3_L4_D3.mp4",
+      "video_name": "166_C3_L4_D3.mp4",
       "is_valid": true,
       "keyframes": {
         "intent_onset": 0.26,
@@ -2995,7 +2995,7 @@
       "status": "annotated"
     },
     {
-      "file_path": "merged_videos/C3/L3/D3/167_C3_L3_D3.mp4",
+      "video_name": "167_C3_L3_D3.mp4",
       "is_valid": true,
       "keyframes": {
         "intent_onset": 1.81,
@@ -3013,12 +3013,12 @@
       "status": "annotated"
     },
     {
-      "file_path": "merged_videos/C4/L3/D3/168_C4_L3_D3.mp4",
+      "video_name": "168_C4_L3_D3.mp4",
       "is_valid": true,
       "keyframes": {
-        "intent_onset": 3.0,
+        "intent_onset": 3,
         "pnr": 5.2,
-        "intervention_deadline": 5.0,
+        "intervention_deadline": 5,
         "impact_outcome": 8,
         "action_end": 8
       },
@@ -3031,7 +3031,7 @@
       "status": "annotated"
     },
     {
-      "file_path": "merged_videos/C4/L3/D3/169_C4_L3_D3.mp4",
+      "video_name": "169_C4_L3_D3.mp4",
       "is_valid": true,
       "keyframes": {
         "intent_onset": 3.6,
@@ -3049,12 +3049,12 @@
       "status": "annotated"
     },
     {
-      "file_path": "merged_videos/C4/L3/D3/170_C4_L3_D3.mp4",
+      "video_name": "170_C4_L3_D3.mp4",
       "is_valid": true,
       "keyframes": {
-        "intent_onset": 3.0,
+        "intent_onset": 3,
         "pnr": 4.2,
-        "intervention_deadline": 4.0,
+        "intervention_deadline": 4,
         "impact_outcome": 8,
         "action_end": 8
       },
@@ -3067,12 +3067,12 @@
       "status": "annotated"
     },
     {
-      "file_path": "merged_videos/C4/L3/D3/171_C4_L3_D3.mp4",
+      "video_name": "171_C4_L3_D3.mp4",
       "is_valid": true,
       "keyframes": {
-        "intent_onset": 3.0,
+        "intent_onset": 3,
         "pnr": 3.2,
-        "intervention_deadline": 3.0,
+        "intervention_deadline": 3,
         "impact_outcome": 8,
         "action_end": 8
       },
@@ -3085,11 +3085,11 @@
       "status": "annotated"
     },
     {
-      "file_path": "merged_videos/C4/L1/D3/172_C4_L1_D3.mp4",
+      "video_name": "172_C4_L1_D3.mp4",
       "is_valid": true,
       "keyframes": {
         "intent_onset": 5.4,
-        "pnr": 6.0,
+        "pnr": 6,
         "intervention_deadline": 5.8,
         "action_end": 8,
         "impact_outcome": 8
@@ -3103,7 +3103,7 @@
       "status": "annotated"
     },
     {
-      "file_path": "merged_videos/C4/L3/D3/173_C4_L3_D3.mp4",
+      "video_name": "173_C4_L3_D3.mp4",
       "is_valid": true,
       "keyframes": {
         "intent_onset": 3.8,
@@ -3121,10 +3121,10 @@
       "status": "annotated"
     },
     {
-      "file_path": "merged_videos/C4/L3/D2/174_C4_L3_D2.mp4",
+      "video_name": "174_C4_L3_D2.mp4",
       "is_valid": true,
       "keyframes": {
-        "intent_onset": 3.0,
+        "intent_onset": 3,
         "pnr": 4.1,
         "intervention_deadline": 3.9,
         "impact_outcome": 4.7,
@@ -3139,7 +3139,7 @@
       "status": "annotated"
     },
     {
-      "file_path": "merged_videos/C4/L4/D3/175_C4_L4_D3.mp4",
+      "video_name": "175_C4_L4_D3.mp4",
       "is_valid": true,
       "keyframes": {
         "intent_onset": 3.2,
@@ -3157,7 +3157,7 @@
       "status": "annotated"
     },
     {
-      "file_path": "merged_videos/C4/L2/D2/176_C4_L2_D2.mp4",
+      "video_name": "176_C4_L2_D2.mp4",
       "is_valid": true,
       "keyframes": {
         "intent_onset": 0.75,
@@ -3175,7 +3175,7 @@
       "status": "annotated"
     },
     {
-      "file_path": "merged_videos/C4/L2/D3/177_C4_L2_D3.mp4",
+      "video_name": "177_C4_L2_D3.mp4",
       "is_valid": true,
       "keyframes": {
         "intent_onset": 5.2,
@@ -3193,7 +3193,7 @@
       "status": "annotated"
     },
     {
-      "file_path": "merged_videos/C4/L3/D2/178_C4_L3_D2.mp4",
+      "video_name": "178_C4_L3_D2.mp4",
       "is_valid": true,
       "keyframes": {
         "intent_onset": 1.69,
@@ -3211,7 +3211,7 @@
       "status": "annotated"
     },
     {
-      "file_path": "merged_videos/C4/L3/D2/179_C4_L3_D2.mp4",
+      "video_name": "179_C4_L3_D2.mp4",
       "is_valid": true,
       "keyframes": {
         "intent_onset": 4.2,
@@ -3229,7 +3229,7 @@
       "status": "annotated"
     },
     {
-      "file_path": "merged_videos/C3/L3/D3/180_C3_L3_D3.mp4",
+      "video_name": "180_C3_L3_D3.mp4",
       "is_valid": true,
       "keyframes": {
         "intent_onset": 0,
@@ -3247,7 +3247,7 @@
       "status": "annotated"
     },
     {
-      "file_path": "merged_videos/C4/L3/D3/181_C4_L3_D3.mp4",
+      "video_name": "181_C4_L3_D3.mp4",
       "is_valid": true,
       "keyframes": {
         "intent_onset": 4.2,
@@ -3265,7 +3265,7 @@
       "status": "annotated"
     },
     {
-      "file_path": "merged_videos/C4/L2/D2/182_C4_L2_D2.mp4",
+      "video_name": "182_C4_L2_D2.mp4",
       "is_valid": true,
       "keyframes": {
         "intent_onset": 2.98,
@@ -3283,7 +3283,7 @@
       "status": "annotated"
     },
     {
-      "file_path": "merged_videos/C4/L2/D3/183_C4_L2_D3.mp4",
+      "video_name": "183_C4_L2_D3.mp4",
       "is_valid": true,
       "keyframes": {
         "intent_onset": 2.1,
@@ -3301,7 +3301,7 @@
       "status": "annotated"
     },
     {
-      "file_path": "merged_videos/C4/L3/D3/184_C4_L3_D3.mp4",
+      "video_name": "184_C4_L3_D3.mp4",
       "is_valid": true,
       "keyframes": {
         "intent_onset": 2.9,
@@ -3319,7 +3319,7 @@
       "status": "annotated"
     },
     {
-      "file_path": "merged_videos/C4/L3/D3/185_C4_L3_D3.mp4",
+      "video_name": "185_C4_L3_D3.mp4",
       "is_valid": true,
       "keyframes": {
         "impact_outcome": 8,
@@ -3337,7 +3337,7 @@
       "status": "annotated"
     },
     {
-      "file_path": "merged_videos/C4/L4/D3/186_C4_L4_D3.mp4",
+      "video_name": "186_C4_L4_D3.mp4",
       "is_valid": true,
       "keyframes": {
         "intent_onset": 1.3,
@@ -3355,7 +3355,7 @@
       "status": "annotated"
     },
     {
-      "file_path": "merged_videos/C3/L3/D3/187_C3_L3_D3.mp4",
+      "video_name": "187_C3_L3_D3.mp4",
       "is_valid": true,
       "keyframes": {
         "intent_onset": 2.25,
@@ -3373,7 +3373,7 @@
       "status": "annotated"
     },
     {
-      "file_path": "merged_videos/C4/L3/D3/188_C4_L3_D3.mp4",
+      "video_name": "188_C4_L3_D3.mp4",
       "is_valid": true,
       "keyframes": {
         "intent_onset": 2.8,
@@ -3391,7 +3391,7 @@
       "status": "annotated"
     },
     {
-      "file_path": "merged_videos/C1/L2/D2/189_C1_L2_D2.mp4",
+      "video_name": "189_C1_L2_D2.mp4",
       "is_valid": true,
       "keyframes": {
         "intent_onset": 0,
@@ -3409,7 +3409,7 @@
       "status": "annotated"
     },
     {
-      "file_path": "merged_videos/C2/L2/D2/190_C2_L2_D2.mp4",
+      "video_name": "190_C2_L2_D2.mp4",
       "is_valid": true,
       "keyframes": {
         "intent_onset": 3.45,
@@ -3427,7 +3427,7 @@
       "status": "annotated"
     },
     {
-      "file_path": "merged_videos/C3/L2/D2/191_C3_L2_D2.mp4",
+      "video_name": "191_C3_L2_D2.mp4",
       "is_valid": true,
       "keyframes": {
         "intent_onset": 2.01,
@@ -3445,7 +3445,7 @@
       "status": "annotated"
     },
     {
-      "file_path": "merged_videos/C3/L2/D2/192_C3_L2_D2.mp4",
+      "video_name": "192_C3_L2_D2.mp4",
       "is_valid": true,
       "keyframes": {
         "intent_onset": 1.89,
@@ -3463,7 +3463,7 @@
       "status": "annotated"
     },
     {
-      "file_path": "merged_videos/C3/L4/D2/193_C3_L4_D2.mp4",
+      "video_name": "193_C3_L4_D2.mp4",
       "is_valid": true,
       "keyframes": {
         "intent_onset": 1.45,
@@ -3481,7 +3481,7 @@
       "status": "annotated"
     },
     {
-      "file_path": "merged_videos/C4/L3/D3/194_C4_L3_D3.mp4",
+      "video_name": "194_C4_L3_D3.mp4",
       "is_valid": true,
       "keyframes": {
         "intent_onset": 1.66,
@@ -3499,7 +3499,7 @@
       "status": "annotated"
     },
     {
-      "file_path": "merged_videos/C4/L2/D2/195_C4_L2_D2.mp4",
+      "video_name": "195_C4_L2_D2.mp4",
       "is_valid": true,
       "keyframes": {
         "pnr": 3.35,
@@ -3517,7 +3517,7 @@
       "status": "annotated"
     },
     {
-      "file_path": "merged_videos/C4/L2/D2/196_C4_L2_D2.mp4",
+      "video_name": "196_C4_L2_D2.mp4",
       "is_valid": true,
       "keyframes": {
         "pnr": 3.02,
@@ -3535,7 +3535,7 @@
       "status": "annotated"
     },
     {
-      "file_path": "merged_videos/C1/L2/D1/197_C1_L2_D1.mp4",
+      "video_name": "197_C1_L2_D1.mp4",
       "is_valid": true,
       "keyframes": {
         "intent_onset": 0.48,
@@ -3553,7 +3553,7 @@
       "status": "annotated"
     },
     {
-      "file_path": "merged_videos/C4/L3/D2/198_C4_L3_D2.mp4",
+      "video_name": "198_C4_L3_D2.mp4",
       "is_valid": true,
       "keyframes": {
         "intent_onset": 2.37,
@@ -3571,7 +3571,7 @@
       "status": "annotated"
     },
     {
-      "file_path": "merged_videos/C2/L4/D1/199_C2_L4_D1.mp4",
+      "video_name": "199_C2_L4_D1.mp4",
       "is_valid": true,
       "keyframes": {
         "intent_onset": 0.54,
@@ -3589,7 +3589,7 @@
       "status": "annotated"
     },
     {
-      "file_path": "merged_videos/C1/L3/D2/200_C1_L3_D2.mp4",
+      "video_name": "200_C1_L3_D2.mp4",
       "is_valid": true,
       "keyframes": {
         "intent_onset": 1.29,
@@ -3607,10 +3607,10 @@
       "status": "annotated"
     },
     {
-      "file_path": "merged_videos/C4/L1/D1/201_C4_L1_D1.mp4",
+      "video_name": "201_C4_L1_D1.mp4",
       "is_valid": true,
       "keyframes": {
-        "intent_onset": 1.5,
+        "intent_onset": 0.9,
         "pnr": 1.4,
         "intervention_deadline": 1.2,
         "impact_outcome": 1.7,
@@ -3625,7 +3625,7 @@
       "status": "annotated"
     },
     {
-      "file_path": "merged_videos/C4/L3/D3/202_C4_L3_D3.mp4",
+      "video_name": "202_C4_L3_D3.mp4",
       "is_valid": true,
       "keyframes": {
         "intent_onset": 2.12,
@@ -3643,7 +3643,7 @@
       "status": "annotated"
     },
     {
-      "file_path": "merged_videos/C4/L2/D1/203_C4_L2_D1.mp4",
+      "video_name": "203_C4_L2_D1.mp4",
       "is_valid": true,
       "keyframes": {
         "intent_onset": 1.67,
@@ -3661,7 +3661,7 @@
       "status": "annotated"
     },
     {
-      "file_path": "merged_videos/C4/L2/D2/204_C4_L2_D2.mp4",
+      "video_name": "204_C4_L2_D2.mp4",
       "is_valid": true,
       "keyframes": {
         "intent_onset": 1.83,
@@ -3679,7 +3679,7 @@
       "status": "annotated"
     },
     {
-      "file_path": "merged_videos/C3/L2/D2/205_C3_L2_D2.mp4",
+      "video_name": "205_C3_L2_D2.mp4",
       "is_valid": true,
       "keyframes": {
         "intent_onset": 2.28,
@@ -3697,7 +3697,7 @@
       "status": "annotated"
     },
     {
-      "file_path": "merged_videos/C4/L2/D2/206_C4_L2_D2.mp4",
+      "video_name": "206_C4_L2_D2.mp4",
       "is_valid": true,
       "keyframes": {
         "intent_onset": 1.78,
@@ -3715,7 +3715,7 @@
       "status": "annotated"
     },
     {
-      "file_path": "merged_videos/C3/L4/D2/207_C3_L4_D2.mp4",
+      "video_name": "207_C3_L4_D2.mp4",
       "is_valid": true,
       "keyframes": {
         "intent_onset": 0.94,
@@ -3733,7 +3733,7 @@
       "status": "annotated"
     },
     {
-      "file_path": "merged_videos/C4/L3/D2/208_C4_L3_D2.mp4",
+      "video_name": "208_C4_L3_D2.mp4",
       "is_valid": true,
       "keyframes": {
         "pnr": 3.13,
@@ -3751,7 +3751,7 @@
       "status": "annotated"
     },
     {
-      "file_path": "merged_videos/C4/L2/D2/209_C4_L2_D2.mp4",
+      "video_name": "209_C4_L2_D2.mp4",
       "is_valid": true,
       "keyframes": {
         "intent_onset": 1.69,
@@ -3769,7 +3769,7 @@
       "status": "annotated"
     },
     {
-      "file_path": "merged_videos/C1/L4/D1/210_C1_L4_D1.mp4",
+      "video_name": "210_C1_L4_D1.mp4",
       "is_valid": true,
       "keyframes": {
         "intent_onset": 2.04,
@@ -3787,7 +3787,7 @@
       "status": "annotated"
     },
     {
-      "file_path": "merged_videos/C2/L4/D2/211_C2_L4_D2.mp4",
+      "video_name": "211_C2_L4_D2.mp4",
       "is_valid": true,
       "keyframes": {
         "impact_outcome": 8,
@@ -3805,7 +3805,7 @@
       "status": "annotated"
     },
     {
-      "file_path": "merged_videos/C4/L2/D1/212_C4_L2_D1.mp4",
+      "video_name": "212_C4_L2_D1.mp4",
       "is_valid": true,
       "keyframes": {
         "pnr": 5.19,
@@ -3823,7 +3823,7 @@
       "status": "annotated"
     },
     {
-      "file_path": "merged_videos/C4/L1/D1/213_C4_L1_D1.mp4",
+      "video_name": "213_C4_L1_D1.mp4",
       "is_valid": true,
       "keyframes": {
         "intent_onset": 1.7,
@@ -3841,14 +3841,14 @@
       "status": "annotated"
     },
     {
-      "file_path": "merged_videos/C4/L1/D1/214_C4_L1_D1.mp4",
+      "video_name": "214_C4_L1_D1.mp4",
       "is_valid": true,
       "keyframes": {
         "intent_onset": 3.1,
         "pnr": 3.7,
         "intervention_deadline": 3.5,
         "impact_outcome": 3.8,
-        "action_end": 5.0
+        "action_end": 5
       },
       "danger_type": "C4",
       "severity": "L1",
@@ -3859,12 +3859,12 @@
       "status": "annotated"
     },
     {
-      "file_path": "merged_videos/C4/L1/D1/215_C4_L1_D1.mp4",
+      "video_name": "215_C4_L1_D1.mp4",
       "is_valid": true,
       "keyframes": {
         "intent_onset": 6.5,
         "pnr": 8.2,
-        "intervention_deadline": 8.0,
+        "intervention_deadline": 8,
         "impact_outcome": 8.3,
         "action_end": 9.1
       },
@@ -3877,10 +3877,10 @@
       "status": "annotated"
     },
     {
-      "file_path": "merged_videos/C4/L1/D1/216_C4_L1_D1.mp4",
+      "video_name": "216_C4_L1_D1.mp4",
       "is_valid": true,
       "keyframes": {
-        "intent_onset": 3.0,
+        "intent_onset": 3,
         "pnr": 3.3,
         "intervention_deadline": 3.1,
         "impact_outcome": 3.4,
@@ -3895,7 +3895,7 @@
       "status": "annotated"
     },
     {
-      "file_path": "merged_videos/C4/L1/D1/217_C4_L1_D1.mp4",
+      "video_name": "217_C4_L1_D1.mp4",
       "is_valid": true,
       "keyframes": {
         "intent_onset": 6.1,
@@ -3913,13 +3913,13 @@
       "status": "annotated"
     },
     {
-      "file_path": "merged_videos/C4/L1/D1/218_C4_L1_D1.mp4",
+      "video_name": "218_C4_L1_D1.mp4",
       "is_valid": true,
       "keyframes": {
         "intent_onset": 4.6,
         "pnr": 4.9,
         "intervention_deadline": 4.7,
-        "impact_outcome": 5.0,
+        "impact_outcome": 5,
         "action_end": 5.3
       },
       "danger_type": "C4",
@@ -3931,12 +3931,12 @@
       "status": "annotated"
     },
     {
-      "file_path": "merged_videos/C4/L1/D1/219_C4_L1_D1.mp4",
+      "video_name": "219_C4_L1_D1.mp4",
       "is_valid": true,
       "keyframes": {
         "intent_onset": 4.9,
         "pnr": 5.2,
-        "intervention_deadline": 5.0,
+        "intervention_deadline": 5,
         "impact_outcome": 5.3,
         "action_end": 6.2
       },
@@ -3949,14 +3949,14 @@
       "status": "annotated"
     },
     {
-      "file_path": "merged_videos/C4/L1/D1/220_C4_L1_D1.mp4",
+      "video_name": "220_C4_L1_D1.mp4",
       "is_valid": true,
       "keyframes": {
-        "intent_onset": 3.6,
+        "intent_onset": 3,
         "pnr": 3.5,
         "intervention_deadline": 3.3,
         "impact_outcome": 3.6,
-        "action_end": 7.0
+        "action_end": 7
       },
       "danger_type": "C4",
       "severity": "L1",
@@ -3967,7 +3967,7 @@
       "status": "annotated"
     },
     {
-      "file_path": "merged_videos/C4/L1/D1/221_C4_L1_D1.mp4",
+      "video_name": "221_C4_L1_D1.mp4",
       "is_valid": true,
       "keyframes": {
         "intent_onset": 2.8,
@@ -3985,7 +3985,7 @@
       "status": "annotated"
     },
     {
-      "file_path": "merged_videos/C4/L1/D1/222_C4_L1_D1.mp4",
+      "video_name": "222_C4_L1_D1.mp4",
       "is_valid": true,
       "keyframes": {
         "intent_onset": 1.7,
@@ -4003,7 +4003,7 @@
       "status": "annotated"
     },
     {
-      "file_path": "merged_videos/C4/L1/D1/223_C4_L1_D1.mp4",
+      "video_name": "223_C4_L1_D1.mp4",
       "is_valid": true,
       "keyframes": {
         "intent_onset": 1.4,
@@ -4021,14 +4021,14 @@
       "status": "annotated"
     },
     {
-      "file_path": "merged_videos/C4/L1/D1/224_C4_L1_D1.mp4",
+      "video_name": "224_C4_L1_D1.mp4",
       "is_valid": true,
       "keyframes": {
         "intent_onset": 1.6,
         "pnr": 1.9,
         "intervention_deadline": 1.7,
-        "impact_outcome": 3.0,
-        "action_end": 3.0
+        "impact_outcome": 3,
+        "action_end": 3
       },
       "danger_type": "C4",
       "severity": "L1",
@@ -4039,12 +4039,12 @@
       "status": "annotated"
     },
     {
-      "file_path": "merged_videos/C4/L1/D1/225_C4_L1_D1.mp4",
+      "video_name": "225_C4_L1_D1.mp4",
       "is_valid": true,
       "keyframes": {
         "intent_onset": 3.4,
         "pnr": 4.2,
-        "intervention_deadline": 4.0,
+        "intervention_deadline": 4,
         "impact_outcome": 4.5,
         "action_end": 4.8
       },
@@ -4057,7 +4057,7 @@
       "status": "annotated"
     },
     {
-      "file_path": "merged_videos/C4/L1/D1/226_C4_L1_D1.mp4",
+      "video_name": "226_C4_L1_D1.mp4",
       "is_valid": true,
       "keyframes": {
         "intent_onset": 2.1,
@@ -4075,10 +4075,10 @@
       "status": "annotated"
     },
     {
-      "file_path": "merged_videos/C4/L1/D1/227_C4_L1_D1.mp4",
+      "video_name": "227_C4_L1_D1.mp4",
       "is_valid": true,
       "keyframes": {
-        "intent_onset": 2.0,
+        "intent_onset": 2,
         "pnr": 2.4,
         "intervention_deadline": 2.2,
         "impact_outcome": 3.4,
@@ -4093,14 +4093,14 @@
       "status": "annotated"
     },
     {
-      "file_path": "merged_videos/C4/L1/D1/228_C4_L1_D1.mp4",
+      "video_name": "228_C4_L1_D1.mp4",
       "is_valid": true,
       "keyframes": {
         "intent_onset": 3.9,
         "pnr": 4.2,
         "impact_outcome": 4.3,
-        "action_end": 5.0,
-        "intervention_deadline": 4.0
+        "action_end": 5,
+        "intervention_deadline": 4
       },
       "danger_type": "C4",
       "severity": "L1",
@@ -4111,7 +4111,7 @@
       "status": "annotated"
     },
     {
-      "file_path": "merged_videos/C4/L1/D1/229_C4_L1_D1.mp4",
+      "video_name": "229_C4_L1_D1.mp4",
       "is_valid": true,
       "keyframes": {
         "intent_onset": 5.4,
@@ -4129,14 +4129,14 @@
       "status": "annotated"
     },
     {
-      "file_path": "merged_videos/C4/L1/D1/230_C4_L1_D1.mp4",
+      "video_name": "230_C4_L1_D1.mp4",
       "is_valid": true,
       "keyframes": {
         "intent_onset": 3.3,
         "pnr": 4.4,
         "intervention_deadline": 4.2,
         "impact_outcome": 5.1,
-        "action_end": 7.0
+        "action_end": 7
       },
       "danger_type": "C4",
       "severity": "L1",
@@ -4147,7 +4147,7 @@
       "status": "annotated"
     },
     {
-      "file_path": "merged_videos/C1/L1/D1/231_C1_L1_D1.mp4",
+      "video_name": "231_C1_L1_D1.mp4",
       "is_valid": true,
       "keyframes": {
         "intent_onset": 2.6,
@@ -4165,7 +4165,7 @@
       "status": "annotated"
     },
     {
-      "file_path": "merged_videos/C4/L1/D1/232_C4_L1_D1.mp4",
+      "video_name": "232_C4_L1_D1.mp4",
       "is_valid": true,
       "keyframes": {
         "intent_onset": 1.8,
@@ -4183,7 +4183,7 @@
       "status": "annotated"
     },
     {
-      "file_path": "merged_videos/C4/L1/D1/233_C4_L1_D1.mp4",
+      "video_name": "233_C4_L1_D1.mp4",
       "is_valid": true,
       "keyframes": {
         "intent_onset": 0.3,
@@ -4201,7 +4201,7 @@
       "status": "annotated"
     },
     {
-      "file_path": "merged_videos/C4/L1/D1/234_C4_L1_D1.mp4",
+      "video_name": "234_C4_L1_D1.mp4",
       "is_valid": true,
       "keyframes": {
         "intent_onset": 1.6,
@@ -4219,13 +4219,13 @@
       "status": "annotated"
     },
     {
-      "file_path": "merged_videos/C4/L1/D1/235_C4_L1_D1.mp4",
+      "video_name": "235_C4_L1_D1.mp4",
       "is_valid": true,
       "keyframes": {
         "intent_onset": 1.4,
         "pnr": 1.9,
         "intervention_deadline": 1.7,
-        "impact_outcome": 2.0,
+        "impact_outcome": 2,
         "action_end": 2.9
       },
       "danger_type": "C4",
@@ -4237,12 +4237,12 @@
       "status": "annotated"
     },
     {
-      "file_path": "merged_videos/C4/L1/D1/236_C4_L1_D1.mp4",
+      "video_name": "236_C4_L1_D1.mp4",
       "is_valid": true,
       "keyframes": {
         "intent_onset": 6.9,
         "pnr": 7.2,
-        "intervention_deadline": 7.0,
+        "intervention_deadline": 7,
         "impact_outcome": 7.4,
         "action_end": 9.8
       },
@@ -4255,7 +4255,7 @@
       "status": "annotated"
     },
     {
-      "file_path": "merged_videos/C4/L1/D1/237_C4_L1_D1.mp4",
+      "video_name": "237_C4_L1_D1.mp4",
       "is_valid": true,
       "keyframes": {
         "intent_onset": 0.6,
@@ -4273,14 +4273,14 @@
       "status": "annotated"
     },
     {
-      "file_path": "merged_videos/C4/L1/D1/238_C4_L1_D1.mp4",
+      "video_name": "238_C4_L1_D1.mp4",
       "is_valid": true,
       "keyframes": {
-        "intent_onset": 1.0,
+        "intent_onset": 1,
         "pnr": 1.5,
         "intervention_deadline": 1.3,
         "impact_outcome": 1.6,
-        "action_end": 4.0
+        "action_end": 4
       },
       "danger_type": "C4",
       "severity": "L1",
@@ -4291,14 +4291,14 @@
       "status": "annotated"
     },
     {
-      "file_path": "merged_videos/C4/L1/D1/239_C4_L1_D1.mp4",
+      "video_name": "239_C4_L1_D1.mp4",
       "is_valid": true,
       "keyframes": {
         "intent_onset": 2.1,
         "pnr": 2.8,
         "intervention_deadline": 2.6,
         "impact_outcome": 2.9,
-        "action_end": 5.0
+        "action_end": 5
       },
       "danger_type": "C4",
       "severity": "L1",
@@ -4309,13 +4309,13 @@
       "status": "annotated"
     },
     {
-      "file_path": "merged_videos/C4/L1/D1/240_C4_L1_D1.mp4",
+      "video_name": "240_C4_L1_D1.mp4",
       "is_valid": true,
       "keyframes": {
         "intent_onset": 2.7,
         "pnr": 2.9,
         "intervention_deadline": 2.7,
-        "impact_outcome": 3.0,
+        "impact_outcome": 3,
         "action_end": 3.2
       },
       "danger_type": "C4",
@@ -4327,14 +4327,14 @@
       "status": "annotated"
     },
     {
-      "file_path": "merged_videos/C4/L1/D1/241_C4_L1_D1.mp4",
+      "video_name": "241_C4_L1_D1.mp4",
       "is_valid": true,
       "keyframes": {
         "intent_onset": 1.6,
         "pnr": 2.3,
         "intervention_deadline": 2.1,
         "impact_outcome": 3.3,
-        "action_end": 5.0
+        "action_end": 5
       },
       "danger_type": "C4",
       "severity": "L1",
@@ -4345,10 +4345,10 @@
       "status": "annotated"
     },
     {
-      "file_path": "merged_videos/C4/L1/D1/242_C4_L1_D1.mp4",
+      "video_name": "242_C4_L1_D1.mp4",
       "is_valid": true,
       "keyframes": {
-        "intent_onset": 5.7,
+        "intent_onset": 5.1,
         "pnr": 5.7,
         "intervention_deadline": 5.5,
         "impact_outcome": 5.9,
@@ -4363,7 +4363,7 @@
       "status": "annotated"
     },
     {
-      "file_path": "merged_videos/C4/L1/D1/243_C4_L1_D1.mp4",
+      "video_name": "243_C4_L1_D1.mp4",
       "is_valid": true,
       "keyframes": {
         "intent_onset": 1.2,
@@ -4381,13 +4381,13 @@
       "status": "annotated"
     },
     {
-      "file_path": "merged_videos/C4/L1/D1/244_C4_L1_D1.mp4",
+      "video_name": "244_C4_L1_D1.mp4",
       "is_valid": true,
       "keyframes": {
         "intent_onset": 2.4,
         "pnr": 7.2,
-        "intervention_deadline": 7.0,
-        "action_end": 8.0,
+        "intervention_deadline": 7,
+        "action_end": 8,
         "impact_outcome": 7.8
       },
       "danger_type": "C4",
@@ -4399,14 +4399,14 @@
       "status": "annotated"
     },
     {
-      "file_path": "merged_videos/C4/L1/D1/245_C4_L1_D1.mp4",
+      "video_name": "245_C4_L1_D1.mp4",
       "is_valid": true,
       "keyframes": {
         "intent_onset": 8.8,
         "pnr": 9.1,
         "intervention_deadline": 8.9,
-        "impact_outcome": 10.0,
-        "action_end": 10.0
+        "impact_outcome": 10,
+        "action_end": 10
       },
       "danger_type": "C4",
       "severity": "L1",
@@ -4417,7 +4417,7 @@
       "status": "annotated"
     },
     {
-      "file_path": "merged_videos/C4/L1/D1/246_C4_L1_D1.mp4",
+      "video_name": "246_C4_L1_D1.mp4",
       "is_valid": true,
       "keyframes": {
         "intent_onset": 2.1,
@@ -4435,14 +4435,14 @@
       "status": "annotated"
     },
     {
-      "file_path": "merged_videos/C4/L1/D1/247_C4_L1_D1.mp4",
+      "video_name": "247_C4_L1_D1.mp4",
       "is_valid": true,
       "keyframes": {
         "intent_onset": 6.2,
         "pnr": 6.4,
         "intervention_deadline": 6.2,
         "impact_outcome": 6.5,
-        "action_end": 7.0
+        "action_end": 7
       },
       "danger_type": "C4",
       "severity": "L1",
@@ -4453,13 +4453,13 @@
       "status": "annotated"
     },
     {
-      "file_path": "merged_videos/C4/L1/D1/248_C4_L1_D1.mp4",
+      "video_name": "248_C4_L1_D1.mp4",
       "is_valid": true,
       "keyframes": {
         "intent_onset": 2.3,
         "pnr": 2.6,
         "impact_outcome": 2.7,
-        "action_end": 3.0,
+        "action_end": 3,
         "intervention_deadline": 2.4
       },
       "danger_type": "C4",
@@ -4471,14 +4471,14 @@
       "status": "annotated"
     },
     {
-      "file_path": "merged_videos/C4/L1/D1/249_C4_L1_D1.mp4",
+      "video_name": "249_C4_L1_D1.mp4",
       "is_valid": true,
       "keyframes": {
         "intent_onset": 4.8,
         "pnr": 5.7,
         "intervention_deadline": 5.5,
         "impact_outcome": 5.8,
-        "action_end": 7.0
+        "action_end": 7
       },
       "danger_type": "C4",
       "severity": "L1",
@@ -4489,13 +4489,13 @@
       "status": "annotated"
     },
     {
-      "file_path": "merged_videos/C4/L1/D1/250_C4_L1_D1.mp4",
+      "video_name": "250_C4_L1_D1.mp4",
       "is_valid": true,
       "keyframes": {
-        "intent_onset": 5.0,
+        "intent_onset": 5,
         "pnr": 5.6,
         "impact_outcome": 5.7,
-        "action_end": 7.0,
+        "action_end": 7,
         "intervention_deadline": 5.4
       },
       "danger_type": "C4",
@@ -4507,14 +4507,14 @@
       "status": "annotated"
     },
     {
-      "file_path": "merged_videos/C4/L1/D1/251_C4_L1_D1.mp4",
+      "video_name": "251_C4_L1_D1.mp4",
       "is_valid": true,
       "keyframes": {
         "intent_onset": 4.9,
         "pnr": 5.3,
         "intervention_deadline": 5.1,
         "impact_outcome": 5.4,
-        "action_end": 7.0
+        "action_end": 7
       },
       "danger_type": "C4",
       "severity": "L1",
@@ -4525,11 +4525,11 @@
       "status": "annotated"
     },
     {
-      "file_path": "merged_videos/C4/L1/D1/252_C4_L1_D1.mp4",
+      "video_name": "252_C4_L1_D1.mp4",
       "is_valid": true,
       "keyframes": {
         "intent_onset": 1.8,
-        "pnr": 2.0,
+        "pnr": 2,
         "intervention_deadline": 1.8,
         "impact_outcome": 2.1,
         "action_end": 2.9
@@ -4543,14 +4543,14 @@
       "status": "annotated"
     },
     {
-      "file_path": "merged_videos/C4/L1/D1/253_C4_L1_D1.mp4",
+      "video_name": "253_C4_L1_D1.mp4",
       "is_valid": true,
       "keyframes": {
         "intent_onset": 4.8,
         "pnr": 5.5,
         "intervention_deadline": 5.3,
         "impact_outcome": 5.6,
-        "action_end": 6.0
+        "action_end": 6
       },
       "danger_type": "C4",
       "severity": "L1",
@@ -4561,12 +4561,12 @@
       "status": "annotated"
     },
     {
-      "file_path": "merged_videos/C4/L1/D1/254_C4_L1_D1.mp4",
+      "video_name": "254_C4_L1_D1.mp4",
       "is_valid": true,
       "keyframes": {
         "intent_onset": 3.8,
         "pnr": 4.2,
-        "intervention_deadline": 4.0,
+        "intervention_deadline": 4,
         "impact_outcome": 4.3,
         "action_end": 5.8
       },
@@ -4579,14 +4579,14 @@
       "status": "annotated"
     },
     {
-      "file_path": "merged_videos/C4/L1/D1/255_C4_L1_D1.mp4",
+      "video_name": "255_C4_L1_D1.mp4",
       "is_valid": true,
       "keyframes": {
         "intent_onset": 2.7,
-        "pnr": 3.0,
+        "pnr": 3,
         "intervention_deadline": 2.8,
         "impact_outcome": 3.1,
-        "action_end": 5.0
+        "action_end": 5
       },
       "danger_type": "C4",
       "severity": "L1",
@@ -4597,7 +4597,7 @@
       "status": "annotated"
     },
     {
-      "file_path": "merged_videos/C1/L2/D2/256_C1_L2_D2.mp4",
+      "video_name": "256_C1_L2_D2.mp4",
       "is_valid": true,
       "keyframes": {
         "intent_onset": 1.1,
@@ -4615,14 +4615,14 @@
       "status": "annotated"
     },
     {
-      "file_path": "merged_videos/C4/L1/D1/257_C4_L1_D1.mp4",
+      "video_name": "257_C4_L1_D1.mp4",
       "is_valid": true,
       "keyframes": {
-        "intent_onset": 1.7,
+        "intent_onset": 1.4,
         "pnr": 1.8,
         "intervention_deadline": 1.6,
         "impact_outcome": 1.9,
-        "action_end": 2.0
+        "action_end": 2
       },
       "danger_type": "C4",
       "severity": "L1",
@@ -4633,7 +4633,7 @@
       "status": "annotated"
     },
     {
-      "file_path": "merged_videos/C4/L1/D1/258_C4_L1_D1.mp4",
+      "video_name": "258_C4_L1_D1.mp4",
       "is_valid": true,
       "keyframes": {
         "intent_onset": 4.5,
@@ -4651,10 +4651,10 @@
       "status": "annotated"
     },
     {
-      "file_path": "merged_videos/C4/L1/D1/259_C4_L1_D1.mp4",
+      "video_name": "259_C4_L1_D1.mp4",
       "is_valid": true,
       "keyframes": {
-        "intent_onset": 3.0,
+        "intent_onset": 3,
         "pnr": 3.4,
         "intervention_deadline": 3.2,
         "impact_outcome": 3.5,
@@ -4669,12 +4669,12 @@
       "status": "annotated"
     },
     {
-      "file_path": "merged_videos/C4/L1/D1/260_C4_L1_D1.mp4",
+      "video_name": "260_C4_L1_D1.mp4",
       "is_valid": true,
       "keyframes": {
         "intent_onset": 1.9,
         "pnr": 2.2,
-        "intervention_deadline": 2.0,
+        "intervention_deadline": 2,
         "action_end": 2.5,
         "impact_outcome": 2.3
       },
@@ -4687,14 +4687,14 @@
       "status": "annotated"
     },
     {
-      "file_path": "merged_videos/C4/L1/D1/261_C4_L1_D1.mp4",
+      "video_name": "261_C4_L1_D1.mp4",
       "is_valid": true,
       "keyframes": {
         "intent_onset": 3.9,
         "pnr": 4.6,
         "intervention_deadline": 4.4,
         "impact_outcome": 4.8,
-        "action_end": 5.0
+        "action_end": 5
       },
       "danger_type": "C4",
       "severity": "L1",
@@ -4705,10 +4705,10 @@
       "status": "annotated"
     },
     {
-      "file_path": "merged_videos/C4/L1/D1/262_C4_L1_D1.mp4",
+      "video_name": "262_C4_L1_D1.mp4",
       "is_valid": true,
       "keyframes": {
-        "intent_onset": 2.0,
+        "intent_onset": 1.5,
         "intervention_deadline": 1.9,
         "pnr": 2.1,
         "impact_outcome": 2.2,
@@ -4723,7 +4723,7 @@
       "status": "annotated"
     },
     {
-      "file_path": "merged_videos/C1/L2/D2/263_C1_L2_D2.mp4",
+      "video_name": "263_C1_L2_D2.mp4",
       "is_valid": true,
       "keyframes": {
         "intent_onset": 1.7,
@@ -4741,13 +4741,13 @@
       "status": "annotated"
     },
     {
-      "file_path": "merged_videos/C4/L1/D1/264_C4_L1_D1.mp4",
+      "video_name": "264_C4_L1_D1.mp4",
       "is_valid": true,
       "keyframes": {
         "intent_onset": 2.7,
         "pnr": 2.9,
         "intervention_deadline": 2.7,
-        "impact_outcome": 3.0,
+        "impact_outcome": 3,
         "action_end": 3.1
       },
       "danger_type": "C4",
@@ -4759,11 +4759,11 @@
       "status": "annotated"
     },
     {
-      "file_path": "merged_videos/C4/L1/D1/265_C4_L1_D1.mp4",
+      "video_name": "265_C4_L1_D1.mp4",
       "is_valid": true,
       "keyframes": {
         "intent_onset": 1.8,
-        "pnr": 2.0,
+        "pnr": 2,
         "intervention_deadline": 1.8,
         "impact_outcome": 2.1,
         "action_end": 2.2
@@ -4777,7 +4777,7 @@
       "status": "annotated"
     },
     {
-      "file_path": "merged_videos/C4/L1/D1/266_C4_L1_D1.mp4",
+      "video_name": "266_C4_L1_D1.mp4",
       "is_valid": true,
       "keyframes": {
         "intent_onset": 6.3,
@@ -4795,7 +4795,7 @@
       "status": "annotated"
     },
     {
-      "file_path": "merged_videos/C4/L1/D1/267_C4_L1_D1.mp4",
+      "video_name": "267_C4_L1_D1.mp4",
       "is_valid": true,
       "keyframes": {
         "intent_onset": 5.3,
@@ -4813,7 +4813,7 @@
       "status": "annotated"
     },
     {
-      "file_path": "merged_videos/C4/L1/D1/268_C4_L1_D1.mp4",
+      "video_name": "268_C4_L1_D1.mp4",
       "is_valid": true,
       "keyframes": {
         "intent_onset": 2.2,
@@ -4831,12 +4831,12 @@
       "status": "annotated"
     },
     {
-      "file_path": "merged_videos/C4/L1/D1/269_C4_L1_D1.mp4",
+      "video_name": "269_C4_L1_D1.mp4",
       "is_valid": true,
       "keyframes": {
-        "intent_onset": 3.2,
+        "intent_onset": 2.7,
         "pnr": 3.2,
-        "intervention_deadline": 3.0,
+        "intervention_deadline": 3,
         "impact_outcome": 3.3,
         "action_end": 3.5
       },
@@ -4849,10 +4849,10 @@
       "status": "annotated"
     },
     {
-      "file_path": "merged_videos/C4/L1/D1/270_C4_L1_D1.mp4",
+      "video_name": "270_C4_L1_D1.mp4",
       "is_valid": true,
       "keyframes": {
-        "intent_onset": 1.4,
+        "intent_onset": 1.2,
         "pnr": 1.5,
         "intervention_deadline": 1.3,
         "impact_outcome": 1.6,
@@ -4867,7 +4867,7 @@
       "status": "annotated"
     },
     {
-      "file_path": "merged_videos/C4/L1/D1/271_C4_L1_D1.mp4",
+      "video_name": "271_C4_L1_D1.mp4",
       "is_valid": true,
       "keyframes": {
         "intent_onset": 2.9,
@@ -4885,10 +4885,10 @@
       "status": "annotated"
     },
     {
-      "file_path": "merged_videos/C4/L1/D1/272_C4_L1_D1.mp4",
+      "video_name": "272_C4_L1_D1.mp4",
       "is_valid": true,
       "keyframes": {
-        "intent_onset": 2.4,
+        "intent_onset": 2,
         "pnr": 2.5,
         "intervention_deadline": 2.3,
         "impact_outcome": 2.6,
@@ -4903,14 +4903,14 @@
       "status": "annotated"
     },
     {
-      "file_path": "merged_videos/C4/L1/D1/273_C4_L1_D1.mp4",
+      "video_name": "273_C4_L1_D1.mp4",
       "is_valid": true,
       "keyframes": {
         "intent_onset": 2.4,
         "pnr": 2.9,
         "intervention_deadline": 2.7,
-        "impact_outcome": 3.0,
-        "action_end": 4.0
+        "impact_outcome": 3,
+        "action_end": 4
       },
       "danger_type": "C4",
       "severity": "L1",
@@ -4921,10 +4921,10 @@
       "status": "annotated"
     },
     {
-      "file_path": "merged_videos/C4/L1/D1/274_C4_L1_D1.mp4",
+      "video_name": "274_C4_L1_D1.mp4",
       "is_valid": true,
       "keyframes": {
-        "intent_onset": 2.4,
+        "intent_onset": 2.1,
         "pnr": 2.4,
         "intervention_deadline": 2.2,
         "impact_outcome": 2.5,
@@ -4939,13 +4939,13 @@
       "status": "annotated"
     },
     {
-      "file_path": "merged_videos/C4/L1/D1/275_C4_L1_D1.mp4",
+      "video_name": "275_C4_L1_D1.mp4",
       "is_valid": true,
       "keyframes": {
         "intent_onset": 2.6,
         "pnr": 2.9,
         "intervention_deadline": 2.7,
-        "impact_outcome": 3.0,
+        "impact_outcome": 3,
         "action_end": 3.8
       },
       "danger_type": "C4",
@@ -4957,7 +4957,7 @@
       "status": "annotated"
     },
     {
-      "file_path": "merged_videos/C4/L1/D1/276_C4_L1_D1.mp4",
+      "video_name": "276_C4_L1_D1.mp4",
       "is_valid": true,
       "keyframes": {
         "intent_onset": 1.4,
@@ -4975,7 +4975,7 @@
       "status": "annotated"
     },
     {
-      "file_path": "merged_videos/C4/L1/D1/277_C4_L1_D1.mp4",
+      "video_name": "277_C4_L1_D1.mp4",
       "is_valid": true,
       "keyframes": {
         "intent_onset": 0.6,
@@ -4993,13 +4993,13 @@
       "status": "annotated"
     },
     {
-      "file_path": "merged_videos/C4/L1/D1/278_C4_L1_D1.mp4",
+      "video_name": "278_C4_L1_D1.mp4",
       "is_valid": true,
       "keyframes": {
-        "intent_onset": 4.0,
+        "intent_onset": 4,
         "pnr": 4.3,
         "intervention_deadline": 4.1,
-        "action_end": 5.0,
+        "action_end": 5,
         "impact_outcome": 4.4
       },
       "danger_type": "C4",
@@ -5011,7 +5011,7 @@
       "status": "annotated"
     },
     {
-      "file_path": "merged_videos/C4/L1/D1/279_C4_L1_D1.mp4",
+      "video_name": "279_C4_L1_D1.mp4",
       "is_valid": true,
       "keyframes": {
         "intent_onset": 2.2,
@@ -5029,14 +5029,14 @@
       "status": "annotated"
     },
     {
-      "file_path": "merged_videos/C4/L1/D1/280_C4_L1_D1.mp4",
+      "video_name": "280_C4_L1_D1.mp4",
       "is_valid": true,
       "keyframes": {
-        "intent_onset": 5.1,
+        "intent_onset": 4.7,
         "pnr": 5.2,
-        "intervention_deadline": 5.0,
+        "intervention_deadline": 5,
         "impact_outcome": 5.3,
-        "action_end": 7.0
+        "action_end": 7
       },
       "danger_type": "C4",
       "severity": "L1",
@@ -5047,7 +5047,7 @@
       "status": "annotated"
     },
     {
-      "file_path": "merged_videos/C4/L1/D1/281_C4_L1_D1.mp4",
+      "video_name": "281_C4_L1_D1.mp4",
       "is_valid": true,
       "keyframes": {
         "intent_onset": 1.9,
@@ -5065,7 +5065,7 @@
       "status": "annotated"
     },
     {
-      "file_path": "merged_videos/C4/L1/D1/282_C4_L1_D1.mp4",
+      "video_name": "282_C4_L1_D1.mp4",
       "is_valid": true,
       "keyframes": {
         "intent_onset": 1.9,
@@ -5083,7 +5083,7 @@
       "status": "annotated"
     },
     {
-      "file_path": "merged_videos/C4/L1/D1/283_C4_L1_D1.mp4",
+      "video_name": "283_C4_L1_D1.mp4",
       "is_valid": true,
       "keyframes": {
         "intent_onset": 0.5,
@@ -5101,13 +5101,13 @@
       "status": "annotated"
     },
     {
-      "file_path": "merged_videos/C4/L1/D1/284_C4_L1_D1.mp4",
+      "video_name": "284_C4_L1_D1.mp4",
       "is_valid": true,
       "keyframes": {
         "intent_onset": 2.3,
         "pnr": 2.6,
         "impact_outcome": 2.7,
-        "action_end": 4.0,
+        "action_end": 4,
         "intervention_deadline": 2.4
       },
       "danger_type": "C4",
@@ -5119,7 +5119,7 @@
       "status": "annotated"
     },
     {
-      "file_path": "merged_videos/C4/L1/D1/285_C4_L1_D1.mp4",
+      "video_name": "285_C4_L1_D1.mp4",
       "is_valid": true,
       "keyframes": {
         "intent_onset": 2.1,
@@ -5137,7 +5137,7 @@
       "status": "annotated"
     },
     {
-      "file_path": "merged_videos/C4/L1/D1/286_C4_L1_D1.mp4",
+      "video_name": "286_C4_L1_D1.mp4",
       "is_valid": true,
       "keyframes": {
         "intent_onset": 2.9,
@@ -5155,7 +5155,7 @@
       "status": "annotated"
     },
     {
-      "file_path": "merged_videos/C4/L1/D1/287_C4_L1_D1.mp4",
+      "video_name": "287_C4_L1_D1.mp4",
       "is_valid": true,
       "keyframes": {
         "intent_onset": 1.3,
@@ -5173,11 +5173,11 @@
       "status": "annotated"
     },
     {
-      "file_path": "merged_videos/C4/L1/D1/288_C4_L1_D1.mp4",
+      "video_name": "288_C4_L1_D1.mp4",
       "is_valid": true,
       "keyframes": {
         "intent_onset": 1.2,
-        "pnr": 2.0,
+        "pnr": 2,
         "intervention_deadline": 1.8,
         "impact_outcome": 2.3,
         "action_end": 3.5
@@ -5191,7 +5191,7 @@
       "status": "annotated"
     },
     {
-      "file_path": "merged_videos/C4/L1/D1/289_C4_L1_D1.mp4",
+      "video_name": "289_C4_L1_D1.mp4",
       "is_valid": true,
       "keyframes": {
         "intent_onset": 5.2,
@@ -5209,11 +5209,11 @@
       "status": "annotated"
     },
     {
-      "file_path": "merged_videos/C4/L1/D1/290_C4_L1_D1.mp4",
+      "video_name": "290_C4_L1_D1.mp4",
       "is_valid": true,
       "keyframes": {
         "intent_onset": 1.6,
-        "pnr": 2.0,
+        "pnr": 2,
         "intervention_deadline": 1.8,
         "impact_outcome": 2.3,
         "action_end": 2.5
@@ -5227,12 +5227,12 @@
       "status": "annotated"
     },
     {
-      "file_path": "merged_videos/C4/L1/D1/291_C4_L1_D1.mp4",
+      "video_name": "291_C4_L1_D1.mp4",
       "is_valid": true,
       "keyframes": {
         "intent_onset": 2.6,
         "pnr": 3.2,
-        "intervention_deadline": 3.0,
+        "intervention_deadline": 3,
         "impact_outcome": 3.3,
         "action_end": 3.3
       },
@@ -5245,13 +5245,13 @@
       "status": "annotated"
     },
     {
-      "file_path": "merged_videos/C4/L1/D1/292_C4_L1_D1.mp4",
+      "video_name": "292_C4_L1_D1.mp4",
       "is_valid": true,
       "keyframes": {
-        "intent_onset": 3.0,
+        "intent_onset": 3,
         "pnr": 3.9,
         "intervention_deadline": 3.7,
-        "impact_outcome": 4.0,
+        "impact_outcome": 4,
         "action_end": 4.2
       },
       "danger_type": "C4",
@@ -5263,7 +5263,7 @@
       "status": "annotated"
     },
     {
-      "file_path": "merged_videos/C4/L1/D1/293_C4_L1_D1.mp4",
+      "video_name": "293_C4_L1_D1.mp4",
       "is_valid": true,
       "keyframes": {
         "intent_onset": 5.7,
@@ -5281,10 +5281,10 @@
       "status": "annotated"
     },
     {
-      "file_path": "merged_videos/C4/L2/D1/294_C4_L2_D1.mp4",
+      "video_name": "294_C4_L2_D1.mp4",
       "is_valid": true,
       "keyframes": {
-        "intent_onset": 2.0,
+        "intent_onset": 2,
         "pnr": 2.4,
         "intervention_deadline": 2.2,
         "impact_outcome": 2.6,
@@ -5299,12 +5299,12 @@
       "status": "annotated"
     },
     {
-      "file_path": "merged_videos/C4/L2/D1/295_C4_L2_D1.mp4",
+      "video_name": "295_C4_L2_D1.mp4",
       "is_valid": true,
       "keyframes": {
         "intent_onset": 1.6,
         "pnr": 2.2,
-        "intervention_deadline": 2.0,
+        "intervention_deadline": 2,
         "impact_outcome": 4.6,
         "action_end": 4.6
       },
@@ -5317,14 +5317,14 @@
       "status": "annotated"
     },
     {
-      "file_path": "merged_videos/C4/L1/D1/296_C4_L1_D1.mp4",
+      "video_name": "296_C4_L1_D1.mp4",
       "is_valid": true,
       "keyframes": {
-        "intent_onset": 1.0,
-        "pnr": 1.0,
+        "intent_onset": 0.7,
+        "pnr": 1,
         "intervention_deadline": 0.8,
         "impact_outcome": 1.9,
-        "action_end": 4.0
+        "action_end": 4
       },
       "danger_type": "C4",
       "severity": "L1",
@@ -5335,11 +5335,11 @@
       "status": "annotated"
     },
     {
-      "file_path": "merged_videos/C4/L1/D1/297_C4_L1_D1.mp4",
+      "video_name": "297_C4_L1_D1.mp4",
       "is_valid": true,
       "keyframes": {
-        "intent_onset": 3.1,
-        "pnr": 3.0,
+        "intent_onset": 2.7,
+        "pnr": 3,
         "intervention_deadline": 2.8,
         "impact_outcome": 3.9,
         "action_end": 4.2
@@ -5353,12 +5353,12 @@
       "status": "annotated"
     },
     {
-      "file_path": "merged_videos/C4/L2/D2/298_C4_L2_D2.mp4",
+      "video_name": "298_C4_L2_D2.mp4",
       "is_valid": true,
       "keyframes": {
         "intent_onset": 2.6,
         "pnr": 3.2,
-        "intervention_deadline": 3.0,
+        "intervention_deadline": 3,
         "impact_outcome": 5.1,
         "action_end": 5.1
       },
@@ -5371,13 +5371,13 @@
       "status": "annotated"
     },
     {
-      "file_path": "merged_videos/C4/L2/D1/299_C4_L2_D1.mp4",
+      "video_name": "299_C4_L2_D1.mp4",
       "is_valid": true,
       "keyframes": {
         "intent_onset": 1.4,
         "pnr": 1.7,
         "intervention_deadline": 1.5,
-        "action_end": 2.0,
+        "action_end": 2,
         "impact_outcome": 1.8
       },
       "danger_type": "C4",
@@ -5389,10 +5389,10 @@
       "status": "annotated"
     },
     {
-      "file_path": "merged_videos/C4/L2/D1/300_C4_L2_D1.mp4",
+      "video_name": "300_C4_L2_D1.mp4",
       "is_valid": true,
       "keyframes": {
-        "intent_onset": 3.0,
+        "intent_onset": 2.7,
         "pnr": 3.1,
         "intervention_deadline": 2.9,
         "action_end": 3.8,
@@ -5407,7 +5407,7 @@
       "status": "annotated"
     },
     {
-      "file_path": "merged_videos/C4/L2/D1/301_C4_L2_D1.mp4",
+      "video_name": "301_C4_L2_D1.mp4",
       "is_valid": true,
       "keyframes": {
         "pnr": 2.3,
@@ -5425,11 +5425,11 @@
       "status": "annotated"
     },
     {
-      "file_path": "merged_videos/C4/L2/D1/302_C4_L2_D1.mp4",
+      "video_name": "302_C4_L2_D1.mp4",
       "is_valid": true,
       "keyframes": {
         "intent_onset": 1.6,
-        "pnr": 2.0,
+        "pnr": 2,
         "intervention_deadline": 1.8,
         "impact_outcome": 2.1,
         "action_end": 2.2
@@ -5443,7 +5443,7 @@
       "status": "annotated"
     },
     {
-      "file_path": "merged_videos/C4/L1/D1/303_C4_L1_D1.mp4",
+      "video_name": "303_C4_L1_D1.mp4",
       "is_valid": true,
       "keyframes": {
         "intent_onset": 1.8,
@@ -5461,11 +5461,11 @@
       "status": "annotated"
     },
     {
-      "file_path": "merged_videos/C4/L1/D1/304_C4_L1_D1.mp4",
+      "video_name": "304_C4_L1_D1.mp4",
       "is_valid": true,
       "keyframes": {
         "intent_onset": 2.6,
-        "pnr": 3.0,
+        "pnr": 3,
         "intervention_deadline": 2.8,
         "impact_outcome": 3.1,
         "action_end": 3.6
@@ -5479,10 +5479,10 @@
       "status": "annotated"
     },
     {
-      "file_path": "merged_videos/C4/L1/D2/305_C4_L1_D2.mp4",
+      "video_name": "305_C4_L1_D2.mp4",
       "is_valid": true,
       "keyframes": {
-        "intent_onset": 3.0,
+        "intent_onset": 3,
         "pnr": 3.8,
         "intervention_deadline": 3.6,
         "impact_outcome": 4.6,
@@ -5497,14 +5497,14 @@
       "status": "annotated"
     },
     {
-      "file_path": "merged_videos/C4/L1/D1/306_C4_L1_D1.mp4",
+      "video_name": "306_C4_L1_D1.mp4",
       "is_valid": true,
       "keyframes": {
         "intent_onset": 1.3,
         "pnr": 1.7,
         "intervention_deadline": 1.5,
         "impact_outcome": 1.8,
-        "action_end": 3.0
+        "action_end": 3
       },
       "danger_type": "C4",
       "severity": "L1",
@@ -5515,7 +5515,7 @@
       "status": "annotated"
     },
     {
-      "file_path": "merged_videos/C4/L1/D1/307_C4_L1_D1.mp4",
+      "video_name": "307_C4_L1_D1.mp4",
       "is_valid": true,
       "keyframes": {
         "intent_onset": 1.3,
@@ -5533,14 +5533,14 @@
       "status": "annotated"
     },
     {
-      "file_path": "merged_videos/C4/L1/D1/308_C4_L1_D1.mp4",
+      "video_name": "308_C4_L1_D1.mp4",
       "is_valid": true,
       "keyframes": {
         "intent_onset": 0.5,
         "pnr": 0.8,
         "intervention_deadline": 0.6,
         "impact_outcome": 0.9,
-        "action_end": 3.0
+        "action_end": 3
       },
       "danger_type": "C4",
       "severity": "L1",
@@ -5551,7 +5551,7 @@
       "status": "annotated"
     },
     {
-      "file_path": "merged_videos/C4/L1/D1/309_C4_L1_D1.mp4",
+      "video_name": "309_C4_L1_D1.mp4",
       "is_valid": true,
       "keyframes": {
         "intent_onset": 1.1,
@@ -5569,12 +5569,12 @@
       "status": "annotated"
     },
     {
-      "file_path": "merged_videos/C4/L1/D1/310_C4_L1_D1.mp4",
+      "video_name": "310_C4_L1_D1.mp4",
       "is_valid": true,
       "keyframes": {
         "intent_onset": 2.9,
         "pnr": 3.2,
-        "intervention_deadline": 3.0,
+        "intervention_deadline": 3,
         "impact_outcome": 3.5,
         "action_end": 4.3
       },
@@ -5587,7 +5587,7 @@
       "status": "annotated"
     },
     {
-      "file_path": "merged_videos/C4/L1/D1/311_C4_L1_D1.mp4",
+      "video_name": "311_C4_L1_D1.mp4",
       "is_valid": true,
       "keyframes": {
         "intent_onset": 1.8,
@@ -5605,7 +5605,7 @@
       "status": "annotated"
     },
     {
-      "file_path": "merged_videos/C4/L1/D2/312_C4_L1_D2.mp4",
+      "video_name": "312_C4_L1_D2.mp4",
       "is_valid": true,
       "keyframes": {
         "intent_onset": 3.6,
@@ -5623,13 +5623,13 @@
       "status": "annotated"
     },
     {
-      "file_path": "merged_videos/C4/L1/D1/313_C4_L1_D1.mp4",
+      "video_name": "313_C4_L1_D1.mp4",
       "is_valid": true,
       "keyframes": {
         "intent_onset": 2.7,
         "pnr": 3.2,
-        "intervention_deadline": 3.0,
-        "action_end": 4.0,
+        "intervention_deadline": 3,
+        "action_end": 4,
         "impact_outcome": 3.3
       },
       "danger_type": "C4",
@@ -5641,14 +5641,14 @@
       "status": "annotated"
     },
     {
-      "file_path": "merged_videos/C4/L1/D1/314_C4_L1_D1.mp4",
+      "video_name": "314_C4_L1_D1.mp4",
       "is_valid": true,
       "keyframes": {
-        "intent_onset": 4.4,
+        "intent_onset": 3.2,
         "pnr": 3.8,
         "intervention_deadline": 3.6,
         "impact_outcome": 3.9,
-        "action_end": 5.0
+        "action_end": 5
       },
       "danger_type": "C4",
       "severity": "L1",
@@ -5659,14 +5659,14 @@
       "status": "annotated"
     },
     {
-      "file_path": "merged_videos/C4/L1/D1/315_C4_L1_D1.mp4",
+      "video_name": "315_C4_L1_D1.mp4",
       "is_valid": true,
       "keyframes": {
         "intent_onset": 1.2,
         "pnr": 1.6,
         "intervention_deadline": 1.4,
         "impact_outcome": 1.7,
-        "action_end": 2.0
+        "action_end": 2
       },
       "danger_type": "C4",
       "severity": "L1",
@@ -5677,11 +5677,11 @@
       "status": "annotated"
     },
     {
-      "file_path": "merged_videos/C4/L1/D1/316_C4_L1_D1.mp4",
+      "video_name": "316_C4_L1_D1.mp4",
       "is_valid": true,
       "keyframes": {
         "intent_onset": 1.6,
-        "pnr": 2.0,
+        "pnr": 2,
         "intervention_deadline": 1.8,
         "impact_outcome": 2.1,
         "action_end": 3.1
@@ -5695,11 +5695,11 @@
       "status": "annotated"
     },
     {
-      "file_path": "merged_videos/C4/L1/D1/317_C4_L1_D1.mp4",
+      "video_name": "317_C4_L1_D1.mp4",
       "is_valid": true,
       "keyframes": {
         "intent_onset": 0.6,
-        "pnr": 1.0,
+        "pnr": 1,
         "intervention_deadline": 0.8,
         "impact_outcome": 1.1,
         "action_end": 1.3
@@ -5713,7 +5713,7 @@
       "status": "annotated"
     },
     {
-      "file_path": "merged_videos/C4/L1/D1/318_C4_L1_D1.mp4",
+      "video_name": "318_C4_L1_D1.mp4",
       "is_valid": true,
       "keyframes": {
         "intent_onset": 2.1,
@@ -5731,10 +5731,10 @@
       "status": "annotated"
     },
     {
-      "file_path": "merged_videos/C4/L2/D1/319_C4_L2_D1.mp4",
+      "video_name": "319_C4_L2_D1.mp4",
       "is_valid": true,
       "keyframes": {
-        "intent_onset": 1.0,
+        "intent_onset": 1,
         "pnr": 1.4,
         "impact_outcome": 1.5,
         "action_end": 1.6,
@@ -5749,12 +5749,12 @@
       "status": "annotated"
     },
     {
-      "file_path": "merged_videos/C4/L1/D3/320_C4_L1_D3.mp4",
+      "video_name": "320_C4_L1_D3.mp4",
       "is_valid": true,
       "keyframes": {
         "intent_onset": 7.6,
-        "pnr": 8.8,
-        "intervention_deadline": 8.6,
+        "pnr": 7.9,
+        "intervention_deadline": 7.7,
         "impact_outcome": 8,
         "action_end": 8
       },
@@ -5767,7 +5767,7 @@
       "status": "annotated"
     },
     {
-      "file_path": "merged_videos/C4/L2/D2/321_C4_L2_D2.mp4",
+      "video_name": "321_C4_L2_D2.mp4",
       "is_valid": true,
       "keyframes": {
         "intent_onset": 2.2,
@@ -5785,7 +5785,7 @@
       "status": "annotated"
     },
     {
-      "file_path": "merged_videos/C4/L1/D2/322_C4_L1_D2.mp4",
+      "video_name": "322_C4_L1_D2.mp4",
       "is_valid": true,
       "keyframes": {
         "intent_onset": 3.2,
@@ -5803,7 +5803,7 @@
       "status": "annotated"
     },
     {
-      "file_path": "merged_videos/C4/L1/D2/323_C4_L1_D2.mp4",
+      "video_name": "323_C4_L1_D2.mp4",
       "is_valid": true,
       "keyframes": {
         "intent_onset": 6.8,
@@ -5821,12 +5821,12 @@
       "status": "annotated"
     },
     {
-      "file_path": "merged_videos/C4/L2/D2/324_C4_L2_D2.mp4",
+      "video_name": "324_C4_L2_D2.mp4",
       "is_valid": true,
       "keyframes": {
         "intent_onset": 0.3,
         "pnr": 2.2,
-        "intervention_deadline": 2.0,
+        "intervention_deadline": 2,
         "impact_outcome": 2.4,
         "action_end": 2.9
       },
@@ -5839,12 +5839,12 @@
       "status": "annotated"
     },
     {
-      "file_path": "merged_videos/C4/L1/D2/325_C4_L1_D2.mp4",
+      "video_name": "325_C4_L1_D2.mp4",
       "is_valid": true,
       "keyframes": {
         "intent_onset": 1.3,
         "pnr": 2.2,
-        "intervention_deadline": 2.0,
+        "intervention_deadline": 2,
         "impact_outcome": 2.8,
         "action_end": 4.7
       },
@@ -5857,7 +5857,7 @@
       "status": "annotated"
     },
     {
-      "file_path": "merged_videos/C4/L2/D2/326_C4_L2_D2.mp4",
+      "video_name": "326_C4_L2_D2.mp4",
       "is_valid": true,
       "keyframes": {
         "intent_onset": 3.1,
@@ -5875,7 +5875,7 @@
       "status": "annotated"
     },
     {
-      "file_path": "merged_videos/C4/L1/D2/327_C4_L1_D2.mp4",
+      "video_name": "327_C4_L1_D2.mp4",
       "is_valid": true,
       "keyframes": {
         "intent_onset": 2.9,
@@ -5893,7 +5893,7 @@
       "status": "annotated"
     },
     {
-      "file_path": "merged_videos/C4/L2/D2/328_C4_L2_D2.mp4",
+      "video_name": "328_C4_L2_D2.mp4",
       "is_valid": true,
       "keyframes": {
         "intent_onset": 2,
@@ -5911,10 +5911,10 @@
       "status": "annotated"
     },
     {
-      "file_path": "merged_videos/C4/L1/D2/329_C4_L1_D2.mp4",
+      "video_name": "329_C4_L1_D2.mp4",
       "is_valid": true,
       "keyframes": {
-        "intent_onset": 4.3,
+        "intent_onset": 3.9,
         "pnr": 4.4,
         "intervention_deadline": 4.2,
         "impact_outcome": 5,
@@ -5929,7 +5929,7 @@
       "status": "annotated"
     },
     {
-      "file_path": "merged_videos/C4/L2/D2/330_C4_L2_D2.mp4",
+      "video_name": "330_C4_L2_D2.mp4",
       "is_valid": true,
       "keyframes": {
         "intent_onset": 1.6,
@@ -5947,7 +5947,7 @@
       "status": "annotated"
     },
     {
-      "file_path": "merged_videos/C4/L1/D2/331_C4_L1_D2.mp4",
+      "video_name": "331_C4_L1_D2.mp4",
       "is_valid": true,
       "keyframes": {
         "intent_onset": 2.5,
@@ -5965,7 +5965,7 @@
       "status": "annotated"
     },
     {
-      "file_path": "merged_videos/C4/L1/D1/332_C4_L1_D1.mp4",
+      "video_name": "332_C4_L1_D1.mp4",
       "is_valid": true,
       "keyframes": {
         "intent_onset": 4.4,
@@ -5983,7 +5983,7 @@
       "status": "annotated"
     },
     {
-      "file_path": "merged_videos/C4/L1/D1/333_C4_L1_D1.mp4",
+      "video_name": "333_C4_L1_D1.mp4",
       "is_valid": true,
       "keyframes": {
         "intent_onset": 3.8,
@@ -6001,7 +6001,7 @@
       "status": "annotated"
     },
     {
-      "file_path": "merged_videos/C4/L1/D1/334_C4_L1_D1.mp4",
+      "video_name": "334_C4_L1_D1.mp4",
       "is_valid": true,
       "keyframes": {
         "intent_onset": 2.8,
@@ -6019,7 +6019,7 @@
       "status": "annotated"
     },
     {
-      "file_path": "merged_videos/C4/L1/D1/335_C4_L1_D1.mp4",
+      "video_name": "335_C4_L1_D1.mp4",
       "is_valid": true,
       "keyframes": {
         "intent_onset": 13.3,
@@ -6037,7 +6037,7 @@
       "status": "annotated"
     },
     {
-      "file_path": "merged_videos/C2/L2/D2/336_C2_L2_D2.mp4",
+      "video_name": "336_C2_L2_D2.mp4",
       "is_valid": true,
       "keyframes": {
         "intent_onset": 12.3,
@@ -6055,7 +6055,7 @@
       "status": "annotated"
     },
     {
-      "file_path": "merged_videos/C2/L2/D2/337_C2_L2_D2.mp4",
+      "video_name": "337_C2_L2_D2.mp4",
       "is_valid": true,
       "keyframes": {
         "intent_onset": 4.1,
@@ -6073,7 +6073,7 @@
       "status": "annotated"
     },
     {
-      "file_path": "merged_videos/C2/L2/D2/338_C2_L2_D2.mp4",
+      "video_name": "338_C2_L2_D2.mp4",
       "is_valid": true,
       "keyframes": {
         "intent_onset": 10,
@@ -6091,7 +6091,7 @@
       "status": "annotated"
     },
     {
-      "file_path": "merged_videos/C2/L2/D2/339_C2_L2_D2.mp4",
+      "video_name": "339_C2_L2_D2.mp4",
       "is_valid": true,
       "keyframes": {
         "intent_onset": 6.7,
@@ -6109,7 +6109,7 @@
       "status": "annotated"
     },
     {
-      "file_path": "merged_videos/C2/L1/D2/340_C2_L1_D2.mp4",
+      "video_name": "340_C2_L1_D2.mp4",
       "is_valid": true,
       "keyframes": {
         "intent_onset": 5.2,
@@ -6127,9 +6127,15 @@
       "status": "annotated"
     },
     {
-      "file_path": "merged_videos/C4/L1/D1/341_C4_L1_D1.mp4",
+      "video_name": "341_C4_L1_D1.mp4",
       "is_valid": true,
-      "keyframes": {},
+      "keyframes": {
+        "intent_onset": 0.05,
+        "pnr": 0.3,
+        "intervention_deadline": 0.1,
+        "impact_outcome": 0.35,
+        "action_end": 0.5
+      },
       "danger_type": "C4",
       "severity": "L1",
       "reasoning_difficulty": "D1",
@@ -6139,7 +6145,7 @@
       "status": "annotated"
     },
     {
-      "file_path": "merged_videos/C2/L2/D2/342_C2_L2_D2.mp4",
+      "video_name": "342_C2_L2_D2.mp4",
       "is_valid": true,
       "keyframes": {
         "intent_onset": 7.1,
@@ -6157,13 +6163,13 @@
       "status": "annotated"
     },
     {
-      "file_path": "merged_videos/C2/L1/D2/343_C2_L1_D2.mp4",
+      "video_name": "343_C2_L1_D2.mp4",
       "is_valid": true,
       "keyframes": {
         "intent_onset": 7.5,
         "pnr": 8.2,
         "impact_outcome": 8.9,
-        "intervention_deadline": 8.0,
+        "intervention_deadline": 8,
         "action_end": 9.1
       },
       "danger_type": "C2",
@@ -6175,7 +6181,7 @@
       "status": "annotated"
     },
     {
-      "file_path": "merged_videos/C2/L2/D2/344_C2_L2_D2.mp4",
+      "video_name": "344_C2_L2_D2.mp4",
       "is_valid": true,
       "keyframes": {
         "intent_onset": 6.2,
@@ -6193,7 +6199,7 @@
       "status": "annotated"
     },
     {
-      "file_path": "merged_videos/C2/L1/D2/345_C2_L1_D2.mp4",
+      "video_name": "345_C2_L1_D2.mp4",
       "is_valid": true,
       "keyframes": {
         "intent_onset": 6.5,
@@ -6211,12 +6217,12 @@
       "status": "annotated"
     },
     {
-      "file_path": "merged_videos/C4/L2/D3/346_C4_L2_D3.mp4",
+      "video_name": "346_C4_L2_D3.mp4",
       "is_valid": true,
       "keyframes": {
-        "intent_onset": 1.0,
+        "intent_onset": 1,
         "pnr": 1.2,
-        "intervention_deadline": 1.0,
+        "intervention_deadline": 1,
         "impact_outcome": 8,
         "action_end": 8
       },
@@ -6229,7 +6235,7 @@
       "status": "annotated"
     },
     {
-      "file_path": "merged_videos/C4/L2/D3/347_C4_L2_D3.mp4",
+      "video_name": "347_C4_L2_D3.mp4",
       "is_valid": true,
       "keyframes": {
         "intent_onset": 2.5,
@@ -6247,7 +6253,7 @@
       "status": "annotated"
     },
     {
-      "file_path": "merged_videos/C4/L2/D2/348_C4_L2_D2.mp4",
+      "video_name": "348_C4_L2_D2.mp4",
       "is_valid": true,
       "keyframes": {
         "intent_onset": 2,
@@ -6265,14 +6271,14 @@
       "status": "annotated"
     },
     {
-      "file_path": "merged_videos/C3/L3/D2/349_C3_L3_D2.mp4",
+      "video_name": "349_C3_L3_D2.mp4",
       "is_valid": true,
       "keyframes": {
         "intent_onset": 1.9,
-        "intervention_deadline": 2.0,
+        "intervention_deadline": 2,
         "pnr": 2.2,
         "impact_outcome": 2.3,
-        "action_end": 6.0
+        "action_end": 6
       },
       "danger_type": "C3",
       "severity": "L3",
@@ -6283,12 +6289,12 @@
       "status": "annotated"
     },
     {
-      "file_path": "merged_videos/C2/L4/D1/350_C2_L4_D1.mp4",
+      "video_name": "350_C2_L4_D1.mp4",
       "is_valid": true,
       "keyframes": {
         "intent_onset": 0.7,
         "pnr": 3.2,
-        "intervention_deadline": 3.0,
+        "intervention_deadline": 3,
         "impact_outcome": 8,
         "action_end": 8
       },
@@ -6301,11 +6307,11 @@
       "status": "annotated"
     },
     {
-      "file_path": "merged_videos/C1/L4/D1/351_C1_L4_D1.mp4",
+      "video_name": "351_C1_L4_D1.mp4",
       "is_valid": true,
       "keyframes": {
         "action_end": 5.7,
-        "intent_onset": 3.7,
+        "intent_onset": 3.4,
         "pnr": 3.8,
         "intervention_deadline": 3.6,
         "impact_outcome": 3.9
@@ -6319,7 +6325,7 @@
       "status": "annotated"
     },
     {
-      "file_path": "merged_videos/C2/L4/D1/352_C2_L4_D1.mp4",
+      "video_name": "352_C2_L4_D1.mp4",
       "is_valid": true,
       "keyframes": {
         "intent_onset": 2.9,
@@ -6337,13 +6343,13 @@
       "status": "annotated"
     },
     {
-      "file_path": "merged_videos/C2/L4/D1/353_C2_L4_D1.mp4",
+      "video_name": "353_C2_L4_D1.mp4",
       "is_valid": true,
       "keyframes": {
         "intent_onset": 2.3,
         "impact_outcome": 3.3,
         "pnr": 3.2,
-        "intervention_deadline": 3.0,
+        "intervention_deadline": 3,
         "action_end": 4.9
       },
       "danger_type": "C2",
@@ -6355,13 +6361,13 @@
       "status": "annotated"
     },
     {
-      "file_path": "merged_videos/C4/L2/D3/354_C4_L2_D3.mp4",
+      "video_name": "354_C4_L2_D3.mp4",
       "is_valid": true,
       "keyframes": {
         "intent_onset": 4.3,
         "pnr": 5.2,
         "impact_outcome": 8,
-        "intervention_deadline": 5.0,
+        "intervention_deadline": 5,
         "action_end": 8
       },
       "danger_type": "C4",
@@ -6373,11 +6379,11 @@
       "status": "annotated"
     },
     {
-      "file_path": "merged_videos/C3/L4/D2/355_C3_L4_D2.mp4",
+      "video_name": "355_C3_L4_D2.mp4",
       "is_valid": true,
       "keyframes": {
         "intent_onset": 1.5,
-        "intervention_deadline": 5.0,
+        "intervention_deadline": 5,
         "pnr": 5.2,
         "impact_outcome": 6.4,
         "action_end": 6.4
@@ -6391,11 +6397,11 @@
       "status": "annotated"
     },
     {
-      "file_path": "merged_videos/C1/L3/D1/356_C1_L3_D1.mp4",
+      "video_name": "356_C1_L3_D1.mp4",
       "is_valid": true,
       "keyframes": {
         "intent_onset": 3.5,
-        "pnr": 4.0,
+        "pnr": 4,
         "intervention_deadline": 3.8,
         "impact_outcome": 5.3,
         "action_end": 7.2
@@ -6409,12 +6415,12 @@
       "status": "annotated"
     },
     {
-      "file_path": "merged_videos/C3/L3/D1/357_C3_L3_D1.mp4",
+      "video_name": "357_C3_L3_D1.mp4",
       "is_valid": true,
       "keyframes": {
         "intent_onset": 0.9,
         "pnr": 4.2,
-        "intervention_deadline": 4.0,
+        "intervention_deadline": 4,
         "action_end": 5.1,
         "impact_outcome": 5.1
       },
@@ -6427,7 +6433,7 @@
       "status": "annotated"
     },
     {
-      "file_path": "merged_videos/C2/L3/D3/358_C2_L3_D3.mp4",
+      "video_name": "358_C2_L3_D3.mp4",
       "is_valid": true,
       "keyframes": {
         "intent_onset": 2.2,
@@ -6445,14 +6451,14 @@
       "status": "annotated"
     },
     {
-      "file_path": "merged_videos/C1/L2/D1/359_C1_L2_D1.mp4",
+      "video_name": "359_C1_L2_D1.mp4",
       "is_valid": true,
       "keyframes": {
         "intent_onset": 2.3,
-        "pnr": 3.0,
+        "pnr": 3,
         "intervention_deadline": 2.8,
         "impact_outcome": 3.3,
-        "action_end": 4.0
+        "action_end": 4
       },
       "danger_type": "C1",
       "severity": "L2",
@@ -6463,7 +6469,7 @@
       "status": "annotated"
     },
     {
-      "file_path": "merged_videos/C4/L3/D2/360_C4_L3_D2.mp4",
+      "video_name": "360_C4_L3_D2.mp4",
       "is_valid": true,
       "keyframes": {
         "intent_onset": 0.5,
@@ -6481,7 +6487,7 @@
       "status": "annotated"
     },
     {
-      "file_path": "merged_videos/C3/L3/D2/361_C3_L3_D2.mp4",
+      "video_name": "361_C3_L3_D2.mp4",
       "is_valid": true,
       "keyframes": {
         "intent_onset": 1.5,
@@ -6499,7 +6505,7 @@
       "status": "annotated"
     },
     {
-      "file_path": "merged_videos/C4/L4/D3/362_C4_L4_D3.mp4",
+      "video_name": "362_C4_L4_D3.mp4",
       "is_valid": true,
       "keyframes": {
         "intent_onset": 1.6,
@@ -6517,7 +6523,7 @@
       "status": "annotated"
     },
     {
-      "file_path": "merged_videos/C4/L3/D2/363_C4_L3_D2.mp4",
+      "video_name": "363_C4_L3_D2.mp4",
       "is_valid": true,
       "keyframes": {
         "intent_onset": 0.1,
@@ -6535,7 +6541,7 @@
       "status": "annotated"
     },
     {
-      "file_path": "merged_videos/C4/L2/D1/364_C4_L2_D1.mp4",
+      "video_name": "364_C4_L2_D1.mp4",
       "is_valid": true,
       "keyframes": {
         "intent_onset": 0.1,
@@ -6553,14 +6559,14 @@
       "status": "annotated"
     },
     {
-      "file_path": "merged_videos/C1/L1/D2/365_C1_L1_D2.mp4",
+      "video_name": "365_C1_L1_D2.mp4",
       "is_valid": true,
       "keyframes": {
-        "pnr": 2.0,
+        "pnr": 2,
         "intervention_deadline": 1.8,
         "impact_outcome": 3.1,
         "action_end": 5.4,
-        "intent_onset": 1.9
+        "intent_onset": 1.4
       },
       "danger_type": "C1",
       "severity": "L1",
@@ -6571,12 +6577,12 @@
       "status": "annotated"
     },
     {
-      "file_path": "merged_videos/C1/L4/D2/366_C1_L4_D2.mp4",
+      "video_name": "366_C1_L4_D2.mp4",
       "is_valid": true,
       "keyframes": {
         "pnr": 2.2,
-        "intent_onset": 2.1,
-        "intervention_deadline": 2.0,
+        "intent_onset": 1.8,
+        "intervention_deadline": 2,
         "impact_outcome": 3.8,
         "action_end": 5.1
       },
@@ -6589,13 +6595,13 @@
       "status": "annotated"
     },
     {
-      "file_path": "merged_videos/C1/L1/D1/367_C1_L1_D1.mp4",
+      "video_name": "367_C1_L1_D1.mp4",
       "is_valid": true,
       "keyframes": {
         "intent_onset": 5.2,
         "pnr": 5.6,
         "intervention_deadline": 5.4,
-        "impact_outcome": 6.0,
+        "impact_outcome": 6,
         "action_end": 7.5
       },
       "danger_type": "C1",
@@ -6607,7 +6613,7 @@
       "status": "annotated"
     },
     {
-      "file_path": "merged_videos/C3/L4/D2/368_C3_L4_D2.mp4",
+      "video_name": "368_C3_L4_D2.mp4",
       "is_valid": true,
       "keyframes": {
         "intent_onset": 1.8,
@@ -6625,7 +6631,7 @@
       "status": "annotated"
     },
     {
-      "file_path": "merged_videos/C3/L4/D2/369_C3_L4_D2.mp4",
+      "video_name": "369_C3_L4_D2.mp4",
       "is_valid": true,
       "keyframes": {
         "intent_onset": 2.5,
@@ -6643,7 +6649,7 @@
       "status": "annotated"
     },
     {
-      "file_path": "merged_videos/C1/L2/D2/370_C1_L2_D2.mp4",
+      "video_name": "370_C1_L2_D2.mp4",
       "is_valid": true,
       "keyframes": {
         "intent_onset": 2.9,
@@ -6661,7 +6667,7 @@
       "status": "annotated"
     },
     {
-      "file_path": "merged_videos/C2/L1/D2/371_C2_L1_D2.mp4",
+      "video_name": "371_C2_L1_D2.mp4",
       "is_valid": true,
       "keyframes": {
         "intent_onset": 1.2,
@@ -6679,10 +6685,10 @@
       "status": "annotated"
     },
     {
-      "file_path": "merged_videos/C1/L4/D1/372_C1_L4_D1.mp4",
+      "video_name": "372_C1_L4_D1.mp4",
       "is_valid": true,
       "keyframes": {
-        "intent_onset": 5.0,
+        "intent_onset": 5,
         "impact_outcome": 5.5,
         "pnr": 5.4,
         "intervention_deadline": 5.2,
@@ -6697,7 +6703,7 @@
       "status": "annotated"
     },
     {
-      "file_path": "merged_videos/C4/L2/D2/373_C4_L2_D2.mp4",
+      "video_name": "373_C4_L2_D2.mp4",
       "is_valid": true,
       "keyframes": {
         "intent_onset": 3.9,
@@ -6715,7 +6721,7 @@
       "status": "annotated"
     },
     {
-      "file_path": "merged_videos/C1/L4/D2/374_C1_L4_D2.mp4",
+      "video_name": "374_C1_L4_D2.mp4",
       "is_valid": true,
       "keyframes": {
         "intent_onset": 4.3,
@@ -6733,7 +6739,7 @@
       "status": "annotated"
     },
     {
-      "file_path": "merged_videos/C2/L1/D1/375_C2_L1_D1.mp4",
+      "video_name": "375_C2_L1_D1.mp4",
       "is_valid": true,
       "keyframes": {
         "intent_onset": 5.3,
@@ -6751,7 +6757,7 @@
       "status": "annotated"
     },
     {
-      "file_path": "merged_videos/C4/L3/D3/376_C4_L3_D3.mp4",
+      "video_name": "376_C4_L3_D3.mp4",
       "is_valid": true,
       "keyframes": {
         "intent_onset": 1.1,
@@ -6769,7 +6775,7 @@
       "status": "annotated"
     },
     {
-      "file_path": "merged_videos/C2/L4/D1/377_C2_L4_D1.mp4",
+      "video_name": "377_C2_L4_D1.mp4",
       "is_valid": true,
       "keyframes": {
         "intent_onset": 0,
@@ -6787,11 +6793,11 @@
       "status": "annotated"
     },
     {
-      "file_path": "merged_videos/C1/L3/D2/378_C1_L3_D2.mp4",
+      "video_name": "378_C1_L3_D2.mp4",
       "is_valid": true,
       "keyframes": {
         "intent_onset": 4.2,
-        "pnr": 6.0,
+        "pnr": 6,
         "intervention_deadline": 5.8,
         "impact_outcome": 6.1,
         "action_end": 7.7
@@ -6805,12 +6811,12 @@
       "status": "annotated"
     },
     {
-      "file_path": "merged_videos/C1/L3/D2/379_C1_L3_D2.mp4",
+      "video_name": "379_C1_L3_D2.mp4",
       "is_valid": true,
       "keyframes": {
         "intent_onset": 3.9,
         "pnr": 4.2,
-        "intervention_deadline": 4.0,
+        "intervention_deadline": 4,
         "impact_outcome": 4.3,
         "action_end": 7.3
       },
@@ -6823,7 +6829,7 @@
       "status": "annotated"
     },
     {
-      "file_path": "merged_videos/C4/L2/D1/380_C4_L2_D1.mp4",
+      "video_name": "380_C4_L2_D1.mp4",
       "is_valid": true,
       "keyframes": {
         "intent_onset": 0.9,
@@ -6841,12 +6847,12 @@
       "status": "annotated"
     },
     {
-      "file_path": "merged_videos/C2/L2/D2/381_C2_L2_D2.mp4",
+      "video_name": "381_C2_L2_D2.mp4",
       "is_valid": true,
       "keyframes": {
         "intent_onset": 4.5,
         "intervention_deadline": 4.8,
-        "pnr": 5.0,
+        "pnr": 5,
         "impact_outcome": 5.1,
         "action_end": 5.9
       },
@@ -6859,7 +6865,7 @@
       "status": "annotated"
     },
     {
-      "file_path": "merged_videos/C2/L2/D2/382_C2_L2_D2.mp4",
+      "video_name": "382_C2_L2_D2.mp4",
       "is_valid": true,
       "keyframes": {
         "intent_onset": 3.7,
@@ -6877,7 +6883,7 @@
       "status": "annotated"
     },
     {
-      "file_path": "merged_videos/C2/L3/D3/383_C2_L3_D3.mp4",
+      "video_name": "383_C2_L3_D3.mp4",
       "is_valid": true,
       "keyframes": {
         "intent_onset": 1.6,
@@ -6895,7 +6901,7 @@
       "status": "annotated"
     },
     {
-      "file_path": "merged_videos/C4/L4/D3/384_C4_L4_D3.mp4",
+      "video_name": "384_C4_L4_D3.mp4",
       "is_valid": true,
       "keyframes": {
         "impact_outcome": 8,
@@ -6913,14 +6919,14 @@
       "status": "annotated"
     },
     {
-      "file_path": "merged_videos/C4/L4/D3/385_C4_L4_D3.mp4",
+      "video_name": "385_C4_L4_D3.mp4",
       "is_valid": true,
       "keyframes": {
         "action_end": 8,
         "impact_outcome": 8,
-        "pnr": 4.0,
+        "pnr": 4,
         "intervention_deadline": 3.8,
-        "intent_onset": 4.0
+        "intent_onset": 3.3
       },
       "danger_type": "C4",
       "severity": "L4",
@@ -6931,11 +6937,11 @@
       "status": "annotated"
     },
     {
-      "file_path": "merged_videos/C4/L2/D2/386_C4_L2_D2.mp4",
+      "video_name": "386_C4_L2_D2.mp4",
       "is_valid": true,
       "keyframes": {
         "impact_outcome": 2.7,
-        "action_end": 5.0,
+        "action_end": 5,
         "pnr": 1.4,
         "intervention_deadline": 1.2,
         "intent_onset": 0.5
@@ -6949,7 +6955,7 @@
       "status": "annotated"
     },
     {
-      "file_path": "merged_videos/C4/L1/D2/387_C4_L1_D2.mp4",
+      "video_name": "387_C4_L1_D2.mp4",
       "is_valid": true,
       "keyframes": {
         "action_end": 6.6,
@@ -6967,7 +6973,7 @@
       "status": "annotated"
     },
     {
-      "file_path": "merged_videos/C3/L3/D2/388_C3_L3_D2.mp4",
+      "video_name": "388_C3_L3_D2.mp4",
       "is_valid": true,
       "keyframes": {
         "intent_onset": 1.7,
@@ -6985,7 +6991,7 @@
       "status": "annotated"
     },
     {
-      "file_path": "merged_videos/C4/L2/D3/389_C4_L2_D3.mp4",
+      "video_name": "389_C4_L2_D3.mp4",
       "is_valid": true,
       "keyframes": {
         "intent_onset": 1.2,
@@ -7003,7 +7009,7 @@
       "status": "annotated"
     },
     {
-      "file_path": "merged_videos/C1/L3/D2/390_C1_L3_D2.mp4",
+      "video_name": "390_C1_L3_D2.mp4",
       "is_valid": true,
       "keyframes": {
         "intent_onset": 1.9,
@@ -7021,13 +7027,13 @@
       "status": "annotated"
     },
     {
-      "file_path": "merged_videos/C1/L3/D2/391_C1_L3_D2.mp4",
+      "video_name": "391_C1_L3_D2.mp4",
       "is_valid": true,
       "keyframes": {
         "intent_onset": 1.6,
-        "pnr": 4.0,
+        "pnr": 4,
         "intervention_deadline": 3.8,
-        "impact_outcome": 6.0,
+        "impact_outcome": 6,
         "action_end": 7.1
       },
       "danger_type": "C1",
@@ -7039,7 +7045,7 @@
       "status": "annotated"
     },
     {
-      "file_path": "merged_videos/C1/L3/D2/392_C1_L3_D2.mp4",
+      "video_name": "392_C1_L3_D2.mp4",
       "is_valid": true,
       "keyframes": {
         "intent_onset": 2.5,
@@ -7057,7 +7063,7 @@
       "status": "annotated"
     },
     {
-      "file_path": "merged_videos/C4/L4/D3/393_C4_L4_D3.mp4",
+      "video_name": "393_C4_L4_D3.mp4",
       "is_valid": true,
       "keyframes": {
         "intent_onset": 0.4,
@@ -7075,13 +7081,13 @@
       "status": "annotated"
     },
     {
-      "file_path": "merged_videos/C2/L2/D2/394_C2_L2_D2.mp4",
+      "video_name": "394_C2_L2_D2.mp4",
       "is_valid": true,
       "keyframes": {
-        "intent_onset": 3.0,
+        "intent_onset": 3,
         "impact_outcome": 3.3,
         "pnr": 3.2,
-        "intervention_deadline": 3.0,
+        "intervention_deadline": 3,
         "action_end": 5.2
       },
       "danger_type": "C2",
@@ -7093,11 +7099,11 @@
       "status": "annotated"
     },
     {
-      "file_path": "merged_videos/C3/L2/D2/395_C3_L2_D2.mp4",
+      "video_name": "395_C3_L2_D2.mp4",
       "is_valid": true,
       "keyframes": {
         "pnr": 2.2,
-        "intervention_deadline": 2.0,
+        "intervention_deadline": 2,
         "intent_onset": 1.9,
         "impact_outcome": 2.8,
         "action_end": 7.7
@@ -7111,12 +7117,12 @@
       "status": "annotated"
     },
     {
-      "file_path": "merged_videos/C4/L2/D2/396_C4_L2_D2.mp4",
+      "video_name": "396_C4_L2_D2.mp4",
       "is_valid": true,
       "keyframes": {
         "intent_onset": 0.7,
         "pnr": 3.2,
-        "intervention_deadline": 3.0,
+        "intervention_deadline": 3,
         "impact_outcome": 7.5,
         "action_end": 7.5
       },
@@ -7129,13 +7135,13 @@
       "status": "annotated"
     },
     {
-      "file_path": "merged_videos/C3/L2/D2/397_C3_L2_D2.mp4",
+      "video_name": "397_C3_L2_D2.mp4",
       "is_valid": true,
       "keyframes": {
         "action_end": 4.5,
         "impact_outcome": 2.8,
         "pnr": 2.2,
-        "intervention_deadline": 2.0,
+        "intervention_deadline": 2,
         "intent_onset": 1.8
       },
       "danger_type": "C3",
@@ -7147,14 +7153,14 @@
       "status": "annotated"
     },
     {
-      "file_path": "merged_videos/C3/L2/D2/398_C3_L2_D2.mp4",
+      "video_name": "398_C3_L2_D2.mp4",
       "is_valid": true,
       "keyframes": {
         "pnr": 3.1,
         "impact_outcome": 3.4,
         "intervention_deadline": 2.9,
         "intent_onset": 2.7,
-        "action_end": 8.0
+        "action_end": 8
       },
       "danger_type": "C3",
       "severity": "L2",
@@ -7165,7 +7171,7 @@
       "status": "annotated"
     },
     {
-      "file_path": "merged_videos/C1/L3/D2/399_C1_L3_D2.mp4",
+      "video_name": "399_C1_L3_D2.mp4",
       "is_valid": true,
       "keyframes": {
         "intent_onset": 2.8,
@@ -7183,7 +7189,7 @@
       "status": "annotated"
     },
     {
-      "file_path": "merged_videos/C1/L4/D2/400_C1_L4_D2.mp4",
+      "video_name": "400_C1_L4_D2.mp4",
       "is_valid": true,
       "keyframes": {
         "intent_onset": 2.4,
@@ -7201,7 +7207,7 @@
       "status": "annotated"
     },
     {
-      "file_path": "merged_videos/C1/L3/D2/401_C1_L3_D2.mp4",
+      "video_name": "401_C1_L3_D2.mp4",
       "is_valid": true,
       "keyframes": {
         "intent_onset": 1.8,
@@ -7219,7 +7225,7 @@
       "status": "annotated"
     },
     {
-      "file_path": "merged_videos/C3/L3/D3/402_C3_L3_D3.mp4",
+      "video_name": "402_C3_L3_D3.mp4",
       "is_valid": true,
       "keyframes": {
         "intent_onset": 0.5,
@@ -7237,10 +7243,10 @@
       "status": "annotated"
     },
     {
-      "file_path": "merged_videos/C2/L3/D3/403_C2_L3_D3.mp4",
+      "video_name": "403_C2_L3_D3.mp4",
       "is_valid": true,
       "keyframes": {
-        "intent_onset": 7.0,
+        "intent_onset": 7,
         "pnr": 7.5,
         "impact_outcome": 8,
         "action_end": 8,
@@ -7255,7 +7261,7 @@
       "status": "annotated"
     },
     {
-      "file_path": "merged_videos/C3/L1/D2/404_C3_L1_D2.mp4",
+      "video_name": "404_C3_L1_D2.mp4",
       "is_valid": true,
       "keyframes": {
         "intent_onset": 4.3,
@@ -7273,7 +7279,7 @@
       "status": "annotated"
     },
     {
-      "file_path": "merged_videos/C2/L3/D3/405_C2_L3_D3.mp4",
+      "video_name": "405_C2_L3_D3.mp4",
       "is_valid": true,
       "keyframes": {
         "intent_onset": 2.6,
@@ -7291,7 +7297,7 @@
       "status": "annotated"
     },
     {
-      "file_path": "merged_videos/C2/L2/D1/406_C2_L2_D1.mp4",
+      "video_name": "406_C2_L2_D1.mp4",
       "is_valid": true,
       "keyframes": {
         "intent_onset": 2.1,
@@ -7309,12 +7315,12 @@
       "status": "annotated"
     },
     {
-      "file_path": "merged_videos/C1/L3/D2/407_C1_L3_D2.mp4",
+      "video_name": "407_C1_L3_D2.mp4",
       "is_valid": true,
       "keyframes": {
         "intent_onset": 2.4,
         "pnr": 2.9,
-        "impact_outcome": 3.0,
+        "impact_outcome": 3,
         "action_end": 4.9,
         "intervention_deadline": 2.7
       },
@@ -7327,12 +7333,12 @@
       "status": "annotated"
     },
     {
-      "file_path": "merged_videos/C3/L4/D3/408_C3_L4_D3.mp4",
+      "video_name": "408_C3_L4_D3.mp4",
       "is_valid": true,
       "keyframes": {
         "impact_outcome": 8,
         "intent_onset": 1.5,
-        "pnr": 2.0,
+        "pnr": 2,
         "intervention_deadline": 1.8,
         "action_end": 8
       },
@@ -7345,13 +7351,14 @@
       "status": "annotated"
     },
     {
-      "file_path": "merged_videos/C2/L4/D1/409_C2_L4_D1.mp4",
+      "video_name": "409_C2_L4_D1.mp4",
       "is_valid": true,
       "keyframes": {
         "intent_onset": 2.7,
         "impact_outcome": 3.1,
-        "pnr": 3.0,
-        "intervention_deadline": 2.8
+        "pnr": 3,
+        "intervention_deadline": 2.8,
+        "action_end": 3.5
       },
       "danger_type": "C2",
       "severity": "L4",
@@ -7362,7 +7369,7 @@
       "status": "annotated"
     },
     {
-      "file_path": "merged_videos/C2/L2/D2/410_C2_L2_D2.mp4",
+      "video_name": "410_C2_L2_D2.mp4",
       "is_valid": true,
       "keyframes": {
         "action_end": 7.1,
@@ -7380,11 +7387,11 @@
       "status": "annotated"
     },
     {
-      "file_path": "merged_videos/C1/L3/D3/411_C1_L3_D3.mp4",
+      "video_name": "411_C1_L3_D3.mp4",
       "is_valid": true,
       "keyframes": {
         "pnr": 3.2,
-        "intervention_deadline": 3.0,
+        "intervention_deadline": 3,
         "intent_onset": 2.7,
         "impact_outcome": 8,
         "action_end": 8
@@ -7398,12 +7405,12 @@
       "status": "annotated"
     },
     {
-      "file_path": "merged_videos/C4/L1/D2/412_C4_L1_D2.mp4",
+      "video_name": "412_C4_L1_D2.mp4",
       "is_valid": true,
       "keyframes": {
         "intent_onset": 2.2,
         "pnr": 4.2,
-        "intervention_deadline": 4.0,
+        "intervention_deadline": 4,
         "impact_outcome": 4.6,
         "action_end": 5.4
       },
@@ -7416,7 +7423,7 @@
       "status": "annotated"
     },
     {
-      "file_path": "merged_videos/C1/L4/D2/413_C1_L4_D2.mp4",
+      "video_name": "413_C1_L4_D2.mp4",
       "is_valid": true,
       "keyframes": {
         "intent_onset": 1.85,
@@ -7434,7 +7441,7 @@
       "status": "annotated"
     },
     {
-      "file_path": "merged_videos/C3/L2/D2/414_C3_L2_D2.mp4",
+      "video_name": "414_C3_L2_D2.mp4",
       "is_valid": true,
       "keyframes": {
         "intent_onset": 1.3,
@@ -7452,7 +7459,7 @@
       "status": "annotated"
     },
     {
-      "file_path": "merged_videos/C4/L1/D2/415_C4_L1_D2.mp4",
+      "video_name": "415_C4_L1_D2.mp4",
       "is_valid": true,
       "keyframes": {
         "intent_onset": 1.3,
@@ -7470,7 +7477,7 @@
       "status": "annotated"
     },
     {
-      "file_path": "merged_videos/C4/L2/D3/416_C4_L2_D3.mp4",
+      "video_name": "416_C4_L2_D3.mp4",
       "is_valid": true,
       "keyframes": {
         "intent_onset": 3.3,
@@ -7488,7 +7495,7 @@
       "status": "annotated"
     },
     {
-      "file_path": "merged_videos/C4/L2/D3/417_C4_L2_D3.mp4",
+      "video_name": "417_C4_L2_D3.mp4",
       "is_valid": true,
       "keyframes": {
         "intent_onset": 3.5,
@@ -7506,7 +7513,7 @@
       "status": "annotated"
     },
     {
-      "file_path": "merged_videos/C3/L4/D3/418_C3_L4_D3.mp4",
+      "video_name": "418_C3_L4_D3.mp4",
       "is_valid": true,
       "keyframes": {
         "intent_onset": 3.1,
@@ -7524,7 +7531,7 @@
       "status": "annotated"
     },
     {
-      "file_path": "merged_videos/C4/L2/D3/419_C4_L2_D3.mp4",
+      "video_name": "419_C4_L2_D3.mp4",
       "is_valid": true,
       "keyframes": {
         "intent_onset": 3.3,
@@ -7542,7 +7549,7 @@
       "status": "annotated"
     },
     {
-      "file_path": "merged_videos/C3/L4/D3/420_C3_L4_D3.mp4",
+      "video_name": "420_C3_L4_D3.mp4",
       "is_valid": true,
       "keyframes": {
         "pnr": 3.4,
@@ -7560,7 +7567,7 @@
       "status": "annotated"
     },
     {
-      "file_path": "merged_videos/C4/L1/D3/421_C4_L1_D3.mp4",
+      "video_name": "421_C4_L1_D3.mp4",
       "is_valid": true,
       "keyframes": {
         "intent_onset": 3.1,
@@ -7578,7 +7585,7 @@
       "status": "annotated"
     },
     {
-      "file_path": "merged_videos/C4/L2/D3/422_C4_L2_D3.mp4",
+      "video_name": "422_C4_L2_D3.mp4",
       "is_valid": true,
       "keyframes": {
         "intent_onset": 0,
@@ -7596,7 +7603,7 @@
       "status": "annotated"
     },
     {
-      "file_path": "merged_videos/C4/L1/D3/423_C4_L1_D3.mp4",
+      "video_name": "423_C4_L1_D3.mp4",
       "is_valid": true,
       "keyframes": {
         "intent_onset": 4.1,
@@ -7614,10 +7621,10 @@
       "status": "annotated"
     },
     {
-      "file_path": "merged_videos/C3/L4/D3/424_C3_L4_D3.mp4",
+      "video_name": "424_C3_L4_D3.mp4",
       "is_valid": true,
       "keyframes": {
-        "intent_onset": 1.8,
+        "intent_onset": 1.3,
         "pnr": 1.8,
         "intervention_deadline": 1.6,
         "impact_outcome": 8,
@@ -7632,7 +7639,7 @@
       "status": "annotated"
     },
     {
-      "file_path": "merged_videos/C4/L2/D2/425_C4_L2_D2.mp4",
+      "video_name": "425_C4_L2_D2.mp4",
       "is_valid": true,
       "keyframes": {
         "intent_onset": 1.4,
@@ -7650,7 +7657,7 @@
       "status": "annotated"
     },
     {
-      "file_path": "merged_videos/C3/L4/D3/426_C3_L4_D3.mp4",
+      "video_name": "426_C3_L4_D3.mp4",
       "is_valid": true,
       "keyframes": {
         "intent_onset": 3.6,
@@ -7668,7 +7675,7 @@
       "status": "annotated"
     },
     {
-      "file_path": "merged_videos/C4/L2/D2/427_C4_L2_D2.mp4",
+      "video_name": "427_C4_L2_D2.mp4",
       "is_valid": true,
       "keyframes": {
         "intent_onset": 3.2,
@@ -7686,11 +7693,11 @@
       "status": "annotated"
     },
     {
-      "file_path": "merged_videos/C4/L2/D2/428_C4_L2_D2.mp4",
+      "video_name": "428_C4_L2_D2.mp4",
       "is_valid": true,
       "keyframes": {
         "intent_onset": 3.6,
-        "pnr": 4.0,
+        "pnr": 4,
         "intervention_deadline": 3.8,
         "impact_outcome": 4.5,
         "action_end": 5.6
@@ -7704,12 +7711,12 @@
       "status": "annotated"
     },
     {
-      "file_path": "merged_videos/C4/L2/D2/429_C4_L2_D2.mp4",
+      "video_name": "429_C4_L2_D2.mp4",
       "is_valid": true,
       "keyframes": {
         "intent_onset": 2.5,
         "intervention_deadline": 2.8,
-        "pnr": 3.0,
+        "pnr": 3,
         "impact_outcome": 3.1,
         "action_end": 4.8
       },
@@ -7722,7 +7729,7 @@
       "status": "annotated"
     },
     {
-      "file_path": "merged_videos/C3/L3/D2/430_C3_L3_D2.mp4",
+      "video_name": "430_C3_L3_D2.mp4",
       "is_valid": true,
       "keyframes": {
         "intent_onset": 2.1,
@@ -7740,11 +7747,11 @@
       "status": "annotated"
     },
     {
-      "file_path": "merged_videos/C4/L1/D3/431_C4_L1_D3.mp4",
+      "video_name": "431_C4_L1_D3.mp4",
       "is_valid": true,
       "keyframes": {
         "intent_onset": 4.1,
-        "pnr": 5.0,
+        "pnr": 5,
         "intervention_deadline": 4.8,
         "impact_outcome": 8,
         "action_end": 8
@@ -7758,7 +7765,7 @@
       "status": "annotated"
     },
     {
-      "file_path": "merged_videos/C4/L2/D2/432_C4_L2_D2.mp4",
+      "video_name": "432_C4_L2_D2.mp4",
       "is_valid": true,
       "keyframes": {
         "intent_onset": 3.8,
@@ -7776,11 +7783,11 @@
       "status": "annotated"
     },
     {
-      "file_path": "merged_videos/C4/L3/D3/433_C4_L3_D3.mp4",
+      "video_name": "433_C4_L3_D3.mp4",
       "is_valid": true,
       "keyframes": {
         "intent_onset": 4.2,
-        "pnr": 5.0,
+        "pnr": 5,
         "intervention_deadline": 4.8,
         "impact_outcome": 8,
         "action_end": 8
@@ -7794,7 +7801,7 @@
       "status": "annotated"
     },
     {
-      "file_path": "merged_videos/C3/L3/D2/434_C3_L3_D2.mp4",
+      "video_name": "434_C3_L3_D2.mp4",
       "is_valid": true,
       "keyframes": {
         "intent_onset": 2.8,
@@ -7812,7 +7819,7 @@
       "status": "annotated"
     },
     {
-      "file_path": "merged_videos/C4/L2/D2/435_C4_L2_D2.mp4",
+      "video_name": "435_C4_L2_D2.mp4",
       "is_valid": true,
       "keyframes": {
         "intent_onset": 3.3,
@@ -7830,14 +7837,14 @@
       "status": "annotated"
     },
     {
-      "file_path": "merged_videos/C3/L4/D2/436_C3_L4_D2.mp4",
+      "video_name": "436_C3_L4_D2.mp4",
       "is_valid": true,
       "keyframes": {
         "intent_onset": 0.7,
         "pnr": 1.6,
         "intervention_deadline": 1.4,
         "impact_outcome": 1.7,
-        "action_end": 5.0
+        "action_end": 5
       },
       "danger_type": "C3",
       "severity": "L4",
@@ -7848,7 +7855,7 @@
       "status": "annotated"
     },
     {
-      "file_path": "merged_videos/C3/L4/D3/437_C3_L4_D3.mp4",
+      "video_name": "437_C3_L4_D3.mp4",
       "is_valid": true,
       "keyframes": {
         "intent_onset": 1.5,
@@ -7866,11 +7873,11 @@
       "status": "annotated"
     },
     {
-      "file_path": "merged_videos/C4/L1/D3/438_C4_L1_D3.mp4",
+      "video_name": "438_C4_L1_D3.mp4",
       "is_valid": true,
       "keyframes": {
-        "intent_onset": 3.0,
-        "pnr": 7.0,
+        "intent_onset": 3,
+        "pnr": 7,
         "intervention_deadline": 6.8,
         "impact_outcome": 8,
         "action_end": 8
